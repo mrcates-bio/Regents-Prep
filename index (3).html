@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biology Regents companion</title>
+<meta name="description" content="Practice for the NYS Life Science: Biology Regents with flashcards, self-checks, models, and Regents-style questions built on real data.">
+<meta property="og:title" content="Biology Regents companion"><meta property="og:description" content="Practice for the NYS Life Science: Biology Regents with flashcards, self-checks, models, and Regents-style questions built on real data."><meta property="og:type" content="website">
+<meta name="theme-color" content="#0a4a52"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a4a52'/%3E%3Cpath d='M10 5c0 11 12 11 12 22M22 5c0 11-12 11-12 22' fill='none' stroke='%23ff8a5c' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M11 9h10M11 23h10' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1719);--ink:light-dark(#10262a,#e4eff0);--mut:light-dark(#47605f,#a3babb);--g:#0a4a52;--g2:light-dark(#0b6470,#62cad3);--soft:light-dark(#e8f3f3,#13272a);--line:light-dark(#c3d6d7,#2a4347);--hot:#ff8a5c;--ok:light-dark(#17704a,#4fd08a);--no:light-dark(#b3301a,#ff8d72);--card:light-dark(#fff,#142225)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{font-size:16px;scroll-padding-top:72px}html.big{font-size:19px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+button,input,textarea{font:inherit;color:inherit}
+button,.btn{cursor:pointer;border-radius:10px;border:2px solid var(--line);background:var(--card);padding:.55rem .9rem;min-height:44px;font-weight:700}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.wrap{max-width:1240px;margin:auto;padding:0 18px}
+h2,h3{line-height:1.12;margin:0 0 .4rem}h2{font-size:1.8rem}h3{font-size:1.35rem}
+.go{background:var(--g);color:#fff;border-color:var(--g)}.std{color:var(--mut);margin:0 0 12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.nospeech .say,[hidden]{display:none!important}
+.scroll{overflow-x:auto}.fbk{padding:14px 16px;border-radius:12px;background:var(--soft);margin:14px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:640px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8.5em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;font-weight:700}}
+</style></head><body>
+
+<style>
+header{background:var(--g);color:#fff;padding:22px 0 18px}
+header .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-end;justify-content:space-between}
+h1{font-size:clamp(1.9rem,4.6vw,2.9rem);line-height:1.05;margin:0}
+header p{margin:.3rem 0 0;color:#cbe6e8}
+.stats{display:flex;gap:22px;flex-wrap:wrap}.stats b{display:block;font-size:1.7rem;line-height:1;color:var(--hot)}.stats span{font-size:.85rem;color:#cbe6e8}
+.who{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.who label{font-size:.9rem;color:#cbe6e8}
+.who input{width:9.5rem;padding:.5rem .7rem;border-radius:10px;border:2px solid #3f8089;background:#06343a;color:#fff;font-size:1rem;min-height:44px}.who input::placeholder{color:#93bcc0}
+.who button{background:transparent;color:#fff;border-color:#3f8089}.who button[aria-pressed=true]{background:var(--hot);color:#2b0f00;border-color:var(--hot)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .wrap{display:flex;gap:2px;overflow-x:auto}
+nav a{flex:none;padding:13px 14px;font-weight:700;color:var(--mut);text-decoration:none;border-bottom:4px solid transparent;margin-bottom:-2px}
+nav a[aria-current]{color:var(--ink);border-color:var(--hot)}
+.ub{background:var(--soft);padding:10px 0}.ub .wrap{display:flex;gap:10px;align-items:center}
+.ub select{font:inherit;font-weight:700;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:10px;min-height:44px;padding:.4rem .6rem;flex:1;max-width:32rem}
+.ub span{color:var(--mut);font-size:.95rem}
+@media(max-width:640px){.ub span,.ub label,.in header p,.in .who,.in .stats{display:none}.in header{padding:12px 0}.in h1{font-size:1.3rem}}
+</style>
+<header><div class="wrap">
+<div><h1>Biology Regents companion</h1><p>Practice at home. Keep your review guide next to you.</p></div>
+<div class="stats"><div><b id="st-c">0</b><span>cards I know</span></div><div><b id="st-m">0</b><span>models built</span></div><div><b id="st-r">0</b><span>Regents points</span></div></div>
+<div class="who"><label for="nm">First name</label><input id="nm" autocomplete="off" placeholder="for your report"><button id="big" aria-pressed="false">A+ Bigger text</button></div>
+</div></header>
+<nav aria-label="Parts of the tool"><div class="wrap"><a data-v="units" href="#units">Units</a><a data-v="cards">Flashcards</a><a data-v="check">Self-check</a><a data-v="models">Models</a><a data-v="regents">Regents practice</a><a data-v="progress" href="#progress">My progress</a></div></nav>
+<div class="ub" id="ub" hidden><div class="wrap"><label for="usel"><b>Unit</b></label><select id="usel"></select><span id="upg"></span></div></div>
+
+<style>
+main{padding:24px 0 56px}
+.top{display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;align-items:flex-end;margin-bottom:14px}.top p{margin:0;color:var(--mut);max-width:44rem}
+.ul{display:grid;gap:12px}
+.un{display:grid;grid-template-columns:64px minmax(0,1.2fr) minmax(0,1.6fr);gap:6px 20px;align-items:center;padding:14px 16px 14px 0;border:2px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
+.un>i{font-style:normal;font-size:2.6rem;font-weight:700;line-height:1;color:#fff;background:var(--g);align-self:stretch;margin-block:-14px;display:grid;place-items:center}
+.un h3{font-size:1.2rem;margin:0}.un p{margin:2px 0 0;color:var(--mut);font-size:.95rem}
+.ex{display:flex;align-items:center;gap:8px;font-size:.88rem;color:var(--mut);margin-top:6px}.ex em{display:block;height:8px;border-radius:9px;background:var(--hot)}
+.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.st a{display:flex;flex-direction:column;justify-content:center;text-decoration:none;color:var(--ink);background:var(--soft);border-radius:10px;padding:8px 10px;min-height:58px;font-weight:700;font-size:.95rem;line-height:1.25;border:2px solid transparent}
+.st a:hover{border-color:var(--g2)}.st small{font-weight:400;color:var(--mut);font-size:.85rem}.st a.d{background:var(--g);color:#fff}.st a.d small{color:#cbe6e8}
+@media(max-width:900px){.un{grid-template-columns:52px minmax(0,1fr)}.un .st{grid-column:2}.un>i{grid-row:1/3;font-size:2rem}}
+@media(max-width:520px){.st{grid-template-columns:repeat(2,minmax(0,1fr))}.un{grid-template-columns:42px minmax(0,1fr);padding-right:10px;column-gap:12px}}
+</style>
+<style>
+.cd{background:var(--hot);color:#2b0f00;margin:-24px 0 24px;padding:18px 0}
+.cd .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center;justify-content:space-between}
+.cd h2{font-size:clamp(1.4rem,3.4vw,2rem);margin:0}.cd p{margin:4px 0 0;font-size:1.05rem}.cd #cd-tip{font-weight:700}
+.cd ul{list-style:none;margin:0;padding:0;display:flex;gap:8px}
+.cd li{background:var(--g);color:#fff;border-radius:12px;padding:10px 6px 8px;width:82px;text-align:center}
+.cd li b{display:block;font-size:2.2rem;line-height:1;font-variant-numeric:tabular-nums}.cd li span{font-size:.9rem;color:#cbe6e8}
+@media(max-width:560px){.cd ul{width:100%}.cd li{flex:1;width:auto}.cd li b{font-size:1.8rem}}
+@media(prefers-reduced-motion:reduce){.cd .sec{display:none}}
+</style>
+<main>
+<section class="view" id="v-units">
+<div class="cd" id="cd"><div class="wrap"><div><h2 id="cd-h">Countdown to the Biology Regents</h2><p id="cd-d"></p><p id="cd-tip"></p></div>
+<ul id="cd-n" role="timer" aria-label="Time left until the exam"><li><b id="cd-0">0</b><span>days</span></li><li><b id="cd-1">0</b><span>hours</span></li><li><b id="cd-2">0</b><span>minutes</span></li><li class="sec"><b id="cd-3">0</b><span>seconds</span></li></ul></div></div>
+<div class="wrap">
+<div class="top"><div><h2>Pick a unit</h2><p>Do the four steps in order: learn the cards, check yourself, build the models, then answer Regents questions. Units 1 to 8 match your printed worksheet.</p></div><button id="srt" aria-pressed="false">Show most-tested units first</button></div>
+<div class="ul" id="ul"></div></div></section>
+
+<style>
+.fc{max-width:780px;margin:auto}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px;color:var(--mut)}
+.bar label{display:flex;gap:6px;align-items:center;min-height:44px}.bar input{width:22px;height:22px;accent-color:var(--g2)}
+.opts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#card{display:flex;flex-direction:column;justify-content:center;width:100%;min-height:300px;padding:26px;border-radius:18px;text-align:center;font-weight:400;font-size:1.45rem;line-height:1.38;box-shadow:0 6px 0 var(--line)}
+#card small{font-size:.9rem;color:var(--mut);margin-bottom:12px;font-weight:700}
+#card.back{background:var(--soft);border-color:var(--g2);box-shadow:0 6px 0 var(--g2)}
+.ctl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}.ctl .no{border-color:var(--hot)}
+@media(max-width:560px){.ctl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tag{font-size:.82rem;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line);margin-inline-start:6px}.tag.k{background:var(--g);color:#fff;border-color:var(--g)}
+</style>
+<section class="view" id="v-cards" hidden><div class="wrap"><div class="fc">
+<div class="bar"><span id="fc-n" aria-live="polite"></span><span class="opts"><label><input type="checkbox" id="fc-only"> Only cards I'm still learning</label><button id="fc-sh">Shuffle</button><button class="say" id="fc-say">Read aloud</button></span></div>
+<button id="card" aria-live="polite"></button>
+<div class="ctl"><button id="fc-p">← Back</button><button class="no" id="fc-no">Still learning</button><button class="go" id="fc-yes">Got it ✓</button><button id="fc-nx">Skip →</button></div>
+<p class="std" style="margin-top:14px">Say your answer out loud before you flip the card. Then tap the card to check.</p>
+<div class="row"><a class="btn go nx" id="fc-go">Next step: self-check →</a></div>
+</div></div></section>
+
+<style>
+.btn{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}.btn.go{color:#fff}
+.qz{max-width:800px;margin:auto}
+.prog{height:10px;border-radius:9px;background:var(--soft);overflow:hidden;margin:6px 0 18px}.prog i{display:block;height:100%;background:var(--hot)}
+.q{font-size:1.25rem;line-height:1.4;margin:0 0 14px;font-weight:700}.q i{font-weight:400}.bg{display:block;font-weight:400;font-size:1.08rem;background:var(--soft);border-radius:12px;padding:12px 14px;margin-bottom:12px}
+.opt{display:flex;gap:8px;margin-bottom:10px}.opt .pick{flex:1;text-align:start;font-weight:400;padding:.7rem 1rem}.opt .x{flex:none;width:48px;color:var(--mut);padding:0}
+.opt.out .pick{text-decoration:line-through;opacity:.5}
+.pick:disabled,.x:disabled{cursor:default}
+.pick.r{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 16%,var(--card));opacity:1!important;text-decoration:none!important}
+.pick.w{border-color:var(--no);background:color-mix(in srgb,var(--no) 14%,var(--card));opacity:1!important}
+.score{font-size:3.2rem;font-weight:700;line-height:1;color:var(--g2);margin:10px 0}
+.miss{padding-inline-start:1.2rem}.miss li{margin-bottom:8px}
+</style>
+<section class="view" id="v-check" hidden><div class="wrap"><div class="qz" id="qz" aria-live="polite"></div></div></section>
+
+<style>
+.mlist{display:flex;gap:8px;overflow-x:auto;padding:3px 3px 8px;margin-bottom:12px}.mlist button{flex:none}.mlist button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+.ask{font-size:1.1rem;margin:0 0 14px;max-width:60rem}
+.scene{background:var(--soft);border-radius:16px;padding:16px;margin-bottom:14px}.scene h4{margin:12px 0 8px;font-size:1.05rem}.scene h4:first-child{margin-top:0}
+.key{margin:0 0 12px}
+.dia{position:relative;container-type:inline-size;max-width:700px;margin:auto}@media(max-width:640px){.diaw{overflow-x:auto}.dia{min-width:560px}}@media(min-width:641px){.slide{display:none}}.dia svg,.big{display:block;width:100%;height:auto}
+svg text{fill:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,sans-serif}
+.dia svg text{text-anchor:middle}.dia .h{font-size:22px;font-weight:700}.dia .s{font-size:17px;fill:var(--mut)}
+.arw,.arw path{fill:none;stroke:var(--ink);stroke-width:3}.arh{fill:var(--ink)!important;stroke:none!important}
+.atm{fill:light-dark(#d5e8f8,#17334b)}.bio{fill:light-dark(#cdeed5,#173d26)}.hyd{fill:light-dark(#bcd6f2,#123056)}.geo{fill:light-dark(#eadbc3,#3d301f)}.chl{fill:light-dark(#c6eac8,#1a4427)}.mit{fill:light-dark(#fddcbd,#4d3016)}.sunc{fill:#f5b400}
+.tr path{fill:none;stroke:var(--g2);stroke-width:5;stroke-linecap:round}.nd{fill:var(--card);stroke:var(--hot);stroke-width:3}
+.slot{border:2px dashed var(--mut);border-radius:10px;background:color-mix(in srgb,var(--card) 88%,transparent);display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;min-height:50px;padding:4px}
+.slot:empty::after{content:"drop here";color:var(--mut);font-size:.85rem}
+.fix{border-radius:10px;background:var(--g);color:#fff;font-weight:700;display:grid;place-items:center;min-height:50px;padding:4px 8px}
+.pin{position:absolute;transform:translate(-50%,-50%);font-size:clamp(12px,1.95cqw,14px);min-height:2.8em;padding:2px}.pin:empty::after{content:"?";font-size:1.4em;font-weight:700}
+.pin .chip{font-size:inherit;padding:.3em .3em;min-height:0;width:100%}
+.picking .slot{border-color:var(--hot);border-style:solid}
+.bin{min-height:120px;align-content:flex-start;justify-content:flex-start;padding:10px}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:14px;border-radius:14px;border:2px solid var(--line);min-height:72px;margin-bottom:12px;align-content:flex-start}
+.bank:empty::after{content:"All pieces placed. Check your model!";color:var(--mut)}
+.bkl{font-weight:700;margin:0 0 6px;color:var(--mut);font-size:.95rem}
+.chip{touch-action:none;user-select:none;-webkit-user-select:none;border-color:var(--g2);padding:.45rem .75rem;font-size:.95rem;line-height:1.2;cursor:grab;text-align:center}
+.chip.sel{background:var(--hot);color:#2b0f00;border-color:var(--hot)}
+.chip.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 20%,var(--card))}.chip.bad{border-color:var(--no);border-style:dashed;background:color-mix(in srgb,var(--no) 18%,var(--card))}
+.chip.lift{opacity:.3}.ghost{position:fixed;z-index:50;pointer-events:none;transform:translate(-50%,-60%) rotate(-3deg);box-shadow:0 10px 24px rgb(0 0 0/.28);margin:0;max-width:240px}
+.win{padding:14px 16px;border-radius:12px;background:var(--g);color:#fff}.win b{color:var(--hot)}
+.lose{padding:14px 16px;border-radius:12px;border:2px solid var(--no)}.lose ul{margin:8px 0 0;padding-inline-start:1.2rem}
+.cap{color:var(--mut);font-size:.95rem;margin:10px 0 0;text-align:center}
+.loop{display:grid;grid-template-columns:minmax(0,1fr) 2.2rem minmax(0,1fr);gap:8px;align-items:center;max-width:780px;margin:auto}.loop b{display:block;font-size:.95rem;margin-bottom:4px}.loop .slot{min-height:76px}
+.loop i,.flow i{font-style:normal;font-size:1.6rem;font-weight:700;text-align:center;color:var(--g2)}
+.flow{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px}.flow .fs{flex:1 1 130px;display:flex;flex-direction:column;gap:4px}.flow .fs>span{font-weight:700;color:var(--mut);font-size:.92rem}.flow i{padding-bottom:10px}
+@media(max-width:640px){.flow{display:grid}.flow i{transform:rotate(90deg);padding:0;line-height:1}}
+.rows,.lvs{display:grid;gap:8px}.rw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center}.lvs .rw{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:14px 28px;margin-bottom:14px}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}.bins h5{margin:0 0 6px;font-size:1rem}
+</style>
+<section class="view" id="v-models" hidden><div class="wrap"><div class="mlist" id="mlist" role="group" aria-label="Models in this unit"></div><div id="m-work"></div></div></section>
+
+<style>
+.rg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:940px){.rg{grid-template-columns:minmax(0,1fr)}}@media(min-width:941px){.bk{display:none}}
+.stim{background:var(--soft);border-radius:16px;padding:18px}
+@media(min-width:941px){.stim{position:sticky;top:66px;max-height:calc(100vh - 80px);overflow-y:auto}}
+.stim p{margin:0 0 12px}.stim figure{margin:16px 0 0;background:var(--card);border-radius:12px;padding:12px}.stim svg{display:block;width:100%;height:auto}
+.stim figcaption{color:var(--mut);font-size:.92rem;margin-top:6px}.ft{font-weight:700;margin:0 0 8px!important}
+.stim svg text{font-size:15px}.stim svg .b{font-weight:700}.stim svg .sm{font-size:13.5px;fill:var(--mut)}.stim svg .inb{font-weight:700;font-size:16px}.stim .big text{font-size:21px}.stim .big .nn{font-size:18px;font-weight:700}.stim .big .tn{font-weight:700}
+.f1{fill:light-dark(#a9d3d6,#7fb9be)}.f2{fill:light-dark(#0a4a52,#2f97a3)}.f3{fill:light-dark(#d9622f,#ff8a5c)}
+.stim svg .f1t{fill:#06343a}.stim svg .f2t{fill:#fff}
+.f2l,.f3l{fill:none;stroke-width:3}.f2l{stroke:light-dark(#0a4a52,#45b6c2)}.f3l{stroke:light-dark(#d9622f,#ff8a5c)}
+.gr{stroke:var(--line)}.wh{stroke:var(--hot);stroke-width:2.5;fill:none}.mk{fill:var(--mut);opacity:.25}
+.dt{border-collapse:collapse;width:100%;margin-top:14px;background:var(--card);font-size:.95rem}.dt caption{text-align:start;font-weight:700;padding-bottom:6px}.dt th,.dt td{border:1px solid var(--line);padding:7px 9px;text-align:start;vertical-align:top}.dt th{background:light-dark(#d4e7e8,#1d393d)}
+.tiers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}.tier{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center}.tier small{color:var(--mut);font-size:.85rem;min-height:2.8em;line-height:1.35}
+.tier div{border-radius:8px;padding:5px 4px;display:flex;flex-direction:column;line-height:1.25;font-size:.92rem;background:light-dark(#c9e3e5,#1f474c)}
+.dd div:nth-of-type(1){background:light-dark(#f08a57,#a8481d)}.dd div:nth-of-type(2){background:light-dark(#f7b594,#7a391c)}.dd div:nth-of-type(3){background:light-dark(#fbd5c2,#57301e)}.dd div:nth-of-type(4){background:light-dark(#fdeae1,#3d2a21)}
+.gl{all:unset;cursor:pointer;border-bottom:2px dotted var(--g2);color:var(--g2);font-weight:700}.gl:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+#gb{position:fixed;inset:auto 0 0 0;z-index:20;background:var(--g);color:#fff;padding:14px 18px;display:flex;gap:14px;justify-content:space-between;align-items:center}#gb b{color:var(--hot)}#gb button{background:transparent;color:#fff;border-color:#3f8089;flex:none}
+.numr{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:1.1rem}.numr input,.wr{border:2px solid var(--line);border-radius:10px;background:var(--card);padding:.55rem .7rem;font-size:1.05rem}.numr input{width:7rem;min-height:44px}
+.wr{width:100%;min-height:120px;display:block;margin-top:8px}.stt{color:var(--mut);margin:0 0 4px}.stt b{color:var(--ink)}
+.vn{display:flex;gap:10px;margin-bottom:12px}.vn button[aria-pressed=true]{background:var(--g);color:#fff;border-color:var(--g)}
+.pts{list-style:none;padding:0;margin:8px 0}.pts label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;cursor:pointer}.pts input{width:22px;height:22px;flex:none;accent-color:var(--g2)}
+.sol{font-weight:400;font-size:1.02rem;padding-inline-start:1.1rem;margin:10px 0 0}.sol li{margin-bottom:6px}
+.nums{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}.nums button{padding:0;width:44px}.nums button[aria-current]{border-color:var(--hot);background:color-mix(in srgb,var(--hot) 22%,var(--card))}.nums .y{background:var(--g);color:#fff;border-color:var(--g)}.nums .y[aria-current]{background:var(--g)}.nums .z{border-style:dashed;border-color:var(--no)}
+.trap{display:inline-block;font-weight:700;border-radius:999px;border:2px solid var(--no);padding:1px 10px;margin-bottom:6px;font-size:.9rem}
+</style>
+<section class="view" id="v-regents" hidden><div class="wrap"><div class="mlist" id="rtabs" role="group" aria-label="Parts of this unit"></div><div class="rg"><div class="stim" id="stim" tabindex="0" aria-label="Reading and data"></div><div id="rq" aria-live="polite"></div></div></div></section>
+<div id="gb" hidden role="status"><span></span><button>Close</button></div>
+
+<style>
+.pgt{width:100%;border-collapse:collapse;margin:16px 0}.pgt th{text-align:start;font-size:.9rem;color:var(--mut);padding:8px;border-bottom:2px solid var(--line)}.pgt td{padding:11px 8px;border-bottom:1px solid var(--line)}
+.danger{border-color:var(--no);color:var(--no)}#rep{width:100%;min-height:200px;margin-top:12px;font:14px/1.5 ui-monospace,monospace;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
+footer{color:var(--mut);font-size:.9rem;padding:18px 0 44px;border-top:2px solid var(--line)}footer a{color:var(--g2)}footer summary{cursor:pointer;font-weight:700;min-height:32px}
+.ck{display:flex;gap:10px;align-items:center;margin-top:14px;cursor:pointer}.ck input{width:22px;height:22px;accent-color:var(--g2);flex:none}
+</style>
+<section class="view" id="v-progress" hidden><div class="wrap">
+<h2>My progress</h2><p class="std">A unit is finished when you know every card, score 80% or higher on the self-check, build every model, and answer every Regents question.</p>
+<div id="pg"></div>
+<label class="ck"><input type="checkbox" id="incl"> Include my written answers in the report</label>
+<div class="row"><button class="go" id="copy">Copy my progress report</button><button class="danger" id="wipe">Erase my progress</button></div>
+<p class="std" id="copied" aria-live="polite" style="margin-top:12px"></p><textarea id="rep" hidden readonly aria-label="Progress report text"></textarea>
+</div></section>
+</main>
+<footer><div class="wrap"><p>Your progress saves only in this browser, on this device. Page numbers match the Biology Regents Review guide by Science with Ms. Zap. This tool is not made by the NYS Education Department.</p>
+<details><summary>Where the data come from</summary><p>Unit 1: Juvonen et al. 1991; de la Chapelle et al. 1993. Unit 2: Severinghaus et al. 1994 and Biosphere 2 crew accounts. Unit 3: Odum's Silver Springs study; Woodwell et al. 1967. Unit 4: National Park Service and Michigan Tech wolf and moose counts. Unit 5: Jónsson et al. 2017 (the graph is drawn from the published rates). Unit 6: Campbell-Staton et al. 2021. Unit 7: Natural History Museum, London; Thewissen et al. 2009. Unit 8: Global Carbon Budget 2025; timeline dates are rounded. Unit 9: Radford et al. 2020 (cattle eyespots); Wright et al. 2013 (bees and caffeine). Maya's plants are a made-up example. “Exam questions” counts 205 questions on the five exams from June 2025 to August 2026, sorted by topic by hand.</p></details></div></footer>
+
+<script>
+{
+/* ===== EXAM DATE: to change the countdown, edit the date and time below. =====
+   Use -05:00 for a winter exam (January) and -04:00 for a June or August exam. */
+const EXAM='2027-01-29T08:00:00-05:00';
+/* ---------- units: name, case, guide pages, standards, exam count ---------- */
+const U=[
+{id:"u1",n:"Genes, body systems & feedback",cs:"The skier with extra blood",pg:"1–7",s:"HS-LS1-1, LS1-2, LS1-3",ex:29},
+{id:"u2",n:"Photosynthesis, molecules & respiration",cs:"The sealed world",pg:"8–12",s:"HS-LS1-5, LS1-6, LS1-7, LS2-3",ex:14},
+{id:"u3",n:"Energy flow & human impact",cs:"Poison in the salt marsh",pg:"13, 19–20",s:"HS-LS2-3, LS2-4, LS2-7",ex:18},
+{id:"u4",n:"Populations & ecosystems",cs:"Wolves on an island",pg:"15–18, 21",s:"HS-LS2-1, LS2-2, LS2-6, LS2-8",ex:34},
+{id:"u5",n:"Cell division, DNA & reproduction",cs:"Where new mutations come from",pg:"22–28",s:"HS-LS1-4, LS1-8, LS3-1, LS3-2, LS3-3",ex:39},
+{id:"u6",n:"Natural selection",cs:"Elephants without tusks",pg:"30–33",s:"HS-LS4-2, LS4-3, LS4-4, LS4-5",ex:35},
+{id:"u7",n:"Common ancestry",cs:"Whales that walked",pg:"29",s:"HS-LS4-1",ex:13},
+{id:"u8",n:"Carbon cycle & changing Earth",cs:"Where the carbon goes",pg:"14, 34–35",s:"HS-LS2-5, ESS2-6, ESS2-7",ex:16},
+{id:"u9",n:"Experimental design",cs:"Eyes on the herd",pg:"36",s:"HS-LS1-3 and science practices",ex:0}];
+
+/* ---------- flashcards: question, answer, guide page, 1 = not on the last five exams ----------
+   Add new cards at the END of a unit so saved progress still lines up. */
+const C={
+u1:[
+["What is a gene?","A section of DNA with the instructions for building one protein.","1"],
+["How does a cell get from DNA to a protein?","DNA is copied into mRNA. Then a ribosome reads the mRNA and links amino acids together to make the protein.","1–2"],
+["Which bases pair up in DNA? What is different in mRNA?","In DNA, A pairs with T, and G pairs with C. In mRNA, U takes the place of T, so an A in the DNA pairs with U.","1"],
+["What is a codon?","Three mRNA bases in a row. Each codon stands for one amino acid or for STOP.","2"],
+["How can a change in DNA stop a protein from working?","New base order → new amino acid order → new shape → the protein may not do its job.","1–2"],
+["What do enzymes do, and why does their shape matter?","Enzymes speed up chemical reactions. Each one fits only certain molecules, like a key fits a lock.","2"],
+["What can change how fast an enzyme works?","Temperature, pH, and a change in the enzyme's shape.","2"],
+["What do receptors, hormones, and antibodies do?","Receptors receive signals. Hormones carry signals. Antibodies attach to invaders such as viruses and bacteria.","3"],
+["What does gene expression mean?","Which genes a cell turns on, and how much protein it makes from them. The environment can affect this.","2"],
+["Put these in order from smallest to largest: organ, cell, organism, tissue, organ system.","Cell → tissue → organ → organ system → organism.","4"],
+["What happens in the nucleus, ribosomes, mitochondria, and chloroplasts?","Nucleus: holds DNA. Ribosomes: build proteins. Mitochondria: cellular respiration. Chloroplasts: photosynthesis.","4"],
+["How do the respiratory and circulatory systems work together?","The respiratory system brings in oxygen. The circulatory system carries it to all the cells and brings carbon dioxide back.","5"],
+["How are the nervous and endocrine systems different?","The nervous system controls the body quickly with nerve signals. The endocrine system controls it more slowly with hormones.","5"],
+["What is homeostasis?","Keeping conditions inside the body stable, such as temperature, pH, and blood sugar.","7"],
+["What is the difference between negative and positive feedback?","Negative feedback reverses a change and brings the body back to normal. Positive feedback makes the change bigger.","7"],
+["How does the pancreas keep blood sugar stable?","When blood sugar is high, it releases insulin, so cells take in glucose. When blood sugar is low, it releases glucagon, so the liver releases glucose.","7"],
+["What do stomates do for a plant?","These small openings in leaves open and close to balance gas exchange and water loss.","7"],
+["How does a vaccine protect you?","It shows the immune system a weak or dead form of a germ. White blood cells learn to make antibodies against it.","6"]],
+u2:[
+["What goes into photosynthesis?","Carbon dioxide, water, and light energy.","8"],
+["What comes out of photosynthesis?","Glucose (a sugar) and oxygen.","8"],
+["What happens to energy during photosynthesis?","Light energy is changed into chemical energy stored in glucose.","8"],
+["What goes into aerobic cellular respiration?","Glucose and oxygen.","10"],
+["What comes out of aerobic cellular respiration?","Carbon dioxide, water, and energy stored in ATP.","10"],
+["What is ATP?","The molecule cells use for energy to do work, such as moving, growing, and building molecules.","10"],
+["When do plants carry out cellular respiration?","All the time, day and night. Plant cells need ATP too.","10"],
+["Which elements are in sugar?","Carbon, hydrogen, and oxygen.","9"],
+["What does a plant need, besides sugar, to build amino acids and DNA?","Nitrogen for both. Some amino acids also need sulfur. DNA also needs phosphorus.","9"],
+["What are the building blocks of proteins, carbohydrates, lipids, and nucleic acids?","Proteins: amino acids. Carbohydrates: simple sugars. Lipids: fatty acids and glycerol. Nucleic acids: nucleotides.","9"],
+["How do cells join small molecules or break large ones apart?","Dehydration synthesis joins molecules by removing water. Hydrolysis breaks a molecule apart by adding water.","9"],
+["How do matter and energy move differently in an ecosystem?","Matter is recycled again and again. Energy flows one way: it enters as light and leaves as heat.","11"],
+["What do decomposers do?","They break down dead matter and return nutrients to the ecosystem.","11"],
+["How do the outputs of photosynthesis and respiration connect?","Each process makes what the other one needs. Plants release oxygen and make glucose; respiration releases carbon dioxide and water.","8, 10"],
+["What is anaerobic respiration?","Respiration without oxygen. It releases less energy than aerobic respiration.","11",1]],
+u3:[
+["What do the arrows in a food web show?","The direction energy moves: from the food to the organism that eats it.","13"],
+["What is the 10% rule?","Only about 10% of the energy at one level is passed to the next level up.","13"],
+["What happens to the other 90% of the energy?","Organisms use it to live, and much of it leaves as heat.","13"],
+["What is biomass, and how does it change going up a food chain?","Biomass is the total mass of living things at a level. It gets smaller going up.","13"],
+["Why are there usually so few top predators?","So little energy reaches the top level that it can support only a few animals.","13"],
+["What is biomagnification?","A poison becomes more concentrated at each step up a food chain. Top predators have the most.","20"],
+["What is bioaccumulation?","A substance builds up inside one living thing over its lifetime.","20"],
+["How did DDT harm eagles and other birds?","It built up in their bodies and made their eggshells thin, so the eggs broke.","20"],
+["How can fertilizer kill fish in a lake?","Fertilizer feeds an algae bloom. The algae block sunlight, plants die, and oxygen in the water drops too low for fish.","20"],
+["Why are invasive species a problem?","They are not native, and they often outcompete native species for food and space. This lowers biodiversity.","19"],
+["How do deforestation and building cities lower biodiversity?","They destroy habitats or break them into small pieces, so fewer species can survive.","19"],
+["What is the difference between a renewable and a nonrenewable resource?","A renewable resource can be replaced fairly quickly, like trees. A nonrenewable one takes a very long time to form, like coal and oil.","19"],
+["What causes acid rain, and what does it harm?","Sulfur and nitrogen compounds in air pollution mix with water in the air. Acid rain harms trees and lakes.","20"],
+["How do greenhouse gases warm Earth?","Gases such as carbon dioxide trap heat. Burning fossil fuels adds more of them to the air.","20"],
+["What is a trade-off?","Something you give up to get something else. A solution may work well but cost more or harm something.","19"]],
+u4:[
+["What is carrying capacity?","The largest population an environment can support over time.","15"],
+["What is a limiting factor? Give three examples.","Anything that keeps a population from growing. Examples: food, water, space, shelter, or predators.","15"],
+["What is the difference between biotic and abiotic factors?","Biotic factors are living, like predators and prey. Abiotic factors are nonliving, like temperature and water.","15"],
+["What is the difference between a population and a community?","A population is one species in an area. A community is all the species in that area.","15"],
+["What is biodiversity?","The variety of life in an area. It includes different species and genetic differences within a species.","16"],
+["Why does high biodiversity make an ecosystem more stable?","If one species is lost, others can fill its role. The ecosystem can recover more easily from a change.","16"],
+["What is a niche?","A species' role in its environment: what it eats, where it lives, and how it interacts with others.","16"],
+["What happens to prey when a predator disappears?","The prey population often grows. Then it may eat too much of its own food.","17"],
+["What is a stable ecosystem?","One where the numbers and types of organisms stay about the same over time, even after small changes.","17"],
+["What are the three kinds of symbiosis?","Mutualism: both benefit. Commensalism: one benefits and the other is not affected. Parasitism: one benefits and the other is harmed.","17"],
+["What happens if a change to an ecosystem is very large?","The ecosystem may not recover. A new and different ecosystem can take its place.","17–18"],
+["How does living in a group help animals survive?","Groups can spot or confuse predators, find food together, and protect their young.","21"],
+["How does hunting in a pack help wolves?","Together they can catch prey that is too large for one wolf. More food helps them survive and raise pups.","21"],
+["Why do fish swim in schools?","A moving group confuses predators, so each fish is less likely to be eaten.","21"],
+["What is ecological succession?","The slow, step-by-step change in the species that live in an area, often after a disturbance.","18",1]],
+u5:[
+["What does mitosis make, and what is it used for?","Two identical cells. The body uses them for growth, repair, and replacing old cells.","22"],
+["What does meiosis make?","Sex cells (eggs and sperm) with half the normal number of chromosomes.","22"],
+["What is cell differentiation?","Unspecialized cells become specialized, such as muscle, nerve, or blood cells.","22"],
+["Why can a nerve cell and a muscle cell look different if they have the same DNA?","They use different genes, so they make different proteins.","22"],
+["What is a stem cell?","A cell that has not specialized yet. It can become other types of cells.","22"],
+["What is cancer?","Cells that divide without control. They can form a tumor and harm other tissues.","22"],
+["How are DNA, genes, and chromosomes related?","A chromosome is a long piece of DNA with proteins. It holds many genes. Each gene is a section of that DNA.","24"],
+["What is the difference between coding and non-coding DNA?","Coding DNA has instructions for proteins. Non-coding DNA does other jobs, such as turning genes on or off.","24"],
+["What are four sources of inheritable genetic variation?","New gene combinations in meiosis, errors in copying DNA, mutations caused by the environment, and genetic engineering.","25"],
+["Which mutations can be passed to children?","Only mutations in eggs, sperm, or the cells that make them. A mutation in a skin cell is not passed on.","25"],
+["Why do children of the same parents look different?","Meiosis mixes genes in new ways, so each egg and sperm is different. Then fertilization joins two of them.","25"],
+["What is genetic engineering?","Changing an organism's DNA on purpose. Example: bacteria with a human gene can make insulin.","25"],
+["What does gel electrophoresis do?","It separates pieces of DNA by size. Small pieces move farther. The patterns can be compared.","25"],
+["What is selective breeding?","People choose parents with the traits they want, so those traits show up more often in the offspring.","25"],
+["How do genes and the environment work together to shape traits?","Genes set what is possible. The environment, such as food or temperature, can change how a trait shows up.","26"],
+["What happens at fertilization?","An egg (23 chromosomes) and a sperm (23 chromosomes) join to form a zygote with 46 chromosomes.","27"],
+["What does the placenta do?","It passes oxygen and nutrients to the fetus and carries wastes away. The mother's and baby's blood do not mix.","27"],
+["Where do eggs, sperm, and a baby develop?","Ovaries make eggs. Testes make sperm. Fertilization happens in a fallopian tube. The baby grows in the uterus.","27–28"],
+["How does one zygote become a whole baby?","Mitosis makes more and more cells. Differentiation turns them into different kinds of cells.","22, 27"],
+["What do dominant and recessive mean?","A dominant allele shows up with only one copy. A recessive allele shows up only with two copies.","26",1]],
+u6:[
+["What are the four factors of evolution?","Species can increase in number. Individuals have inherited differences. Resources are limited. Those best suited survive and reproduce more.","30"],
+["Where does genetic variation come from?","Mutations and sexual reproduction.","30"],
+["Why do organisms compete?","Food, water, space, and shelter are limited, and more young are born than can survive.","30"],
+["What is natural selection?","Individuals with helpful inherited traits are more likely to survive and reproduce, so those traits become more common.","32"],
+["What is an adaptation?","An inherited trait that helps organisms survive and reproduce in their environment. It becomes common over many generations.","32"],
+["Can one animal evolve during its life?","No. Populations evolve over many generations. An individual keeps the genes it was born with.","32"],
+["Can a helpful trait become harmful?","Yes. Whether a trait helps depends on the environment. If the environment changes, the advantage can change.","31–32"],
+["How can data show that a trait is an advantage?","The percent of individuals with the trait goes up over generations.","31"],
+["What can happen to species when the environment changes?","Some increase in number, some die out, and new species can form over time.","33"],
+["How can a barrier like a river or canyon lead to a new species?","It separates a population. Each group changes in its own way until they can no longer have fertile young together.","33"],
+["What is extinction, and when does it happen?","A whole species dies out. It can happen when conditions change faster than the species can adapt.","33"],
+["What is environmental pressure?","Something in the environment, such as a predator, disease, or drought, that affects which individuals survive.","33"]],
+u7:[
+["What is a common ancestor?","An older species that two or more later species came from.","29"],
+["What does similar DNA tell scientists?","The more alike the DNA of two species is, the more recently they shared an ancestor.","29"],
+["How do bones show that species are related?","Related species can have the same bones in the same order, even when the body parts do different jobs, like an arm and a whale's flipper.","29"],
+["What can embryos show about ancestry?","Embryos of related animals, such as fish, birds, and mammals, share similar structures early in development.","29"],
+["What does the fossil record show?","How living things have changed over time, and which ones lived long ago.","29"],
+["How does where species live give evidence for evolution?","Similar species in separate places can be explained by a shared ancestor and by land that moved apart.","29"],
+["How do you read a family tree (cladogram)?","Each place where two lines meet is a common ancestor. The closer that point is to today, the more closely related the two species are.","29"],
+["What makes two animals the same species?","They can reproduce together, and their young can reproduce too.","29"],
+["Why do scientists use many kinds of evidence for evolution?","When fossils, DNA, bones, and embryos all point to the same answer, the claim is much stronger.","29"]],
+u8:[
+["What are Earth's four spheres?","Atmosphere: air. Biosphere: living things. Hydrosphere: water. Geosphere: rock, soil, and fossil fuels.","14, 34"],
+["How does photosynthesis move carbon?","From the atmosphere to the biosphere.","14, 34"],
+["How does cellular respiration move carbon?","From the biosphere to the atmosphere.","14, 34"],
+["How does decomposition move carbon?","From dead organisms to the soil and the air.","14, 34"],
+["How does combustion (burning) move carbon?","Burning fossil fuels moves carbon from the geosphere to the atmosphere.","14, 34"],
+["How do the oceans take in carbon?","Carbon dioxide from the air dissolves in the water. It moves from the atmosphere to the hydrosphere.","34"],
+["What is sedimentation in the carbon cycle?","Carbon gets buried and stored in rock layers for a very long time.","34"],
+["Does the total amount of carbon on Earth change?","No. The total stays the same, but the amount in each sphere can change.","34"],
+["How does cutting down forests change the carbon cycle?","It releases stored carbon, and fewer trees are left to take carbon dioxide out of the air.","34"],
+["What does it mean that life and Earth changed together?","Living things changed Earth's air, soil, and coasts. Those changes then affected which living things could survive.","35"],
+["How did cyanobacteria change Earth?","Their photosynthesis added oxygen to the air. Later, organisms that use oxygen could evolve.","35"],
+["Why did the ozone layer matter for life?","It blocks harmful UV radiation. It could form only after oxygen built up in the air.","35"],
+["How did plants change the land?","Their roots held soil in place, and they became food for other living things.","35"],
+["How can Earth change life?","Volcanoes, climate change, and moving continents create new habitats and cause extinctions.","35"]],
+u9:[
+["What is the independent variable (IV)?","The one thing the scientist changes on purpose. Think: “<b>I</b> change it.”","36"],
+["What is the dependent variable (DV)?","What the scientist measures. It <b>depends</b> on the change. Think: “<b>D</b>ata.”","36"],
+["What are constants?","Everything that is kept the same for every group, such as the same soil, the same light, and the same amount of time.","36"],
+["Why must scientists keep constants the same?","So only the independent variable can cause the difference. If two things change, you cannot tell which one caused the result.","36"],
+["What is a control group?","The group that does not get the treatment. You compare the other groups to it.","36"],
+["How is a control group different from a constant?","A control group is a <b>group</b> you compare to. A constant is a <b>condition</b> that is the same for all groups.","36"],
+["What is the experimental group?","The group that gets the treatment.","36"],
+["What sentence frame makes a good research question?","How does <b>[what I change]</b> affect <b>[what I measure]</b> in <b>[living thing]</b>?","36"],
+["How do you find the IV and DV in the question “How does light affect plant height?”","The IV comes before the word “affect” (light). The DV comes after it (plant height).","36"],
+["What makes a research question testable?","You can change one thing, measure another thing, and collect data to answer it.","36"],
+["Why is “Which flower is the prettiest?” not testable?","It asks for an opinion. “Pretty” cannot be measured. You could measure how many bees visit each flower.","36"],
+["How can you make a dependent variable easy to measure?","Add a number and a unit. “Growth” becomes “height in centimeters after 3 weeks.”","36"],
+["Where do the IV and DV go on a graph?","The independent variable goes on the bottom (x-axis). The dependent variable goes on the side (y-axis).","36"],
+["How can you make results more trustworthy?","Repeat the experiment, use more subjects or trials, and have other scientists review it.","36"]]
+};
+/* ---------- self-check: stem, [correct, wrong, wrong, wrong], why, card number to review ---------- */
+const K={
+u1:[
+["A DNA strand reads TAC. Which mRNA codon is made from it?",["AUG","ATG","UAC","GCA"],"T pairs with A, A pairs with U, and C pairs with G. mRNA never has a T.",2],
+["Where are amino acids joined to make a protein?",["at a ribosome","in the nucleus","in a chloroplast","at a stomate"],"mRNA leaves the nucleus and is read at a ribosome.",1],
+["One base in a gene changes, but the protein still works. What is the best explanation?",["The new codon may code for the same amino acid.","Proteins do not depend on the order of DNA bases.","The protein fixed the DNA after it was made.","Only changes in mRNA can affect a protein."],"Many amino acids have more than one codon. Some mutations change nothing in the protein.",4],
+["A high fever changes the shape of an enzyme. What will most likely happen?",["The enzyme will not fit its molecule, so the reaction slows.","The enzyme will become DNA and make more enzymes.","The enzyme will speed up every reaction in the body.","The enzyme will turn into a hormone and carry signals."],"An enzyme works only if its shape fits its molecule.",5],
+["Which two systems work together to deliver oxygen to muscle cells?",["respiratory and circulatory","digestive and excretory","nervous and digestive","endocrine and excretory"],"The respiratory system brings oxygen in. The circulatory system carries it to cells.",11],
+["You get hot and start to sweat. Your temperature returns to normal. What is this an example of?",["negative feedback","positive feedback","gene mutation","natural selection"],"The response (sweating) reverses the change (getting hot). That is negative feedback.",14],
+["After a meal, a person's pancreas does not release insulin. What will happen?",["Blood sugar will stay too high.","Blood sugar will drop too low.","The liver will stop storing DNA.","Cells will take in extra glucose."],"Insulin helps cells take in glucose. Without it, glucose stays in the blood.",15],
+["Which list goes from smallest to largest?",["cell, tissue, organ, organ system","tissue, cell, organ system, organ","organ, tissue, cell, organ system","cell, organ, tissue, organ system"],"Cells form tissues, tissues form organs, and organs form organ systems.",9]],
+u2:[
+["A plant is moved to a dark closet. Which process stops first?",["photosynthesis","cellular respiration","both processes at once","neither process"],"Photosynthesis needs light. Cellular respiration keeps going in the dark.",6],
+["Which substances does a plant take in for photosynthesis?",["carbon dioxide and water","oxygen and glucose","glucose and water","oxygen and carbon dioxide"],"Carbon dioxide and water go in. Glucose and oxygen come out.",0],
+["Which organisms carry out cellular respiration?",["plants, animals, and fungi","animals only","plants only","animals and fungi, but not plants"],"All of these need ATP, so all of them carry out cellular respiration.",6],
+["What is the energy in glucose changed into during cellular respiration?",["ATP and heat","light and oxygen","carbon and nitrogen","DNA and protein"],"Cells store some of the energy in ATP. The rest leaves as heat.",4],
+["A plant has plenty of light, water, and carbon dioxide but no nitrogen. What will it have trouble making?",["proteins","glucose","starch","oxygen"],"Proteins are made of amino acids, and amino acids need nitrogen. Glucose and starch do not.",8],
+["What are proteins built from?",["amino acids","simple sugars","fatty acids","nucleotides"],"Amino acids join in a chain to make a protein.",9],
+["Which statement about ecosystems is correct?",["Matter is recycled, but energy is not.","Energy is recycled, but matter is not.","Matter and energy are both recycled.","Matter and energy both leave as heat."],"Atoms are used again and again. Energy enters as light and leaves as heat.",11]],
+u3:[
+["Grass has 10,000 kcal of energy. About how much reaches the animals that eat grass?",["1,000 kcal","10,000 kcal","9,000 kcal","100 kcal"],"About 10% moves up one level. 10% of 10,000 is 1,000.",1],
+["Where does most of the energy at each level go?",["It is used to live and leaves as heat.","It is passed up to the next level.","It returns to the sun.","It is changed into new atoms."],"Living things use most of their energy to stay alive, and it leaves as heat.",2],
+["Tiny plankton take in mercury. Which animal will have the most mercury in its body?",["a large fish that eats smaller fish","a small fish that eats plankton","a shrimp that eats plankton","the plankton that took it in first"],"Mercury is passed up and becomes more concentrated at each level.",5],
+["Why do fish often die after a large algae bloom?",["The water does not have enough oxygen.","The algae hunt and eat the fish.","The water has too much sunlight.","The algae use up all the salt."],"Plants die and are broken down, and this uses up oxygen in the water.",8],
+["Zebra mussels from another country spread in a New York lake. Native mussels decrease. Why?",["The zebra mussels compete with them for food.","The zebra mussels turn into native mussels.","The native mussels chose to leave the lake.","The lake began to make new kinds of energy."],"Invasive species often outcompete native species for the same resources.",9],
+["In the food chain grass → rabbit → fox, what does the arrow from rabbit to fox mean?",["Energy moves from the rabbit to the fox.","The rabbit eats the fox.","The fox gives energy to the rabbit.","The rabbit turns into a fox."],"Arrows point the way energy moves: toward the one that eats.",0],
+["A city plants trees to clean the air, but this uses land people wanted for parking. What is the lost parking?",["a trade-off","a criterion","a control group","a producer"],"A trade-off is what you give up to get something else.",14]],
+u4:[
+["A deer population grows until food runs short. Then it levels off. What did the population reach?",["its carrying capacity","its niche","its community","its mutation rate"],"Carrying capacity is the most the environment can support over time.",0],
+["Which is an abiotic factor for a fish in a pond?",["water temperature","a heron that eats fish","insects the fish eats","plants where fish hide"],"Temperature is nonliving. The others are living things.",2],
+["Which ecosystem is most likely to recover after a disease kills one species?",["one with many different species","one with a single crop","one with only two species","one with no producers"],"With many species, others can fill the missing role.",5],
+["Sea otters eat sea urchins. Sea urchins eat kelp. If otters disappear, what will most likely happen?",["Urchins increase and kelp decreases.","Urchins decrease and kelp increases.","Urchins and kelp both increase.","Nothing changes for the kelp."],"Fewer predators means more urchins, and more urchins eat more kelp.",7],
+["A tick feeds on a moose. The tick benefits and the moose is harmed. What is this relationship?",["parasitism","mutualism","commensalism","competition"],"One benefits and one is harmed: parasitism.",9],
+["Which data would best show that swimming in a school helps fish survive?",["Fewer fish are eaten in schools than when alone.","Fish in schools are the same color as other fish.","Schools of fish live in warm and in cold water.","Fish in schools have the same number of bones."],"The data must connect being in a group to surviving.",13],
+["What is a limiting factor?",["something that keeps a population from growing","the largest animal in a food chain","a species that lives in only one place","the number of species in an area"],"Food, water, space, and predators can all limit a population.",1]],
+u5:[
+["A cell with 46 chromosomes divides by mitosis. What is made?",["two cells with 46 chromosomes each","two cells with 23 chromosomes each","four cells with 23 chromosomes each","four cells with 92 chromosomes each"],"Mitosis makes two identical cells, so the number stays the same.",0],
+["Why must eggs and sperm have half the number of chromosomes?",["so the zygote has the normal number","so the zygote has twice the normal number","so the egg is lighter and can move","so the baby has only the mother's genes"],"23 + 23 = 46, the normal human number.",15],
+["What makes a skin cell different from a nerve cell in the same person?",["They turn on different genes.","They have different DNA.","They have different chromosome numbers.","They came from different zygotes."],"Same DNA, but different genes are used, so different proteins are made.",3],
+["Which question would best clarify the role of DNA in a family trait?",["Do relatives with the trait share the same DNA sequence?","Do relatives with the trait live in the same house?","Do relatives with the trait enjoy the same foods?","Do relatives with the trait have the same job?"],"To clarify the role of DNA, the question must be about DNA.",6],
+["UV light causes a mutation in a farmer's skin cell. Can the farmer's children inherit it?",["No, because skin cells do not become eggs or sperm.","Yes, because all mutations are inherited.","Yes, because the children will also be in the sun.","No, because UV light cannot change DNA."],"Only DNA in eggs and sperm is passed to children.",9],
+["Scientists put a human insulin gene into bacteria. What can the bacteria do now?",["make human insulin","turn into human cells","stop using DNA","make human eggs"],"The bacteria read the gene and build the human protein.",11],
+["How does oxygen get from a mother to a fetus?",["It moves across the placenta.","The mother's blood flows into the fetus.","The fetus breathes air in the uterus.","The ovary makes it for the fetus."],"Materials pass across the placenta, but the two blood supplies do not mix.",16],
+["Cells in a person's lung divide without stopping. What can this cause?",["a tumor","a zygote","an antibody","a gamete"],"Uncontrolled cell division can form a tumor. This is cancer.",5]],
+u6:[
+["Birds with thick beaks survive a drought because they can crack hard seeds. What will most likely happen next?",["More young birds will hatch with thick beaks.","Adult birds with thin beaks will grow thicker ones.","All birds will decide to stop eating seeds.","Thick beaks will disappear from the island."],"Survivors reproduce and pass on their inherited trait.",3],
+["Which statement about evolution is correct?",["Populations change over many generations.","An animal changes its genes when it needs to.","Every animal in a population is the same.","Traits learned during life are passed on in DNA."],"Individuals do not evolve. Populations do.",5],
+["Which is needed for natural selection to happen?",["inherited differences between individuals","individuals that are all identical","food and space with no limits","an environment that never changes"],"If everyone is the same, no trait can become more common.",0],
+["White fur helps hares hide in snow. The snow melts earlier each year. What may happen to white fur?",["It may become a disadvantage in spring.","It will always be an advantage.","Each hare will choose a new color.","It will change the climate."],"Whether a trait helps depends on the environment.",6],
+["A canyon splits a squirrel population in two. After many generations, the groups look different. Why?",["Different traits helped on each side.","The canyon changed each squirrel's DNA at once.","The squirrels wanted to look different.","The two groups kept reproducing together."],"The groups were separated and faced different environments.",9],
+["In 10 years, the percent of green beetles in a forest rises from 20% to 70%. Birds eat fewer green beetles. What does this show?",["Green color is an advantage in this forest.","Brown beetles turned green to hide.","Birds changed the color of the beetles.","Green beetles cannot be inherited."],"The trait became more common because beetles with it survived and reproduced more.",7],
+["Which species is most at risk if its habitat changes quickly?",["one with a small population and little variation","one with a large population and high variation","one that lives in many habitats","one that eats many kinds of food"],"With little variation, it is less likely that some individuals can survive the change.",10]],
+u7:[
+["Species A and B have 2 DNA differences. Species A and C have 15. What does this suggest?",["A and B share a more recent ancestor.","A and C share a more recent ancestor.","A, B, and C are the same species.","B and C have no DNA in common."],"Fewer differences means a more recent common ancestor.",1],
+["A human arm, a bat wing, and a whale flipper have the same types of bones. What does this support?",["They share a common ancestor.","They do the same job.","They live in the same place.","They evolved from humans."],"The bones do different jobs but were inherited from the same ancestor.",2],
+["On a family tree, two lines meet at a point close to today. What does this mean?",["The two species are closely related.","The two species lived long ago.","One species ate the other.","One species is more advanced."],"A recent meeting point means a recent common ancestor.",6],
+["Which set gives the strongest support for common ancestry?",["DNA, fossils, and bones that agree","one fossil found in one place","two animals that are the same color","two animals that live in the same zoo"],"Many kinds of evidence that agree make a strong claim.",8],
+["Fossils in lower rock layers are usually older. What can scientists learn by comparing layers?",["how living things changed over time","what color each animal was","how animals planned to change","which animals will live in the future"],"Fossils in order show change over time.",4],
+["Early fish, bird, and mammal embryos have similar structures. What does this support?",["They share a common ancestor.","They will all grow into fish.","They have the same diet.","They all live in water as adults."],"Similar development is one line of evidence for shared ancestry.",3],
+["Two groups of birds can no longer have fertile young together. What are they now?",["two different species","the same species","a single population","common ancestors"],"Members of one species can reproduce together and have fertile young.",7]],
+u8:[
+["Which process takes carbon out of the atmosphere?",["photosynthesis","cellular respiration","combustion","decomposition"],"Plants take in carbon dioxide. The other three release it.",1],
+["A power plant burns coal. Where does the carbon move?",["geosphere to atmosphere","atmosphere to geosphere","hydrosphere to biosphere","biosphere to hydrosphere"],"Coal is in the geosphere. Burning it puts carbon dioxide into the air.",4],
+["The ocean takes in more carbon dioxide. Which sphere gains carbon?",["hydrosphere","atmosphere","geosphere","biosphere"],"The hydrosphere is Earth's water.",5],
+["Each year, 11 units of carbon enter the air and 6 units leave it. What happens to the carbon in the air?",["It increases by 5 units.","It decreases by 5 units.","It increases by 17 units.","It stays the same."],"11 in − 6 out = 5 more in the air.",7],
+["Why does cutting down a forest raise carbon dioxide in the air?",["Less photosynthesis, and stored carbon is released.","More photosynthesis, and more oxygen is used.","Trees make carbon that did not exist before.","The soil stops all decomposition."],"Trees store carbon and take in carbon dioxide. Losing them does both kinds of harm.",8],
+["Which living things first added large amounts of oxygen to Earth's air?",["cyanobacteria","dinosaurs","land plants","corals"],"Cyanobacteria carried out photosynthesis long before plants or animals existed.",10],
+["Which is an example of Earth changing life?",["A volcano causes a species to die out.","Plant roots hold soil in place on a hill.","Corals build a reef that protects a coast.","Bacteria add oxygen to the air."],"The volcano is part of Earth. The others are life changing Earth.",13]],
+u9:[
+["<span class=\"bg\"><b>The experiment:</b> Students grow bean plants in three groups. Group 1 gets 0 g of fertilizer. Group 2 gets 5 g. Group 3 gets 10 g. After 3 weeks, the students measure the height of each plant. </span>What is the independent variable in this experiment?",["the amount of fertilizer","the height of the plants","the number of weeks","the type of plant"],"It is the one thing the students changed on purpose.",0],
+["<span class=\"bg\"><b>The experiment:</b> Students grow bean plants in three groups. Group 1 gets 0 g of fertilizer. Group 2 gets 5 g. Group 3 gets 10 g. After 3 weeks, the students measure the height of each plant. </span>What is the dependent variable in this experiment?",["the height of the plants","the amount of fertilizer","the size of the pots","the brand of the fertilizer"],"It is what the students measured.",1],
+["<span class=\"bg\"><b>The experiment:</b> Students grow bean plants in three groups. Group 1 gets 0 g of fertilizer. Group 2 gets 5 g. Group 3 gets 10 g. After 3 weeks, the students measure the height of each plant. </span>Which factor should be a constant in this experiment?",["the amount of water each plant gets","the amount of fertilizer each plant gets","the height each plant reaches","the number of leaves each plant grows"],"Water could also change plant height, so every plant needs the same amount.",2],
+["<span class=\"bg\"><b>The experiment:</b> Students grow bean plants in three groups. Group 1 gets 0 g of fertilizer. Group 2 gets 5 g. Group 3 gets 10 g. After 3 weeks, the students measure the height of each plant. </span>Which plants are the control group in this experiment?",["Group 1 (0 g)","Group 2 (5 g)","Group 3 (10 g)","the tallest plants"],"The control group does not get the treatment.",4],
+["Which research question is testable?",["How does water temperature affect a fish's breathing rate?","Why are fish more interesting than birds?","Should people keep fish as pets?","Do fish enjoy living in warm water?"],"You can change the temperature and count breaths per minute. The others ask for opinions or feelings.",9],
+["What is the independent variable in this question? “How does exercise time affect heart rate in teenagers?”",["exercise time","heart rate","teenagers","beats per minute"],"The independent variable comes before the word “affect.”",8],
+["<span class=\"bg\"><b>The experiment:</b> A student has two bean plants. Plant A gets more light and more water than Plant B. After 3 weeks, Plant A is taller. The student says light made it grow more. </span>What is the problem with this experiment?",["Two things changed, so the cause is not clear.","The plant should have been measured in the dark.","The student should have changed three things.","Plant height can never be a dependent variable."],"Change only one thing. Keep everything else constant.",3],
+["Which change makes “Does sleep affect students?” a better research question?",["How do hours of sleep affect scores on a memory test?","Do students like to sleep late on weekends?","Why is sleep the best part of the day?","Is sleep good or bad for all people?"],"Now it has something to change (hours of sleep) and something to measure (test scores).",7]]
+};
+/* ---------- word help: [[word]] in a passage becomes a tap-to-define button ---------- */
+const G={
+hemoglobin:"The protein in red blood cells that carries oxygen.",receptor:"A protein that receives a signal, such as a hormone.",hormone:"A chemical signal carried in the blood.","bone marrow":"Soft tissue inside bones. It makes blood cells.",codon:"Three bases in a row. A codon stands for one amino acid or STOP.",
+compost:"Dead plant material that microbes break down.",microbes:"Living things too small to see, such as bacteria.","calcium carbonate":"A hard white mineral that contains carbon. Chalk is made of it.","percentage points":"The difference between two percents. From 20% to 15% is 5 percentage points.",
+DDT:"A poison once sprayed to kill insects.",larvae:"Young insects that look different from adults.","parts per million":"A way to measure very small amounts. 1 part per million is 1 piece out of 1,000,000.",kcal:"Kilocalorie, a unit of energy.",
+"closely related":"Sharing recent family members, so their DNA is very alike.","carrying capacity":"The largest population an environment can support over time.",
+"new mutations":"Changes in DNA that appear for the first time in a child.",inherited:"Passed from parent to child in DNA.",tuskless:"Born without tusks, and never grows them.",ivory:"The hard white material that tusks are made of.",
+"hoofed mammals":"Mammals with hoofs, such as pigs, cows, and hippos.","double pulley":"A shape with two grooves, like two wheels side by side.",GtC:"Billions of metric tons of carbon.",spheres:"The four parts of Earth: air, water, land, and living things.",herd:"A group of animals that live and move together.",nectar:"The sweet liquid that flowers make. Bees drink it.","ambush predators":"Hunters that hide and then attack by surprise.",testable:"You can answer it by collecting data.",wilt:"To droop because of too little water.",cyanobacteria:"Tiny bacteria that carry out photosynthesis."};
+
+/* ---------- graphs, drawn as SVG ---------- */
+const tx=(x,y,s,c,a)=>`<text x="${x}" y="${y}"${c?` class="${c}"`:''}${a?` text-anchor="${a}"`:''}>${s}</text>`;
+function bars(title,unit,max,step,rows,note){const L=52,T=52,B=218,W=440,sp=(W-L-8)/rows.length,y=v=>B-v/max*(B-T);let o='';
+for(let v=0;v<=max;v+=step)o+=`<line class="gr" x1="${L}" x2="${W-6}" y1="${y(v)}" y2="${y(v)}"/>`+tx(L-8,y(v)+5,v,'sm','end');
+rows.forEach((r,i)=>{const x=L+sp*i+sp/2,w=Math.min(sp*.66,84),l=r[0].split('|');o+=`<rect class="${r[2]}" x="${x-w/2}" y="${y(r[1])}" width="${w}" height="${B-y(r[1])}"/>`;
+if(r[3]!=null)o+=`<path class="wh" d="M${x},${y(r[3])}V${y(r[4])}M${x-9},${y(r[3])}h18M${x-9},${y(r[4])}h18"/>`+tx(x,B-9,r[1],'inb '+r[2]+'t','middle');else o+=tx(x,y(r[1])-7,r[1]+(unit[0]==='%'?'%':''),'b','middle');
+l.forEach((t,j)=>o+=tx(x,B+20+j*17,t,'','middle'))});
+return`<figure><svg viewBox="0 0 440 262" role="img" aria-label="${title}">${tx(4,18,title,'b')}${tx(4,38,unit,'sm')}${o}</svg>${note?`<figcaption>${note}</figcaption>`:''}</figure>`}
+function lines(title,unit,xt,ymax,step,ser,xl,h=250,extra=''){const L=56,T=50,B=h-46,W=440,R=372,x0=xt[0],x1=xt[xt.length-1],X=v=>L+(v-x0)/(x1-x0)*(R-L),y=v=>B-v/ymax*(B-T);let o='';
+for(let v=0;v<=ymax;v+=step)o+=`<line class="gr" x1="${L}" x2="${R}" y1="${y(v)}" y2="${y(v)}"/>`+tx(L-8,y(v)+5,v.toLocaleString('en-US'),'sm','end');
+xt.forEach(v=>o+=tx(X(v),B+20,v,'sm','middle'));
+ser.forEach(s=>{o+=`<polyline class="${s.c}l" points="${s.p.map(p=>X(p[0])+','+y(p[1])).join(' ')}"/>`+s.p.map(p=>`<circle class="${s.c}" r="4" cx="${X(p[0])}" cy="${y(p[1])}"/>`).join('');const e=s.p[s.p.length-1];if(s.n)o+=tx(X(e[0])+9,y(e[1])+5,s.n,'b')});
+(typeof extra==='function')&&(o+=extra(X,y,T,B));
+return`<figure><svg viewBox="0 0 440 ${h}" role="img" aria-label="${title}">${tx(4,18,title,'b')}${tx(4,37,unit,'sm')}${o}${xl?tx((L+R)/2,B+39,xl,'sm','middle'):''}</svg></figure>`}
+const YR=[2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019];
+const WO=[30,21,23,24,19,16,9,8,9,3,2,2,2,14].map((v,i)=>[YR[i],v]).concat([[2022,28],[2023,31],[2024,30],[2026,37]]);
+const MO=[385,450,650,530,510,515,750,975,1050,1250,1300,1600,1500,2060].map((v,i)=>[YR[i],v]).concat([[2020,1876],[2022,1346],[2023,967],[2024,840],[2026,524]]);
+const treeSvg=(labels)=>`<g class="tr">${[[320,215,70],[320,215,570],[383,170,195],[445,125,320],[508,80,445]].map(([x,y,t])=>`<path d="M${x},${y}L${t},36"/>`).join('')}</g>${[[320,215,1],[383,170,2],[445,125,3],[508,80,4]].map(([x,y,n])=>`<circle class="nd" cx="${x}" cy="${y}" r="15"/>${labels?tx(x,y+6,n,'nn','middle'):''}`).join('')}`;
+const carbonFig=`<figure><svg viewBox="0 0 440 330" role="img" aria-label="Where carbon moved each year">${tx(4,18,'Model 7. Where carbon moved each year','b')}${tx(4,37,'GtC per year, average for 2015 to 2024','sm')}
+<rect class="atm" x="4" y="50" width="432" height="48" rx="10"/>${tx(220,80,'Atmosphere: gained 5.6 every year','b','middle')}
+<rect class="geo" x="4" y="262" width="118" height="60" rx="10"/>${tx(63,287,'Geosphere','b','middle')}${tx(63,307,'coal, oil, gas','sm','middle')}
+<rect class="bio" x="132" y="262" width="180" height="60" rx="10"/>${tx(222,287,'Biosphere','b','middle')}${tx(222,307,'forests and soils','sm','middle')}
+<rect class="hyd" x="322" y="262" width="114" height="60" rx="10"/>${tx(379,287,'Hydrosphere','b','middle')}${tx(379,307,'oceans','sm','middle')}
+<defs><marker id="cf" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path class="arh" d="M0,0L10,5L0,10z"/></marker></defs>
+<g class="arw">${[[22,1],[150,1],[240,0],[340,0]].map(([x,u])=>`<path marker-end="url(#cf)" d="${u?`M${x},260V104`:`M${x},100V256`}"/>`).join('')}</g>
+${[[30,'A','9.8','burning','fossil fuels'],[158,'B','1.4','cutting','forests'],[248,'C','2.4','photo-','synthesis'],[348,'D','3.2','ocean','absorption']].map(([x,l,v,a,b])=>tx(x,150,l+': '+v,'b')+tx(x,172,a,'sm')+tx(x,190,b,'sm')).join('')}</svg></figure>`;
+const tiers=(h,sub,rows,cls)=>`<div class="tier ${cls}"><b>${h}</b><small>${sub}</small>${rows.map(([n,v,w])=>`<div style="width:${w}%"><span>${n}</span><strong>${v}</strong></div>`).join('')}</div>`;
+const tab=(cap,head,rows)=>`<div class="scroll"><table class="dt"><caption>${cap}</caption><tr>${head.map(h=>`<th>${h}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
+
+/* ---------- Regents practice. w = the question number on the printed worksheet.
+   mc: choices are [text, feedback, trap]; a = index of the right choice. Traps: B backward, D does not match the data, P on purpose ---------- */
+const R={
+u1:[{read:`<p>Eero Mäntyranta was a cross-country skier from Finland. He won seven Olympic medals in the 1960s. His blood carried much more [[hemoglobin]] than normal.</p>
+<p>Many of his relatives had the same trait. Scientists found the cause in a gene called <b>EPOR</b>. This gene codes for a [[receptor]] on the surface of [[bone marrow]] cells. The [[hormone]] EPO fits into the receptor. This tells the cell to make red blood cells. One end of the receptor works like an <b>off switch</b>.</p>
+<p>Affected relatives also had <b>low or low-normal</b> levels of EPO in their blood.</p>`,
+data:tab('Table 1. One [[codon]] in the EPOR gene',['','Unaffected','Affected'],[['DNA (template)','ACC','ATC'],['mRNA codon','UGG','UAG'],['Amino acid or signal','tryptophan','STOP'],['Receptor length','508 amino acids','438 amino acids']])+bars('Graph 1. Hemoglobin in one Finnish family','g/L',250,50,[['Women|unaffected',138,'f1',124,153],['Women|affected',191,'f2',177,200],['Men|unaffected',154,'f1',136,174],['Men|affected',204,'f2',183,231]],'Bar = average. The thin line runs from the lowest to the highest value.'),
+q:[
+{t:'num',w:4,q:'Use Graph 1. On average, how much more hemoglobin did affected men have than unaffected men?',pre:'204 − 154 =',un:'g/L',lo:50,hi:50,why:'204 − 154 = 50 g/L more hemoglobin.'},
+{t:'mc',w:5,q:'Which explanation best connects the change in DNA to the trait in this family?',a:1,o:[
+['The DNA change added amino acids to the receptor, so the receptor could carry more oxygen.','Table 1 shows the affected receptor is shorter (438, not 508). Also, hemoglobin carries oxygen, not the receptor.','D'],
+['The DNA change caused an early STOP, so the receptor was shorter and lost its off switch.','Yes. ACC → ATC makes the codon UAG, which means STOP. The end of the receptor with the off switch is never built.'],
+['The extra hemoglobin changed the EPOR gene, so the cells began to make a shorter receptor.','This is backward. DNA leads to proteins and traits. A trait does not rewrite the DNA.','B'],
+['The DNA change stopped the kidneys from making EPO, so no red blood cells were made.','The changed gene codes for the receptor, not for EPO. And this family has more hemoglobin, not less.','D']]},
+{t:'mc',w:6,q:'Which statement describes how body systems interact to give a skier\'s leg muscles energy during a race?',a:2,o:[
+['The muscular system releases oxygen, and the circulatory system carries it to the lungs.','Muscles use oxygen. They do not release it. Carbon dioxide is what goes back to the lungs.','B'],
+['The digestive system absorbs oxygen from food, and the nervous system carries it to muscle cells.','Oxygen enters through the lungs. The nervous system carries signals, not oxygen.'],
+['The respiratory system takes in oxygen, and the circulatory system carries it to muscle cells.','Yes. Muscle cells then use the oxygen in cellular respiration to make ATP.'],
+['The circulatory system makes oxygen in red blood cells, and the respiratory system stores it.','Red blood cells carry oxygen, but no body system makes it. It comes from the air.']]},
+{t:'cr',w:7,q:'Affected relatives have a lot of hemoglobin but low levels of EPO. Use the feedback loop to explain why their EPO is low.',st:'When there is enough oxygen in the blood, the kidneys…',pts:['I said the blood already carries plenty of oxygen','I said the kidneys release less EPO because of this'],sam:'Their blood already carries plenty of oxygen because they have so much hemoglobin. The kidneys sense this and release less EPO. This is negative feedback.'},
+{t:'mc',w:8,q:'Which question would best clarify the role of DNA in passing this trait from parents to children?',a:0,o:[
+['Do children with high hemoglobin have the same EPOR base change as an affected parent?','Yes. It asks about DNA in both the parent and the child, and links it to the trait.'],
+['Do children with high hemoglobin spend more hours each week training than other children?','This is about training, not DNA.'],
+['Does skiing at high altitude change the EPOR gene in a skier\'s bone marrow cells?','A gene in a bone marrow cell is not passed to children. This also says a behavior changes the gene.','B'],
+['Does the amount of hemoglobin in a parent\'s blood change after eating foods with iron?','This is about food, not DNA or children.']]}]}],
+
+u2:[{read:`<p>In September 1991, eight people were sealed inside <b>Biosphere 2</b>. It is a huge glass building in Arizona. It held a farm, a rainforest, and a small ocean. The plan was simple. Plants would make all the oxygen the people needed.</p>
+<p>It did not work. The oxygen level fell month after month. The crew felt tired and had trouble climbing stairs.</p>`,
+data:tab('Table 2. What scientists measured',['Evidence','Result'],[['Oxygen in the air, September 1991','20.9%'],['Oxygen in the air, January 1993','14.5%'],['Outdoor sunlight that got through the glass','About 45%'],['Soil','Full of [[compost]] and the [[microbes]] that break it down'],['Carbon dioxide in the air','Rose much less than expected'],['Concrete walls','Had new [[calcium carbonate]], which contains carbon']]),
+q:[
+{t:'num',w:10,q:'How many [[percentage points]] did the oxygen level drop?',pre:'20.9 − 14.5 =',un:'percentage points',lo:6.4,hi:6.4,why:'20.9 − 14.5 = 6.4 percentage points.'},
+{t:'mc',w:11,q:'Which claim best explains why the oxygen level dropped?',a:2,o:[
+['Plants used oxygen for photosynthesis faster than the microbes could release it.','Photosynthesis releases oxygen. It does not use it up.','B'],
+['Microbes in the soil used oxygen for photosynthesis because they had no sunlight.','Photosynthesis needs light and makes oxygen. These microbes carry out cellular respiration.','B'],
+['Microbes in the soil used oxygen for cellular respiration faster than plants released it.','Yes. The rich soil fed huge numbers of microbes, and they used up oxygen.'],
+['The people and plants turned the oxygen into glucose and stored it in the compost.','Glucose is made from carbon dioxide and water, not from oxygen gas.']]},
+{t:'cr',w:12,q:'Use the sunlight data to explain why the plants could not keep up.',st:'Only about 45% of the sunlight got in, so the plants…',pts:['I used the number 45% (or said less than half)','I said the plants did less photosynthesis','I said less oxygen was released'],sam:'Only about 45% of the sunlight got through the glass. The plants had less light energy, so they did less photosynthesis and released less oxygen.'},
+{t:'mc',w:13,q:'Which path best shows how carbon moved through Biosphere 2?',a:0,o:[
+['compost in the soil → carbon dioxide in the air → calcium carbonate in the concrete','Yes. Microbes released carbon dioxide from the compost, and the concrete took it in.'],
+['calcium carbonate in the concrete → oxygen in the air → compost in the soil','Oxygen gas has no carbon in it. Also, the calcium carbonate was new, so it came last.','B'],
+['oxygen in the air → glucose in the microbes → sunlight in the glass','Sunlight is energy. It is not made of carbon.'],
+['carbon dioxide in the air → oxygen in the plants → compost in the concrete','Oxygen gas has no carbon in it, and compost is in the soil, not the concrete.','D']]},
+{t:'mc',w:14,q:'Crops on the farm took in nitrogen from the soil. Which statement explains how the crops used it to grow?',a:3,o:[
+['Nitrogen gave the plants energy, so they no longer needed light to make glucose.','Plants get energy from light. Nitrogen is a building material, not an energy source.'],
+['Nitrogen was changed into carbon, which the plants then used to build starch.','One element does not turn into another. Starch has no nitrogen in it.'],
+['Nitrogen joined with oxygen to form glucose, which was stored as protein in the leaves.','Glucose has only carbon, hydrogen, and oxygen.'],
+['Nitrogen joined with atoms from sugar to form amino acids, which build proteins.','Yes. Sugar supplies carbon, hydrogen, and oxygen. The soil supplies the nitrogen.']]},
+{t:'cr',w:15,q:'In 1993, engineers pumped extra oxygen into the building. Explain why this helped the crew but did not fix the cause of the problem.',st:'The extra oxygen let the crew… However, the microbes…',pts:['I said the crew needed oxygen for cellular respiration (or energy)','I said the microbes were still using up oxygen'],sam:'The extra oxygen let the crew carry out enough cellular respiration to have energy. However, the microbes in the soil were still using oxygen faster than the plants released it, so the level could drop again.'}]}],
+
+u3:[{read:`<p>For years, planes sprayed a poison called [[DDT]] on Long Island salt marshes to kill mosquitoes. DDT breaks down very slowly. Animals store it in their body fat instead of getting rid of it.</p>
+<p>In 1967, scientists measured DDT in living things from the marsh. The birds had the most. DDT makes birds lay eggs with thin shells that break. The United States banned most uses of DDT in 1972.</p>`,
+data:`<figure><p class="ft">Model 3. Two patterns in food chains</p><div class="tiers">${tiers('Energy','Silver Springs, Florida. [[kcal]] per m² per year',[['Top carnivores','21',46],['Carnivores','383',62],['Herbivores','3,368',80],['Producers','20,810',100]],'en')}${tiers('DDT','Long Island marsh. [[parts per million]]',[['Cormorant (bird)','26.4',100],['Needlefish','2.07',100],['Silverside (small fish)','0.23',100],['Plankton','0.04',100]],'dd')}</div></figure>`,
+q:[
+{t:'num',w:17,q:'What percent of the energy in the herbivores reached the carnivores? Round to the nearest whole number.',pre:'383 ÷ 3,368 × 100 =',un:'%',lo:11,hi:11.4,why:'383 ÷ 3,368 × 100 = 11.4, which rounds to 11%. This is close to the 10% rule.'},
+{t:'mc',w:18,q:'Which statement best explains the energy pattern in Model 3?',a:1,o:[
+['Energy is recycled from the top carnivores back to the producers each year.','Matter is recycled. Energy is not. New energy must come from the sun.'],
+['Organisms use most of their energy to live, and much of it leaves as heat.','Yes. Only a small part is left for the next level.'],
+['Top carnivores eat more often than herbivores, so they use up the producers.','Top carnivores do not eat the producers.','D'],
+['Producers take energy from herbivores, so less energy is left for carnivores.','Energy moves from producers to herbivores, not the other way.','B']]},
+{t:'mc',w:19,q:'Which statement best explains the DDT pattern in Model 3?',a:3,o:[
+['Larger animals make their own DDT to protect themselves from predators.','DDT is a human-made poison. No animal makes it.','P'],
+['DDT turns into energy at each level, so the birds have the most energy.','DDT is matter, not energy. Top levels have the least energy.','D'],
+['Birds were sprayed directly, but the plankton and fish were never exposed.','Model 3 shows DDT in the plankton (0.04) and the fish (0.23 and 2.07).','D'],
+['DDT stays in body fat, so an animal keeps the DDT from all the prey it eats.','Yes. Each bird eats many fish and stores the DDT from all of them. This is biomagnification.']]},
+{t:'vn',w:20,q:'A student claims: <i>“DDT and energy move through a food chain in the same pattern.”</i> Evaluate the claim. Use one number from each side of Model 3.',ok:['n'],st:'Going up the food chain, energy… but DDT…',pts:['I used a number from the energy side','I used a number from the DDT side','I said energy goes down and DDT goes up'],sam:'Not valid. Going up the food chain, energy decreases from 20,810 to 21 kcal, but DDT increases from 0.04 to 26.4 parts per million. The patterns are opposite.'},
+{t:'cr',w:21,q:'A town still needs fewer mosquitoes. Choose the solution that best controls mosquitoes <b>and</b> protects biodiversity. Explain your choice and include one trade-off.'+`<ul class="sol"><li><b>A. Bti bacteria.</b> Kills mosquito [[larvae]] but harms few other animals. It must be added again and again.</li><li><b>B. Drain the marsh.</b> Removes the water where mosquitoes lay eggs. It destroys habitat for fish and birds.</li><li><b>C. A smaller amount of DDT.</b> Kills adult mosquitoes. It can still build up over time.</li></ul>`,st:'Solution ___ is best because… One trade-off is…',pts:['I chose a solution and said how it controls mosquitoes','I explained how it protects biodiversity','I named one trade-off'],sam:'Solution A is best because Bti kills mosquito larvae but harms few other animals, so the food web stays healthy. One trade-off is that it must be added again and again, which takes time and money.'}]}],
+
+u4:[{read:`<p>Isle Royale is an island in Lake Superior. Scientists have counted its wolves and moose since 1958. Wolves eat moose, and moose eat balsam fir trees.</p>
+<p>Wolves first reached the island by walking across winter ice. Warmer winters mean the ice forms less often, so new wolves rarely arrive. The wolves on the island became [[closely related]] to each other. By 2016, only two were left.</p>
+<p>In 2018 and 2019, the National Park Service brought 19 wolves to the island.</p>`,
+data:lines('Graph 2. Wolves on Isle Royale','Number of wolves',[2006,2010,2014,2018,2022,2026],40,10,[{c:'f2',p:WO}],'',210,(X,y,T,B)=>`<rect class="mk" x="${X(2018.6)}" y="${T}" width="${X(2019.4)-X(2018.6)}" height="${B-T}"/>`+tx(X(2018.3),T+18,'19 wolves added','sm','end'))+lines('Graph 2. Moose on Isle Royale','Number of moose. 2011: 515. 2019: 2,060. 2026: 524.',[2006,2010,2014,2018,2022,2026],2500,500,[{c:'f3',p:MO}],'Year',250,(X,y,T,B)=>`<rect class="mk" x="${X(2018.6)}" y="${T}" width="${X(2019.4)-X(2018.6)}" height="${B-T}"/>`),
+q:[
+{t:'num',w:24,q:'About how many times larger was the moose population in 2019 than in 2011?',pre:'2,060 ÷ 515 =',un:'times larger',lo:4,hi:4,why:'2,060 ÷ 515 = 4. The moose population became 4 times larger.'},
+{t:'mc',w:25,q:'Which statement is best supported by Graph 2?',a:0,o:[
+['Moose increased while there were few wolves and decreased after wolves were added.','Yes. Moose peaked at 2,060 in 2019 and fell to 524 by 2026.'],
+['Moose and wolves both increased every year from 2012 to 2026.','Moose fell after 2019, and wolves fell until 2016.','D'],
+['Moose decreased from 2012 to 2018 because the wolf population was growing.','From 2012 to 2018, moose went up and wolves went down.','D'],
+['Moose stayed at the same number after 19 wolves were added to the island.','Moose dropped from 2,060 to 524.','D']]},
+{t:'mc',w:26,q:'In 2023, scientists reported that many moose were starving. Which explanation connects this to [[carrying capacity]]?',a:2,o:[
+['Wolves ate the balsam fir trees, so the island could support more moose.','Wolves eat moose, not trees.'],
+['Moose chose to eat less, so the carrying capacity of the island went up.','Animals do not choose to starve. Less food lowers the carrying capacity.','P'],
+['Too many moose ate the trees, so there was not enough food for them all.','Yes. The moose population had gone over the number the island could feed.'],
+['The island had no limiting factors, so the moose population kept growing.','Food was a limiting factor, and the population was falling by 2023.','D']]},
+{t:'cr',w:27,q:'An adult moose can weigh about 10 times as much as a wolf. Explain how living in a pack increases a wolf\'s chance to survive <b>and</b> reproduce.',st:'Hunting in a pack helps wolves… This gives them more… so they can…',pts:['I said a pack can catch prey that is too large for one wolf','I connected more food to surviving','I connected it to having or raising pups'],sam:'Hunting in a pack helps wolves bring down a moose, which is too large for one wolf. This gives them more food, so they can live longer and raise more pups.'},
+{t:'mc',w:28,q:'Why was the small, closely related wolf population at high risk of dying out?',a:1,o:[
+['Closely related wolves cannot hunt in packs, so each wolf had to find its own food.','Packs are usually families. Related wolves hunt together.'],
+['Low genetic variation made harmful traits more common in the population.','Yes. When close relatives mate, harmful traits show up more often.'],
+['Living on an island caused the wolves to change their genes to match the moose.','Animals cannot change their genes on purpose.','P'],
+['High genetic variation caused the wolves to become many different species.','The wolves had low variation, and they stayed one species.','D']]},
+{t:'vn',w:29,q:'Claim: <i>“Bringing 19 wolves to Isle Royale helped make the ecosystem more stable.”</i> Evaluate the claim. Use numbers from Graph 2.',ok:['v','n'],st:'The data show that wolves changed from ___ to ___, and moose…',pts:['I used at least one number for wolves or moose','I explained how the numbers support the box I checked'],sam:'Either box can earn the point if your numbers support it. Valid: wolves rose from 2 to 37, and moose fell from 2,060 to 524, close to the 2011 number (515). Not valid: moose are still falling fast, so the populations are not steady yet.'}]}],
+
+u5:[{read:`<p>Most of your DNA is an exact copy of your parents' DNA. A few letters are brand new. These [[new mutations]] are not found in either parent's body cells.</p>
+<p>In 2017, scientists in Iceland read the DNA of 1,548 people and both of their parents. Each person had about <b>70</b> new mutations. Most new mutations have no effect. A few cause disease, and a few may be helpful.</p>
+<p>The cells that make sperm keep dividing all through a man's adult life. Each time a cell divides, it must copy its DNA. Egg cells work differently. They do not keep dividing after birth.</p>`,
+data:lines('Graph 3. New mutations and a parent\'s age','Extra new mutations, compared with a parent aged 20',[20,25,30,35,40],35,5,[{c:'f2',n:'Father',p:[20,25,30,35,40].map(a=>[a,(a-20)*1.51])},{c:'f3',n:'Mother',p:[20,25,30,35,40].map(a=>[a,(a-20)*.37])}],'Parent\'s age when the child was conceived (years)',290),
+q:[
+{t:'num',w:31,q:'Use Graph 3. About how many <b>extra</b> new mutations does a child get from a 40-year-old father, compared with a 20-year-old father?',pre:'About',un:'extra mutations',lo:29,hi:31,why:'At age 40, the father line is at about 30. The mother line is only at about 7.'},
+{t:'mc',w:32,q:'Which explanation best accounts for the difference between the two lines in Graph 3?',a:3,o:[
+['Sperm cells have more chromosomes than egg cells, so they carry more mutations.','Sperm and eggs each have 23 chromosomes.'],
+['Fathers need more mutations as they age, so their cells begin to make them.','Mutations are random mistakes. They do not happen because they are needed.','P'],
+['Egg cells divide more often than sperm-making cells, so they remove mutations.','The reading says the opposite: egg cells do not keep dividing.','D'],
+['Sperm-making cells copy their DNA more often, so more copying errors occur.','Yes. More cell divisions means more chances for mistakes in copying.']]},
+{t:'mc',w:33,q:'Which mutation could be passed on to a person\'s child?',a:1,o:[
+['sunlight damages the DNA in a skin cell on the father\'s arm','Skin cells are body cells. They never become eggs or sperm.'],
+['a copying error happens in a cell that becomes a sperm','Yes. The sperm carries the change into the zygote.'],
+['a chemical damages the DNA in one of the mother\'s lung cells','Lung cells are body cells. They are not passed to children.'],
+['a copying error happens in the father\'s liver while it heals','Liver cells are body cells. They are not passed to children.']]},
+{t:'cr',w:34,q:'A muscle cell and a nerve cell in the same person have the same DNA. Explain how they can look different and do different jobs.',st:'Both cells have the same genes, but each cell…',pts:['I said the cells turn on (express) different genes','I said they make different proteins'],sam:'Both cells have the same genes, but each cell turns on different genes. This means they make different proteins, so they look different and do different jobs.'},
+{t:'mc',w:35,q:'A child has a trait that neither parent has. Which question would best clarify the role of DNA in this trait?',a:2,o:[
+['Did the child want to have a trait that was different from the parents?','Traits do not appear because someone wants them.','P'],
+['Did the child\'s proteins change the DNA after the child was born?','This is backward. DNA has the instructions for proteins.','B'],
+['Does the child have a DNA sequence that is not found in either parent\'s body cells?','Yes. This checks for a new mutation and links DNA to the trait.'],
+['Does the child have more chromosomes in the skin cells than in the muscle cells?','All body cells in a person have the same number of chromosomes.']]},
+{t:'cr',w:36,q:'Claim: <i>“Errors in DNA copying can create genetic variation that is inherited.”</i> Defend this claim. Use one piece of data from the reading or from Graph 3.',st:'The data show… This supports the claim because…',pts:['I used a number from the reading or the graph','I said the change must be in an egg or sperm (or a cell that makes them) to be inherited'],sam:'The data show that a 40-year-old father passes on about 30 more new mutations than a 20-year-old father. This supports the claim because his sperm-making cells copied their DNA more times, and the errors were in the sperm that made the child.'},
+{t:'mc',w:37,q:'Doctors tell pregnant patients not to drink alcohol. Which statement explains why?',a:0,o:[
+['Alcohol can pass through the placenta and harm cells as the baby\'s organs form.','Yes. Harmful substances can cross the placenta, just like oxygen and nutrients.'],
+['The mother\'s blood mixes with the baby\'s blood, so the baby\'s heart pumps alcohol.','The two blood supplies do not mix. Substances cross the placenta.'],
+['Alcohol changes the zygote from 46 chromosomes to 23 chromosomes.','Meiosis halves the chromosome number, not alcohol.'],
+['The baby drinks the alcohol through the ovary, where the baby develops.','The baby develops in the uterus. Ovaries make eggs.']]}]}],
+
+u6:[{read:`<p>Most African elephants have tusks. They use them to dig for water and strip bark from trees. A few females are born [[tuskless]]. This trait is [[inherited]]. Male elephants without tusks are very rare.</p>
+<p>From 1977 to 1992, there was a war in Mozambique. Hunters killed elephants in Gorongosa National Park and sold the [[ivory]] from their tusks. The elephant population fell from <b>2,542</b> in 1972 to <b>242</b> in 2000.</p>
+<p>During the war, females without tusks were about <b>5 times</b> as likely to survive as females with tusks.</p>`,
+data:bars('Graph 4. Tuskless female elephants','% of females with no tusks',60,10,[['Before|the war',18.5,'f1'],['War|survivors',50.9,'f2'],['Born after|the war',33,'f3']]),
+q:[
+{t:'num',w:39,q:'What percent of the elephant population was lost between 1972 and 2000? Round to the nearest whole number.',pre:'(2,542 − 242) ÷ 2,542 × 100 =',un:'%',lo:90,hi:91,why:'2,300 elephants were lost. 2,300 ÷ 2,542 × 100 = about 90%.'},
+{t:'mc',w:40,q:'Which explanation best accounts for the change in Graph 4 from before the war to the war survivors?',a:1,o:[
+['Elephants lost their tusks during the war because they needed to hide from hunters.','An elephant cannot drop a trait because it needs to. Tuskless females were born that way.','P'],
+['Hunters killed elephants with tusks, so more of the survivors were tuskless.','Yes. The hunters removed elephants with tusks, so tuskless females made up a bigger share.'],
+['The war changed the DNA of adult females, so their tusks stopped growing.','The trait was already there before the war (18.5%). It was not caused by the war.','D'],
+['Females without tusks had more food, so they grew larger than the others.','The reading says nothing about size. The advantage was not being hunted.','D']]},
+{t:'mc',w:41,q:'Which evidence best supports the claim that tusklessness is inherited?',a:3,o:[
+['The elephant population fell from 2,542 to 242 between 1972 and 2000.','True, but it is about population size, not about inheriting a trait.'],
+['Elephants use their tusks to dig for water and to strip bark from trees.','True, but it is about how tusks are used.'],
+['Hunters sold ivory from elephants that lived in Gorongosa National Park.','True, but it is about hunting, not inheritance.'],
+['Many females born after the war had no tusks, even though the hunting had slowed.','Yes. The trait passed from mothers to daughters who were never hunted.']]},
+{t:'mc',w:42,q:'Before the war, having tusks was helpful. During the war, having tusks was harmful. What does this show?',a:0,o:[
+['Whether a trait is an advantage depends on the environment.','Yes. The trait stayed the same, but the environment changed.'],
+['Traits that are helpful will always become more common.','Tusks were helpful, but they became less common during the war.','D'],
+['Individual animals can switch traits when the environment changes.','Animals cannot switch inherited traits.','P'],
+['A trait must be new to be an advantage in an environment.','Tusklessness was already there before it became an advantage.','D']]},
+{t:'cr',w:43,q:'Suppose there is no more hunting for many generations. Predict what will happen to the percent of tuskless females. Explain your prediction using evidence.',st:'I predict the percent will… because tusks help elephants…',pts:['I made a clear prediction','I explained it with the environment or how tusks are used','I used evidence from the reading or Graph 4'],sam:'I predict the percent will go down because tusks help elephants dig for water and get bark. Without hunting, females with tusks would survive and reproduce more. The percent already dropped from 50.9% to 33% in females born after the war.'}]}],
+
+u7:[{read:`<p>Whales breathe air and feed milk to their young, just like land mammals. Scientists asked where whales came from. They found answers in rocks and in DNA.</p>
+<p><i>Pakicetus</i> had an ankle bone shaped like a [[double pulley]]. The only other animals with this ankle bone are [[hoofed mammals]].</p>
+<p>Scientists also compared the DNA of living mammals. Whale DNA matched hippo DNA more closely than it matched the DNA of camels, pigs, or cows.</p>`,
+data:`<figure><svg viewBox="0 0 640 245" role="img" aria-label="Family tree of camel, pig, cow, hippo and whale" class="big">${['Camel','Pig','Cow','Hippo','Whale'].map((n,i)=>tx(70+i*125,24,n,'tn','middle')).join('')}${treeSvg(1)}</svg><figcaption>Model 6. Each numbered circle is a common ancestor. The top is today. The bottom is long ago.</figcaption></figure>`+tab('Table 4. Whale fossils and a whale today',['Animal','When','Back legs','Where'],[['<i>Pakicetus</i>','50 million years ago','Four long legs for walking','Land, near water'],['<i>Ambulocetus</i>','48 million years ago','Shorter legs, large feet','Land and water'],['<i>Dorudon</i>','40 million years ago','Tiny legs, too small for walking','Ocean'],['Whale','Today','None outside; small hip bones inside','Ocean']]),
+q:[
+{t:'num',w:44,q:'Use Model 6. Which numbered circle is the most recent common ancestor of the <b>hippo and the whale</b>?',pre:'Circle',un:'',lo:4,hi:4,why:'Follow both lines down from the hippo and the whale. They first meet at circle 4.'},
+{t:'mc',w:45,q:'What does the ankle bone of <i>Pakicetus</i> show?',a:2,o:[
+['<i>Pakicetus</i> needed a new ankle bone, so its body made one to help it swim.','Bodies do not make new bones because they need them.','P'],
+['Hoofed mammals evolved from whales that left the ocean 50 million years ago.','This is backward. The oldest animal in Table 4 lived on land.','B'],
+['Whales and hoofed mammals inherited this bone from a common ancestor.','Yes. A special bone shared by both groups points to a shared ancestor.'],
+['All animals that live near water have ankle bones with the same shape.','The reading says only hoofed mammals share this bone.','D']]},
+{t:'mc',w:46,q:'A scientist compares the same gene in a whale and in four other mammals. Based on Model 6, which mammal should have the <b>fewest</b> differences from the whale?',a:3,o:[['camel','The camel line splits off first, so it should have the most differences.','D'],['pig','The pig line splits off before the cow and hippo lines.','D'],['cow','Close, but the hippo and whale share a more recent ancestor.'],['hippo','Yes. The hippo and whale share the most recent common ancestor.']]},
+{t:'cr',w:47,q:'Describe <b>two different kinds</b> of evidence that whales share an ancestor with hoofed mammals.',st:'One kind of evidence is from fossils:… Another kind is from DNA:…',pts:['I described fossil evidence, such as the ankle bone','I described DNA evidence'],sam:'Fossils: Pakicetus had the same double-pulley ankle bone as hoofed mammals. DNA: whale DNA matches hippo DNA more closely than it matches the DNA of other mammals.'},
+{t:'cr',w:48,q:'Use natural selection to explain why the back legs in Table 4 got smaller over millions of years.',st:'In the water, individuals with smaller back legs… They survived and… Over many generations…',pts:['I said some individuals were born with smaller back legs','I said they survived and reproduced more in the water','I said the trait became more common over many generations'],sam:'In the water, individuals born with smaller back legs could swim better. They survived and had more young, who inherited the trait. Over many generations, small back legs became more common.'}]}],
+
+u8:[{read:`<p>The total amount of carbon on Earth stays the same, but carbon moves between the [[spheres]].</p><p>In 1750, the air had about 278 parts per million of carbon dioxide. In 2024, it had about 423 parts per million.</p>
+<p>Living things have also changed Earth's air for billions of years. Model 8 shows some of the biggest steps.</p>`,
+data:carbonFig+tab('Model 8. Life and air change together (approximate dates)',['When','What happened'],[['2.7 billion years ago','[[cyanobacteria]] carry out photosynthesis'],['2.4 billion years ago','Oxygen starts to build up in the air'],['0.6 billion years ago','First animals'],['0.47 billion years ago','Plants spread onto land'],['Today','Air is 21% oxygen']]),
+q:[
+{t:'num',w:50,q:'Use Model 7. How much carbon was released into the atmosphere each year in all? Add arrows A and B.',pre:'9.8 + 1.4 =',un:'GtC per year',lo:11.2,hi:11.2,why:'9.8 + 1.4 = 11.2 GtC. The air kept 5.6 of it, which is 50%.'},
+{t:'mc',w:51,q:'Which statement uses Model 7 to explain why carbon dioxide in the air is increasing?',a:1,o:[
+['The oceans release 3.2 GtC each year, which is more than any other source.','Arrow D points into the ocean. The ocean takes carbon in.','B'],
+['Burning fossil fuels moves 9.8 GtC each year from the geosphere to the atmosphere.','Yes. This is the largest arrow into the air.'],
+['Forests release 2.4 GtC each year as they carry out photosynthesis.','Photosynthesis takes carbon out of the air. Arrow C points into the biosphere.','B'],
+['The atmosphere makes 5.6 GtC of new carbon each year that did not exist before.','Carbon is moved, not made. The total on Earth stays the same.']]},
+{t:'vn',w:52,q:'Claim: <i>“If people stopped cutting down forests, carbon in the atmosphere would stop increasing.”</i> Evaluate the claim. Use numbers from Model 7. Assume the other arrows stay the same.',ok:['n'],st:'Without the 1.4 from cutting forests, the atmosphere would still…',pts:['I used at least one number from Model 7','I said carbon would still increase, mostly from fossil fuels'],sam:'Not valid. Without the 1.4 from cutting forests, the atmosphere would still gain about 4.2 GtC each year (5.6 − 1.4), mostly from burning fossil fuels.'},
+{t:'mc',w:53,q:'Use Model 8. Which statement best supports the argument that life and Earth changed together?',a:2,o:[
+['Animals evolved first, and then their breathing added oxygen to the air.','Animals came after the oxygen. Also, they use oxygen; they do not add it.','B'],
+['Plants spread onto land before there was any oxygen in the air.','Oxygen began to build up 2.4 billion years ago. Land plants came much later.','D'],
+['Cyanobacteria added oxygen to the air, which later allowed animals to evolve.','Yes. Life changed the air, and the new air changed which life could exist.'],
+['Oxygen in the air has stayed at 21% since the first living things appeared.','Oxygen had to build up over time.','D']]},
+{t:'cr',w:54,q:'Explain how one living thing on Model 8 changed Earth\'s air. Then explain how that change affected other living things.',st:'Cyanobacteria carried out… This changed the air by… As a result, organisms that use…',pts:['I named a living thing and said how it changed the air','I said how the new air affected other living things'],sam:'Cyanobacteria carried out photosynthesis. This changed the air by adding oxygen. As a result, organisms that use oxygen for cellular respiration, such as animals, could evolve.'}]}],
+
+u9:[
+{name:'Part 1. Eyes on the herd',read:`<p>In Botswana, lions sometimes kill farmers' cattle. Lions are [[ambush predators]]. They may give up if they think their prey has seen them.</p>
+<p>Scientists tested an idea. They painted two large <b>eyespots</b> on the backs of some cattle. They painted simple <b>cross marks</b> on others. They left the rest with <b>no paint</b>. Each [[herd]] had all three kinds of cattle.</p>
+<p>The study lasted four years. It used 2,061 cattle in 14 herds.</p>`,
+data:tab('Table 5. Cattle killed by lions and leopards',['Group','Number of cattle','Number killed'],[['Eyespots','683','0'],['Cross marks','543','4'],['No paint','835','15']]),
+q:[
+{t:'mc',w:'x1',q:'What is the independent variable in this experiment?',a:2,o:[
+['the number of cattle killed','This is what the scientists counted. That makes it the dependent variable.'],
+['the number of years in the study','Every group was studied for the same four years. Time was a constant.'],
+['the kind of marking on the cattle','Yes. The scientists chose which cattle got eyespots, cross marks, or no paint.'],
+['the number of lions in the area','The scientists did not change the number of lions.']]},
+{t:'num',w:'x2',q:'What percent of the cattle with <b>no paint</b> were killed? Round to the nearest tenth.',pre:'15 ÷ 835 × 100 =',un:'%',lo:1.79,hi:1.8,why:'15 ÷ 835 × 100 = 1.796, which rounds to 1.8%. In the eyespot group, it was 0%.'},
+{t:'mc',w:'x3',q:'Why did the scientists paint cross marks on some of the cattle?',a:0,o:[
+['to find out if any paint works, or only paint that looks like eyes','Yes. If only the paint mattered, cross marks would work as well as eyespots.'],
+['to make the cattle with cross marks run faster than the other cattle','Paint does not change how fast an animal runs, and speed was not measured.'],
+['to help the farmers count the cattle at the end of each day','This was an experiment about predators, not a way to count cattle.'],
+['to teach the lions to hunt only the cattle that had no paint','The scientists tested how lions act. They did not train the lions.','P']]},
+{t:'mc',w:'x4',q:'All three kinds of cattle were in the same herds and the same grazing areas. Why was this important?',a:3,o:[
+['It made sure that the same number of cattle in each group would be killed.','The numbers killed were different: 0, 4, and 15.','D'],
+['It gave the scientists more than one independent variable to change.','A good experiment changes only one thing.'],
+['It let the cattle with eyespots teach the others to watch for lions.','Cattle do not teach each other to use paint. This was about keeping conditions fair.','P'],
+['It kept the danger from lions about the same for all three groups.','Yes. The place was a constant, so the markings could explain the difference.']]},
+{t:'mc',w:'x5',q:'Which research question did this experiment answer?',a:1,o:[
+['How does the number of lions affect the size of a cattle herd?','The scientists did not change the number of lions.'],
+['How does the marking on cattle affect the number killed by lions and leopards?','Yes. It names what was changed (marking) and what was measured (number killed).'],
+['How does the number of cattle killed affect the kind of marking on them?','This is backward. The marking came first, and then the deaths were counted.','B'],
+['Why are lions the most dangerous predators in all of Africa?','This is not testable with this experiment.']]},
+{t:'vn',w:'x6',q:'Claim: <i>“Painted eyespots help protect cattle from lions and leopards.”</i> Evaluate the claim. Use numbers from Table 5.',ok:['v'],st:'In the group with eyespots, ___ were killed, but in the group with no paint…',pts:['I used the number for the eyespot group','I compared it to another group\'s number','I said how the numbers support the claim'],sam:'Valid. In the group with eyespots, 0 of 683 cattle were killed, but in the group with no paint, 15 of 835 were killed. Even cross marks had 4 deaths. The group with eyes was the only one with no deaths, so eyespots seem to protect cattle.'}]},
+{name:'Part 2. Bees and caffeine',read:`<p>Coffee flowers make [[nectar]] with a little caffeine in it. Scientists asked if caffeine changes how well honeybees remember a flower's smell.</p>
+<p>They trained bees to connect a smell with a drink of sugar water. Some bees got <b>plain sugar water</b>. Others got sugar water with <b>caffeine</b>. Later, the scientists tested how many bees still remembered the smell.</p>`,
+data:tab('Table 6. Bees that got caffeine, compared with bees that got plain sugar water',['Time after training','Bees that remembered the smell'],[['24 hours','3 times as many'],['72 hours','2 times as many']]),
+q:[
+{t:'mc',w:'x7',q:'What is the dependent variable in this experiment?',a:1,o:[
+['the amount of caffeine in the sugar water','The scientists changed this. It is the independent variable.'],
+['the number of bees that remembered the smell','Yes. This is what the scientists measured.'],
+['the kind of insect that was trained','Only honeybees were used, so this was a constant.'],
+['the kind of flower where bees live','The scientists did not measure this.']]},
+{t:'mc',w:'x8',q:'Which bees were the control group?',a:0,o:[
+['the bees that got plain sugar water','Yes. They did not get the treatment (caffeine), so the others could be compared to them.'],
+['the bees that got sugar water with caffeine','These bees got the treatment. They are the experimental group.'],
+['the bees that remembered the smell','This is a result, not a group the scientists set up.'],
+['the bees that forgot the smell','This is a result, not a group the scientists set up.']]},
+{t:'mc',w:'x9',q:'Which factor should be kept constant for all of the bees?',a:3,o:[
+['whether the drink has caffeine in it','This must be different. It is the independent variable.'],
+['how many bees remember the smell','This is the result. Scientists cannot decide it ahead of time.'],
+['which bees are in the control group','The control group is a group, not a condition that all bees share.'],
+['how many times each bee is trained','Yes. Extra training could also improve memory, so it must be the same.']]},
+{t:'cr',w:'x10',q:'Write a research question for a <b>new</b> investigation about caffeine and bees. The question must have an independent variable and a dependent variable, and it must be [[testable]]. Then name <b>two</b> factors to keep constant.',st:'How does ___ affect ___ in honeybees? Factor 1: ___ Factor 2: ___',pts:['My question names one thing to change (IV)','My question names one thing to measure (DV)','My question can be answered with data','I named two factors to keep constant'],sam:'How does the amount of caffeine in sugar water affect the number of flowers a honeybee visits in 10 minutes? Factor 1: the type of flower. Factor 2: the amount of sugar in the water.'}]},
+{name:'Part 3. Your turn',read:`<p>Leaves have tiny openings called stomates. Stomates open and close to control how much water a plant loses.</p>
+<p>Maya sees that her houseplant [[wilt]]s on some days but not on others. She wants to know why.</p>
+<p>For her first try, she put Plant A in a <b>warm, sunny</b> room and Plant B in a <b>cool, dark</b> room. Plant A wilted.</p>`,
+data:tab('Maya\'s first try',['','Plant A','Plant B'],[['Temperature','Warm','Cool'],['Light','Sunny','Dark'],['Number of plants','1','1'],['Result','Wilted','Did not wilt']]),
+q:[
+{t:'cr',w:'x11',q:'Maya says, <i>“Heat made Plant A wilt.”</i> Explain why her experiment cannot show this. Then describe one way to fix it.',st:'Maya cannot be sure because… She should…',pts:['I said that both temperature and light were different','I said she cannot tell which one caused the wilting','I described a fix, such as keeping the light the same'],sam:'Maya cannot be sure because Plant A had more heat and more light, so either one could have caused the wilting. She should give both plants the same light and change only the temperature.'},
+{t:'cr',w:'x12',q:'Write a research question Maya could investigate about what makes stomates open or close. It must have an independent variable and a dependent variable, and it must be [[testable]]. Then name <b>two</b> factors to keep constant.',st:'How does ___ affect the number of open stomates on a leaf? Factor 1: ___ Factor 2: ___',pts:['My question names one thing to change (IV)','My question names one thing to measure (DV)','My question can be answered with data','I named two factors to keep constant'],sam:'How does air temperature affect the number of open stomates on a houseplant leaf? Factor 1: the amount of light. Factor 2: the amount of water each plant gets.'}]}]
+};
+/* ---------- models: chips are [text, slots where it is right, feedback]. No slots = extra piece ---------- */
+const sl=(id,c)=>`<div class="slot${c?' bin':''}" data-s="${id}" data-cap="${c||1}" tabindex="0" role="button" aria-label="Drop zone"></div>`;
+const bins=(...a)=>`<div class="bins">${a.map(([t,id])=>`<div><h5>${t}</h5>${sl(id,12)}</div>`).join('')}</div>`;
+const flow=(p,l)=>`<div class="flow">${l.map((t,i)=>`<div class="fs"><span>${t}</span>${sl(p+(i+1))}</div>`).join('<i>→</i>')}</div>`;
+const steps=(p,n)=>flow(p,Array.from({length:n},(_,i)=>'Step '+(i+1)));
+const rws=a=>`<div class="rows">${a.map(([t,id])=>`<div class="rw"><span>${t}</span>${sl(id)}</div>`).join('')}</div>`;
+const mk=n=>`<defs><marker id="${n}" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" class="arh"/></marker></defs>`;
+const ar=(n,d)=>`<path class="arw" marker-end="url(#${n})" d="${d}"/>`;
+const bx=(c,x,y,w,h,t,s)=>`<rect class="${c}" x="${x}" y="${y}" width="${w}" height="${h}" rx="18"/><text class="h" x="${x+w/2}" y="${y+(s?h/2-4:h/2+8)}">${t}</text>${s?`<text class="s" x="${x+w/2}" y="${y+h/2+22}">${s}</text>`:''}`;
+const M=[
+{id:"epo",u:"u1",title:"Red blood cell feedback loop",ask:"Your body controls how many red blood cells it makes. Put the steps in order around the loop.",
+hint:"Start with the problem: not enough oxygen. Which organ notices? What gets made? What happens to the signal once the problem is fixed?",
+done:"This is negative feedback: the response fixes the problem, and then the signal turns down. In the skier's family, the receptor lost its off switch, so bone marrow kept making extra red blood cells.",
+html:`<div class="loop"><div><b>1 · The change</b>${sl('f1')}</div><i>→</i><div><b>2 · The signal</b>${sl('f2')}</div><i>↑</i><span></span><i>↓</i><div><b>4 · Back to normal</b>${sl('f4')}</div><i>←</i><div><b>3 · The response</b>${sl('f3')}</div></div>`,
+chips:[["Oxygen in the blood drops",["f1"],"The loop starts with a change: too little oxygen."],["The kidneys release the hormone EPO",["f2"],"The kidneys notice the low oxygen and send a signal, EPO."],["Bone marrow makes more red blood cells",["f3"],"This is the response. More red blood cells can carry more oxygen."],["Oxygen rises, so the kidneys release less EPO",["f4"],"Once oxygen is back to normal, the signal turns down."],["Oxygen rises, so the kidneys release even more EPO",[],"That would push the body farther from normal. Negative feedback reverses a change."]]},
+{id:"code",u:"u1",title:"From DNA to protein",ask:"Decode the skier's gene. Fill in the mRNA codon, what it means, and how long the receptor is.",
+hint:"In mRNA, A in the DNA pairs with U, T pairs with A, and C pairs with G. UGG means tryptophan. UAG means STOP. AUC means isoleucine.",
+done:"One changed base turned an amino acid codon into a STOP codon. The receptor came out 70 amino acids too short, and the missing end was its off switch.",
+html:`<p class="key"><b>Codon key:</b> UGG = tryptophan · UAG = STOP · AUC = isoleucine</p><h4>Unaffected relatives</h4><div class="flow"><div class="fs"><span>DNA (template)</span><div class="fix">ACC</div></div><i>→</i><div class="fs"><span>mRNA codon</span>${sl('a1')}</div><i>→</i><div class="fs"><span>Meaning</span>${sl('a2')}</div><i>→</i><div class="fs"><span>Receptor length</span>${sl('a3')}</div></div><h4>Affected relatives</h4><div class="flow"><div class="fs"><span>DNA (template)</span><div class="fix">ATC</div></div><i>→</i><div class="fs"><span>mRNA codon</span>${sl('b1')}</div><i>→</i><div class="fs"><span>Meaning</span>${sl('b2')}</div><i>→</i><div class="fs"><span>Receptor length</span>${sl('b3')}</div></div>`,
+chips:[["UGG",["a1"],"ACC in the DNA pairs with UGG in the mRNA."],["UAG",["b1"],"ATC in the DNA pairs with UAG in the mRNA."],["TAG",[],"mRNA has U where DNA would have T, so TAG cannot be an mRNA codon."],["Tryptophan",["a2"],"Look up UGG in the key."],["STOP",["b2"],"Look up UAG in the key."],["Isoleucine",[],"Isoleucine is AUC. Did you read the DNA letters without pairing them first?"],["508 amino acids",["a3"],"With no early STOP, the whole receptor is built."],["438 amino acids",["b3"],"An early STOP makes the receptor shorter."]]},
+{id:"systems",u:"u1",title:"Body systems at work",ask:"Match each body system to its main job.",
+hint:"Two systems control the body: one is fast (nerves) and one is slow (hormones). Two systems move or trade gases.",
+done:"No system works alone. In a race, the respiratory system brings in oxygen, the circulatory system carries it, and the nervous system signals the muscles.",
+html:rws([["Breaks food into nutrients the body can absorb","y1"],["Carries gases and nutrients to all cells","y2"],["Trades oxygen and carbon dioxide with the air","y3"],["Removes wastes made by cells","y4"],["Controls the body quickly with nerve signals","y5"],["Controls the body slowly with hormones","y6"],["Fights viruses and bacteria","y7"]]),
+chips:[["Digestive",["y1"],"The digestive system breaks down food."],["Circulatory",["y2"],"The circulatory system is the body's delivery system."],["Respiratory",["y3"],"The respiratory system works in the lungs."],["Excretory",["y4"],"The excretory system includes the kidneys and bladder."],["Nervous",["y5"],"The nervous system uses the brain, spinal cord, and nerves."],["Endocrine",["y6"],"The endocrine system makes hormones such as insulin."],["Immune",["y7"],"The immune system includes white blood cells and antibodies."]]},
+
+{id:"trade",u:"u2",title:"Two processes that trade",ask:"Label what moves between photosynthesis and cellular respiration. The top arrow goes from plants' chloroplasts to mitochondria. The bottom arrow goes back.",
+hint:"Photosynthesis makes glucose and oxygen. Cellular respiration makes carbon dioxide and water. Energy goes in as light and ends up in ATP.",
+done:"Each process makes what the other one needs. In Biosphere 2, respiration ran faster than photosynthesis, so oxygen dropped.",
+vb:[800,420],svg:mk('a2')+`<circle class="sunc" cx="48" cy="52" r="28"/>`+ar('a2','M70,80 L106,140')+`<ellipse class="chl" cx="175" cy="225" rx="135" ry="82"/><text class="h" x="175" y="218">Chloroplast</text><text class="s" x="175" y="246">photosynthesis</text><ellipse class="mit" cx="625" cy="225" rx="135" ry="82"/><text class="h" x="625" y="218">Mitochondrion</text><text class="s" x="625" y="246">cellular respiration</text>`+ar('a2','M290,175 Q400,120 510,175')+ar('a2','M510,278 Q400,333 290,278')+ar('a2','M712,160 L762,96'),
+pins:[["L",200,60,160],["t1",335,102,130],["t2",470,102,130],["b1",335,352,130],["b2",470,352,130],["P",660,60,160]],
+chips:[["Light energy",["L"],"Light from the sun powers photosynthesis."],["Glucose",["t1","t2"],"Photosynthesis makes glucose. Respiration breaks it down."],["Oxygen",["t1","t2"],"Photosynthesis releases oxygen. Respiration uses it."],["Carbon dioxide",["b1","b2"],"Respiration releases carbon dioxide. Photosynthesis takes it in."],["Water",["b1","b2"],"Respiration releases water. Photosynthesis takes it in."],["ATP",["P"],"Respiration stores energy in ATP for the cell to use."],["Nitrogen",[],"Neither process trades nitrogen. Plants get it from the soil."]]},
+{id:"build",u:"u2",title:"Build the molecules",ask:"Match each large molecule to its building blocks. Then sort the elements by where a plant gets them.",
+hint:"Sugar has only carbon, hydrogen, and oxygen. They come from carbon dioxide and water. Everything else comes up through the roots.",
+done:"Plants take the carbon, hydrogen, and oxygen from sugar and add nitrogen, sulfur, or phosphorus from the soil to build new molecules.",
+html:`<h4>What is each molecule built from?</h4>`+rws([["<b>Proteins</b>","p1"],["<b>Carbohydrates</b> (such as starch)","p2"],["<b>Lipids</b> (fats)","p3"],["<b>Nucleic acids</b> (DNA and RNA)","p4"]])+`<h4>Where does a plant get each element?</h4>`+bins(["From carbon dioxide and water","e1"],["From the soil","e2"]),
+chips:[["Amino acids",["p1"],"Amino acids join to form proteins."],["Simple sugars",["p2"],"Many simple sugars join to form starch."],["Fatty acids and glycerol",["p3"],"Fatty acids and glycerol form lipids."],["Nucleotides",["p4"],"Nucleotides join to form DNA and RNA."],["Carbon",["e1"],"Carbon comes from carbon dioxide in the air."],["Hydrogen",["e1"],"Hydrogen comes from water."],["Oxygen",["e1"],"The oxygen in sugar comes from carbon dioxide."],["Nitrogen",["e2"],"Roots take in nitrogen from the soil."],["Phosphorus",["e2"],"Roots take in phosphorus from the soil."],["Sulfur",["e2"],"Roots take in sulfur from the soil."]]},
+
+{id:"pyr",u:"u3",title:"Energy down, poison up",ask:"Place each energy value and each DDT value on its level. Then finish the two sentences.",
+hint:"Producers have the most energy. Animals at the top have eaten the most poison.",
+done:"Energy and DDT follow opposite patterns. Energy is used up and leaves as heat. DDT stays in body fat, so it builds up.",
+html:`<div class="two"><div><h4>Energy (kcal per m² per year)</h4><div class="lvs">${[["Top carnivores","n4"],["Carnivores","n3"],["Herbivores","n2"],["Producers","n1"]].map(([t,i])=>`<div class="rw"><b>${t}</b>${sl(i)}</div>`).join('')}</div></div><div><h4>DDT (parts per million)</h4><div class="lvs">${[["Cormorant","d4"],["Needlefish","d3"],["Silverside","d2"],["Plankton","d1"]].map(([t,i])=>`<div class="rw"><b>${t}</b>${sl(i)}</div>`).join('')}</div></div></div>`+rws([["Going <b>up</b> the levels, energy…","g1"],["Going <b>up</b> the levels, DDT…","g2"]]),
+chips:[["20,810 kcal",["n1"],"Producers have the most energy."],["3,368 kcal",["n2"],"Herbivores have the second most energy."],["383 kcal",["n3"],"Carnivores get only a small part of the herbivores' energy."],["21 kcal",["n4"],"Very little energy reaches the top."],["0.04 ppm",["d1"],"Plankton have the least DDT."],["0.23 ppm",["d2"],"Small fish eat a lot of plankton, so they have a little more."],["2.07 ppm",["d3"],"Larger fish eat many small fish."],["26.4 ppm",["d4"],"The bird at the top has the most DDT."],["decreases",["g1"],"Energy gets smaller at each step up."],["increases",["g2"],"DDT gets larger at each step up."]]},
+{id:"bloom",u:"u3",title:"How fertilizer kills fish",ask:"Put the steps of a harmful algae bloom in order.",
+hint:"The fish do not eat the fertilizer. Follow the light, and then follow the oxygen.",
+done:"The fertilizer starts it, but low oxygen is what kills the fish. A solution could keep fertilizer out of the lake.",
+html:steps('s',5),chips:[["Rain washes fertilizer into a lake",["s1"],"The extra nutrients arrive first."],["Algae grow very fast",["s2"],"The nutrients feed the algae."],["Algae block the sunlight, and plants below die",["s3"],"Without light, the plants cannot carry out photosynthesis."],["Bacteria break down the dead plants and use up oxygen",["s4"],"Decomposing uses up oxygen in the water."],["Fish die because there is too little oxygen",["s5"],"This is the last step."],["Algae make so much oxygen that fish increase",[],"In a bloom, oxygen in the water ends up too low, not too high."]]},
+
+{id:"wolf",u:"u4",title:"Wolves, moose, and trees",ask:"Predict what happens when wolves disappear and when they come back. Then sort the factors.",
+hint:"Wolves eat moose. Moose eat balsam fir trees. Fewer hunters means more of what they hunt.",
+done:"One change moves through the whole food chain. On Isle Royale, moose grew to 2,060 with few wolves, then dropped after wolves were added.",
+html:`<h4>Wolves disappear</h4><div class="flow"><div class="fs"><span>Wolves</span><div class="fix">decrease</div></div><i>→</i><div class="fs"><span>Moose</span>${sl('a1')}</div><i>→</i><div class="fs"><span>Balsam fir trees</span>${sl('a2')}</div></div><h4>Wolves are added</h4><div class="flow"><div class="fs"><span>Wolves</span><div class="fix">increase</div></div><i>→</i><div class="fs"><span>Moose</span>${sl('b1')}</div><i>→</i><div class="fs"><span>Balsam fir trees</span>${sl('b2')}</div></div><h4>Living or nonliving?</h4>`+bins(["Biotic (living)","k1"],["Abiotic (nonliving)","k2"]),
+chips:[["increase",["a1","b2"],"Fewer wolves means more moose. Fewer moose means more trees."],["increase",["a1","b2"],"Fewer wolves means more moose. Fewer moose means more trees."],["decrease",["a2","b1"],"More moose means fewer trees. More wolves means fewer moose."],["decrease",["a2","b1"],"More moose means fewer trees. More wolves means fewer moose."],["Wolves",["k1"],"Wolves are living things."],["Balsam fir trees",["k1"],"Trees are living things."],["Ice on the lake",["k2"],"Ice is not alive."],["Deep snow",["k2"],"Snow is not alive."],["Winter temperature",["k2"],"Temperature is not alive."]]},
+{id:"group",u:"u4",title:"Relationships and groups",ask:"Name each relationship. Then match each group behavior to how it helps animals survive.",
+hint:"Mutualism: both are helped. Commensalism: one is helped, one is not affected. Parasitism: one is helped, one is harmed.",
+done:"Living things depend on each other in many ways. Group behavior helps when more members survive and raise young.",
+html:`<h4>What kind of relationship is it?</h4>`+rws([["A bee gets food from a flower and spreads its pollen","r1"],["Barnacles ride on a whale. The whale is not affected","r2"],["A tick feeds on a moose and harms it","r3"]])+`<h4>How does the group help?</h4>`+rws([["Wolves hunt in a pack","h1"],["Fish swim in a school","h2"],["Buffalo stand in a circle around their calves","h3"]]),
+chips:[["Mutualism",["r1"],"Both the bee and the flower are helped."],["Commensalism",["r2"],"The barnacles are helped and the whale is not affected."],["Parasitism",["r3"],"The tick is helped and the moose is harmed."],["They can catch larger prey",["h1"],"One wolf cannot bring down a moose easily, but a pack can."],["Predators get confused",["h2"],"It is hard to follow one fish in a moving group."],["Their young are protected",["h3"],"The adults stand between predators and the calves."]]},
+
+{id:"life",u:"u5",title:"From parents to a new person",ask:"Label each process and each chromosome number.",
+hint:"Which process cuts 46 to 23? Which one joins an egg and a sperm? Which one makes more cells? Which one gives cells different jobs?",
+done:"Meiosis halves the number (46 → 23). Fertilization brings it back (23 + 23 = 46). Mitosis makes more cells. Differentiation gives them different jobs.",
+vb:[800,600],svg:mk('a3')+bx('bio',295,22,210,100,'')+`<text class="h" x="400" y="54">Parents</text><text class="s" x="352" y="100">chromosomes:</text>`+bx('mit',585,195,210,100,'')+`<text class="h" x="690" y="227">Egg &amp; sperm</text><text class="s" x="642" y="273">chromosomes:</text>`+bx('chl',485,465,210,100,'')+`<text class="h" x="590" y="497">Zygote</text><text class="s" x="542" y="543">chromosomes:</text>`+bx('atm',105,465,210,100,'Embryo','a ball of cells')+bx('hyd',5,195,210,100,'Baby','muscle, nerve, blood cells')+ar('a3','M505,80 Q640,100 680,190')+ar('a3','M680,300 Q680,400 640,460')+ar('a3','M482,515 L322,515')+ar('a3','M150,462 Q100,400 105,302'),
+pins:[["mei",616,128,160],["fer",668,390,160],["mit",402,515,140],["dif",118,391,166],["nA",462,94,70],["nG",752,267,70],["nZ",652,537,70]],
+chips:[["Meiosis",["mei"],"Meiosis makes eggs and sperm with half the chromosomes."],["Fertilization",["fer"],"Fertilization joins an egg and a sperm."],["Mitosis",["mit"],"Mitosis turns one zygote into many cells."],["Differentiation",["dif"],"Differentiation turns cells into muscle, nerve, and blood cells."],["46",["nA","nZ"],"Body cells and the zygote have 46."],["46",["nA","nZ"],"Body cells and the zygote have 46."],["23",["nG"],"Eggs and sperm have half of 46."],["92",[],"The zygote would have 92 only if eggs and sperm had 46 each. Meiosis prevents this."]]},
+{id:"mm",u:"u5",title:"Mitosis or meiosis?",ask:"Sort each card. Then sort the mutations by whether a child can inherit them.",
+hint:"Mitosis: 2 identical cells for growth and repair. Meiosis: eggs and sperm with half the chromosomes. Only changes in eggs or sperm reach a child.",
+done:"Mitosis keeps your body growing and healed. Meiosis mixes genes, so every egg and sperm is different.",
+html:bins(["Mitosis","x1"],["Meiosis","x2"])+`<h4>Can a child inherit this mutation?</h4>`+bins(["Yes","k1"],["No","k2"]),
+chips:[["Makes 2 identical cells",["x1"],"Mitosis copies cells exactly."],["Makes eggs or sperm",["x2"],"Eggs and sperm come from meiosis."],["Heals a cut",["x1"],"Healing needs identical new cells."],["46 chromosomes → 23",["x2"],"Meiosis cuts the number in half."],["Mixes genes in new ways",["x2"],"Meiosis makes new combinations of genes."],["Helps a child grow taller",["x1"],"Growth needs more identical cells."],["Mutation in a skin cell",["k2"],"Skin cells never become eggs or sperm."],["Mutation in a sperm cell",["k1"],"The sperm carries it into the zygote."],["Mutation in a lung cell",["k2"],"Lung cells never become eggs or sperm."],["Mutation in a cell that makes eggs",["k1"],"It can end up in an egg."]]},
+{id:"repro",u:"u5",title:"Human reproduction",ask:"Match each part to its job.",
+hint:"Eggs and sperm are made in the ovaries and testes. The egg meets the sperm before it reaches the uterus.",
+done:"The placenta passes oxygen and nutrients to the baby. Alcohol and drugs can cross it too, and that can harm the baby.",
+html:rws([["Makes sperm","o1"],["Makes eggs","o2"],["Where a sperm joins an egg","o3"],["Where the baby grows","o4"],["Passes oxygen and nutrients to the baby and removes wastes","o5"]]),
+chips:[["Testes",["o1"],"Testes make sperm."],["Ovaries",["o2"],"Ovaries make eggs."],["Fallopian tube",["o3"],"Fertilization happens in a fallopian tube."],["Uterus",["o4"],"The baby grows in the uterus."],["Placenta",["o5"],"The placenta is where materials pass between mother and baby."]]},
+
+{id:"four",u:"u6",title:"Four factors of evolution",ask:"Match each factor to the elephant evidence.",
+hint:"Look for one card about having young, one about differences, one about sharing food and water, and one about who had more young.",
+done:"All four factors together lead to evolution. In Gorongosa, being tuskless helped females survive the hunting, so the trait became more common.",
+html:rws([["A species can increase in number","v1"],["Individuals have inherited differences","v2"],["Resources are limited","v3"],["Those with helpful traits survive and reproduce more","v4"]]),
+chips:[["An elephant can have several calves in her lifetime",["v1"],"Having many young lets a population grow."],["Some females have tusks, and some are born without them",["v2"],"This is an inherited difference."],["Elephants need the same water, trees, and safe places",["v3"],"They must share or compete for these."],["One third of the females born after the war had no tusks",["v4"],"Tuskless mothers survived and passed on the trait."],["Elephants lost their tusks because they wanted to hide",[],"Animals cannot change inherited traits because they want to."]]},
+{id:"spec",u:"u6",title:"How a new species forms",ask:"Put the steps in order.",
+hint:"The group must be split up first. Then each side faces different conditions.",
+done:"The two groups are now separate species because they can no longer have fertile young together.",
+html:steps('s',5),chips:[["One population lives together",["s1"],"Start with one group."],["A canyon or river splits the population",["s2"],"A barrier keeps the groups apart."],["Different traits are helpful on each side",["s3"],"Each side has a different environment."],["Differences build up over many generations",["s4"],"Natural selection acts on each group separately."],["The two groups can no longer have fertile young together",["s5"],"Now they are two species."],["Each animal changes its body to fit its new home",[],"Individuals do not evolve. Populations do."]]},
+
+{id:"tree",u:"u7",title:"Build a family tree",ask:"Whale DNA is most like hippo DNA. Next is cow, then pig, then camel. Use this clue to place each animal. Then label two common ancestors.",
+hint:"The animal most like the whale goes on the line right next to it. The least alike goes on the line that splits off first, at the bottom.",
+done:"The closer two animals' lines meet to the top (today), the more closely related they are.",
+vb:[640,300],svg:`<g transform="translate(0,40)">${treeSvg(0)}</g><text class="h" x="575" y="34">Whale</text><text class="s" x="440" y="270">long ago</text>`,
+pins:[["t1",70,34,112],["t2",195,34,112],["t3",320,34,112],["t4",445,34,112],["n1",190,262,205],["n4",560,170,150]],
+chips:[["Hippo",["t4"],"The hippo's DNA is most like the whale's."],["Cow",["t3"],"The cow is second closest to the whale."],["Pig",["t2"],"The pig is third closest."],["Camel",["t1"],"The camel's DNA is least like the whale's, so its line splits off first."],["Ancestor of all five",["n1"],"The lowest circle connects to every animal."],["Ancestor of whale and hippo",["n4"],"The highest circle connects only the whale and the hippo."]]},
+{id:"foss",u:"u7",title:"Whale fossils over time",ask:"Put the whales in order from oldest to today. Then match each kind of evidence to its example.",
+hint:"Whales began on land with long legs. Over time, the back legs got smaller.",
+done:"Fossils, bones, and DNA all point the same way: whales came from land mammals.",
+html:flow('w',['50 million years ago','48 million years ago','40 million years ago','Today'])+`<h4>What kind of evidence is it?</h4>`+rws([["Whale DNA is most like hippo DNA","q1"],["Old rocks hold whales with legs","q2"],["A whale flipper and a human arm have the same types of bones","q3"]]),
+chips:[["Four long legs for walking",["w1"],"The oldest whale relatives walked on land."],["Shorter legs and large feet",["w2"],"This animal lived on land and in water."],["Tiny back legs, too small for walking",["w3"],"This animal lived in the ocean."],["No back legs outside the body",["w4"],"Whales today have only small hip bones inside."],["DNA evidence",["q1"],"This compares DNA."],["Fossil evidence",["q2"],"Fossils are found in rocks."],["Body structure evidence",["q3"],"This compares bones."]]},
+
+{id:"carb",u:"u8",title:"Where the carbon goes",ask:"Name the process for each arrow. Then show how much carbon the atmosphere gains each year.",
+hint:"Two arrows go up into the air. Two arrows come down. The air gains what goes in minus what comes out: 9.8 + 1.4 − 2.4 − 3.2.",
+done:"11.2 goes into the air, and 5.6 comes back out. The other 5.6 stays, so carbon dioxide in the air keeps rising.",
+vb:[800,520],svg:mk('a4')+`<rect class="atm" x="10" y="12" width="780" height="92" rx="18"/><text class="h" x="230" y="66">Atmosphere gains each year:</text>`+bx('geo',10,416,220,92,'Geosphere','coal, oil, gas')+bx('bio',250,416,310,92,'Biosphere','forests and soils')+bx('hyd',580,416,210,92,'Hydrosphere','oceans')+ar('a4','M110,412V112')+ar('a4','M325,412V112')+ar('a4','M490,108V408')+ar('a4','M690,108V408')+[[126,9.8],[341,1.4],[506,2.4],[706,3.2]].map(([x,v])=>`<text class="h" x="${x+26}" y="372">${v}</text>`).join(''),
+pins:[["A",110,215,184],["B",320,215,184],["C",505,300,170],["D",690,215,184],["g",520,58,150]],cap:"Numbers are billions of metric tons of carbon per year (GtC), average for 2015 to 2024.",
+chips:[["Burning fossil fuels",["A"],"This moves carbon from the geosphere to the air."],["Cutting down forests",["B"],"This moves carbon from the biosphere to the air."],["Photosynthesis",["C"],"Plants take carbon dioxide out of the air."],["Ocean absorption",["D"],"Carbon dioxide dissolves in the ocean."],["5.6 GtC",["g"],"11.2 in minus 5.6 out leaves 5.6."],["11.2 GtC",[],"That is all the carbon that goes in. Some of it comes back out."],["Sedimentation",[],"Sedimentation stores carbon in rock layers. No arrow here shows that."]]},
+{id:"time",u:"u8",title:"Life and Earth change together",ask:"Put the events in order. Then sort the examples.",
+hint:"Oxygen had to come before animals. Who made the oxygen?",
+done:"Life changes Earth, and Earth changes life. Each change makes new conditions for the next one.",
+html:flow('s',['2.7 billion years ago','2.4 billion years ago','0.6 billion years ago','0.47 billion years ago'])+`<h4>What changed what?</h4>`+bins(["Life changed Earth","k1"],["Earth changed life","k2"]),
+chips:[["Cyanobacteria carry out photosynthesis",["s1"],"They made the first large amounts of oxygen."],["Oxygen starts to build up in the air",["s2"],"This came after photosynthesis began."],["First animals",["s3"],"Animals need oxygen, so they came later."],["Plants spread onto land",["s4"],"Land plants came after the first animals."],["Plant roots hold soil in place",["k1"],"Plants are living things that changed the land."],["Corals build reefs that protect coasts",["k1"],"Corals are living things that changed the coast."],["A volcano causes a species to die out",["k2"],"The volcano is part of Earth."],["Moving continents split up a population",["k2"],"Moving land is part of Earth."]]},
+
+{id:"parts",u:"u9",title:"Parts of an experiment",ask:"Students give bean plants 0, 5, or 10 g of fertilizer. After 3 weeks, they measure the height of each plant. Label each part.",
+hint:"Independent: I change it. Dependent: it is the data. The control group gets no treatment. Constants are the same for every plant.",
+done:"Change one thing, measure one thing, and keep everything else the same.",
+html:rws([["<b>Independent variable</b> (I change it)","x1"],["<b>Dependent variable</b> (I measure it)","x2"],["<b>Control group</b> (no treatment)","x3"]])+`<h4>Constants (the same for every plant)</h4>${sl('k1',12)}`,
+chips:[["Amount of fertilizer",["x1"],"This is what the students change."],["Height of the plants",["x2"],"This is what the students measure."],["Plants given 0 g",["x3"],"These plants get no treatment, so the others can be compared to them."],["Amount of water",["k1"],"Water also affects growth, so it must stay the same."],["Hours of light",["k1"],"Light also affects growth, so it must stay the same."],["Type of soil",["k1"],"Soil also affects growth, so it must stay the same."],["Plants given 10 g",[],"These plants get the most fertilizer. They are an experimental group."]]},
+{id:"ask",u:"u9",title:"Build a research question",ask:"Build two testable questions. Then sort the constants for the first one.",
+hint:"The first blank is what you change. The second blank is what you measure. A measurement can be counted or has a unit.",
+done:"Use this frame on the exam: How does [what I change] affect [what I measure] in [living thing]?",
+html:`<h4>Topic: exercise and breathing</h4><div class="flow"><div class="fs"><span>How does…</span>${sl('a1')}</div><i>→</i><div class="fs"><span>affect…</span>${sl('a2')}</div><i>→</i><div class="fs"><span>in…</span><div class="fix">teenagers?</div></div></div><h4>Topic: light and plant growth</h4><div class="flow"><div class="fs"><span>How does…</span>${sl('b1')}</div><i>→</i><div class="fs"><span>affect…</span>${sl('b2')}</div><i>→</i><div class="fs"><span>in…</span><div class="fix">bean plants?</div></div></div><h4>Keep constant in the exercise question</h4>${sl('k1',12)}`,
+chips:[["the number of minutes of jogging",["a1"],"This is what you change in the exercise question."],["breaths per minute",["a2"],"You can count breaths, so this is a good thing to measure."],["the hours of light each day",["b1"],"This is what you change in the plant question."],["height in centimeters",["b2"],"You can measure height with a ruler."],["Room temperature",["k1"],"Heat can change breathing, so keep it the same."],["Jogging speed",["k1"],"Going faster changes breathing, so keep it the same."],["how fun it is",[],"Fun is an opinion. It is hard to measure."]]},
+{id:"testq",u:"u9",title:"Testable or not?",ask:"Sort the questions. Then match each weak question to a testable version.",
+hint:"Look for words that ask for an opinion or a feeling, such as best, should, or like. Ask yourself: what would I change, and what would I count or measure?",
+done:"A testable question can be answered with data, not with an opinion.",
+html:bins(["Testable","t1"],["Not testable","t2"])+`<h4>Fix the question</h4>`+rws([["Do plants like music?","f1"],["Is junk food bad?","f2"],["Which bird is the best?","f3"]]),
+chips:[["How does pH affect how fast an enzyme works?",["t1"],"You can change the pH and measure the speed."],["How does group size affect how much food wolves catch?",["t1"],"You can compare group sizes and measure the food."],["Should lions be kept in zoos?",["t2"],"“Should” asks for an opinion."],["What is the most beautiful tree?",["t2"],"“Beautiful” is an opinion."],["How do hours of music each day affect plant height?",["f1"],"Now you can change the hours and measure the height."],["How does the amount of sugar eaten affect blood sugar level?",["f2"],"Now you can change the sugar and measure the blood sugar."],["How does beak size affect the number of seeds eaten in 5 minutes?",["f3"],"Now you can compare beak sizes and count seeds."]]}
+];
+
+/* ================= app ================= */
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const gl=h=>h.replace(/\[\[(.+?)\]\]/g,(_,w)=>`<button type="button" class="gl" data-g="${w}">${w}</button>`),plain=h=>{const d=document.createElement('div');d.innerHTML=h.replace(/\[\[|\]\]/g,'').replace(/<\/(li|p|td|th|tr|caption)>/g,'$&. ');return d.textContent};
+const TR={B:'Backward: it switches cause and effect',D:'Does not match the data or reading',P:'On purpose: it says living things change because they want or need to'};
+/* saved state: k cards {unit:{i:1|0}}, q best self-check %, m models built, r regents answers {unit:{w:{...}}} */
+let S;try{S=JSON.parse(localStorage.getItem('brc1'))}catch(e){}
+S=Object.assign({name:'',big:0,u:'u1',k:{},q:{},m:{},r:{},sort:0},S||{});
+/* version 2: unit 9 became experimental design, so its old progress no longer lines up */
+if(S.v!==2){for(const o of[S.k,S.q,S.r])delete o.u9;for(const i of['exp','lact','bird'])delete S.m[i];S.v=2}
+const save=()=>{try{localStorage.setItem('brc1',JSON.stringify(S))}catch(e){}};
+if(!('speechSynthesis' in window))document.documentElement.classList.add('nospeech');
+function say(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(plain(t).replace(/→/g,' to ').replace(/___/g,'blank'));u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+const unit=id=>U.find(x=>x.id===id),num=id=>+id.slice(1),qs=u=>R[u].flatMap(p=>p.q),ms=u=>M.filter(m=>m.u===u);
+const kn=u=>C[u].filter((_,i)=>(S.k[u]||{})[i]===1).length,md=u=>ms(u).filter(m=>S.m[m.id]).length;
+const ans=(u,w)=>(S.r[u]||{})[w]||{},done=(u,q)=>ans(u,q.w).fin,pts=u=>qs(u).filter(q=>ans(u,q.w).pt).length,an=u=>qs(u).filter(q=>done(u,q)).length;
+const fin=u=>[kn(u)===C[u].length,(S.q[u]||0)>=80,md(u)===ms(u).length,an(u)===qs(u).length];
+function stats(){const s=f=>U.reduce((t,u)=>t+f(u.id),0);$('#st-c').textContent=s(kn)+'/'+s(u=>C[u].length);$('#st-m').textContent=s(md)+'/'+M.length;$('#st-r').textContent=s(pts)+'/'+s(u=>qs(u).length)}
+const nm=$('#nm');nm.value=S.name;nm.addEventListener('input',()=>{S.name=nm.value.trim();save()});
+const big=$('#big'),setBig=()=>{document.documentElement.classList.toggle('big',!!S.big);big.setAttribute('aria-pressed',!!S.big)};setBig();big.addEventListener('click',()=>{S.big=S.big?0:1;save();setBig()});
+
+/* countdown banner */
+function countdown(){if($('#v-units').hidden)return;const t=new Date(EXAM),ms=t-Date.now(),f=o=>t.toLocaleString('en-US',{timeZone:'America/New_York',...o}),day=d=>d.toLocaleDateString('en-US',{timeZone:'America/New_York'});
+$('#cd-n').hidden=ms<=0;$('#cd-d').textContent=f({weekday:'long',month:'long',day:'numeric'})+' at '+f({hour:'numeric',minute:'2-digit'});
+if(ms<=0){const today=day(t)===day(new Date());$('#cd-h').textContent=today?'Today is the day!':'The '+f({month:'long'})+' exam is over';$('#cd-tip').textContent=today?'Take your time. Use the data in every answer. You can do this!':'Keep practicing here to stay ready for the next one.';return}
+[ms/864e5,ms/36e5%24,ms/6e4%60,ms/1e3%60].forEach((v,i)=>$('#cd-'+i).textContent=Math.floor(v));
+const d=Math.floor(ms/864e5),l=U.filter(u=>fin(u.id).includes(false)),n=l.length,top=l.slice().sort((a,b)=>b.ex-a.ex).slice(0,3).map(u=>num(u.id)),pace=Math.floor(d/(n||1));
+$('#cd-tip').textContent=!n?'You finished every unit! Use the mixed review to stay sharp.':n===1?'You have 1 unit left: Unit '+num(l[0].id)+'.':pace>1?`You have ${n} units left. Finish one about every ${pace} days.`:pace===1?`You have ${n} units left. Finish about one each day.`:top.length>2?`Start with the most-tested units you have left: ${top[0]}, ${top[1]}, and ${top[2]}.`:`You have ${n} units left. Start with Unit ${top[0]}.`}
+setInterval(countdown,1000);
+
+/* units */
+function drawUnits(){const l=S.sort?U.slice().sort((a,b)=>b.ex-a.ex):U;$('#srt').setAttribute('aria-pressed',!!S.sort);$('#srt').textContent=S.sort?'Show units in guide order':'Show most-tested units first';
+$('#ul').innerHTML=l.map(u=>{const f=fin(u.id),st=[['cards','Flashcards',kn(u.id)+' of '+C[u.id].length+' known'],['check','Self-check',S.q[u.id]==null?'not tried':'best '+S.q[u.id]+'%'],['models','Models',md(u.id)+' of '+ms(u.id).length+' built'],['regents','Regents',an(u.id)?pts(u.id)+' of '+qs(u.id).length+' points':qs(u.id).length+' questions']];
+return`<article class="un"><i>${num(u.id)}</i><div><h3>${u.n}</h3><p>${u.cs} · Guide page${/[–,]/.test(u.pg)?'s':''} ${u.pg}</p><div class="ex">${u.ex?`<em style="width:${u.ex*2.4}px"></em>${u.ex} exam questions`:'Skills for any exam topic'}</div></div><div class="st">${st.map(([v,n,t],i)=>`<a href="#${u.id}-${v}" class="${f[i]?'d':''}">${f[i]?'✓ ':''}${n}<small>${t}</small></a>`).join('')}</div></article>`}).join('')}
+$('#srt').addEventListener('click',()=>{S.sort=S.sort?0:1;save();drawUnits()});
+
+/* flashcards */
+const fc={u:'',only:false,ids:[],i:0,back:false,list:null};
+function fcDeck(list){fc.list=list||null;let ids=fc.list||C[fc.u].map((_,i)=>i);if(fc.only)ids=ids.filter(i=>(S.k[fc.u]||{})[i]!==1);fc.ids=ids.slice();fc.i=0;fc.back=false;fcDraw()}
+function fcDraw(){const c=$('#card'),n=fc.ids.length;if(!n){c.className='';c.innerHTML='<small>Nice work</small>You marked every card here “Got it.” Now prove it on the self-check.';$('#fc-n').textContent='0 cards left';return}
+const i=fc.ids[fc.i],d=C[fc.u][i],k=(S.k[fc.u]||{})[i];c.className=fc.back?'back':'';c.innerHTML=`<small>${fc.back?'Answer':'Question'} · Guide page ${d[2]}</small><span>${d[fc.back?1:0]}</span>`;
+$('#fc-n').innerHTML=`Card ${fc.i+1} of ${n}${k===1?'<span class="tag k">Got it</span>':k===0?'<span class="tag">Still learning</span>':''}${d[3]?'<span class="tag">In the guide, not on the last 5 exams</span>':''}`}
+const fcMove=d=>{if(!fc.ids.length)return;fc.i=(fc.i+d+fc.ids.length)%fc.ids.length;fc.back=false;fcDraw()};
+function fcMark(v){if(!fc.ids.length)return;(S.k[fc.u]??={})[fc.ids[fc.i]]=v;save();stats();if(fc.only&&v===1){fc.ids.splice(fc.i,1);if(fc.i>=fc.ids.length)fc.i=0;fc.back=false;fcDraw()}else fcMove(1)}
+$('#card').addEventListener('click',()=>{if(fc.ids.length){fc.back=!fc.back;fcDraw()}});
+$('#fc-p').addEventListener('click',()=>fcMove(-1));$('#fc-nx').addEventListener('click',()=>fcMove(1));$('#fc-yes').addEventListener('click',()=>fcMark(1));$('#fc-no').addEventListener('click',()=>fcMark(0));
+$('#fc-sh').addEventListener('click',()=>{fc.ids=shuf(fc.ids);fc.i=0;fc.back=false;fcDraw()});$('#fc-only').addEventListener('change',e=>{fc.only=e.target.checked;fcDeck()});
+$('#fc-say').addEventListener('click',()=>{if(fc.ids.length)say(C[fc.u][fc.ids[fc.i]][fc.back?1:0])});
+document.addEventListener('keydown',e=>{if($('#v-cards').hidden||e.target.matches('input,textarea,select'))return;if(e.key==='ArrowRight')fcMove(1);if(e.key==='ArrowLeft')fcMove(-1)});
+
+/* self-check */
+let qz=null;const Q=$('#qz');
+function qzHome(u){qz=null;const b=S.q[u];Q.innerHTML=`<h2>Self-check: ${unit(u).n}</h2><p class="std">Pick the best answer. Tap ✕ to cross out a choice you know is wrong. Aim for 80%. Cards for questions you miss go back to “still learning.”</p>${b==null?'':`<p>Your best score: <b>${b}%</b></p>`}<div class="row"><button class="go" data-s="${u}">Start: ${K[u].length} questions</button><button data-s="mix">Mixed review: 15 questions from all units${S.q.mix==null?'':' (best '+S.q.mix+'%)'}</button></div>`}
+function qzStart(id){const src=id==='mix'?shuf(U.flatMap(u=>K[u.id].map((_,i)=>[u.id,i]))).slice(0,15):shuf(K[id].map((_,i)=>[id,i]));qz={id,k:0,right:0,miss:[],l:src.map(([u,i])=>({u,d:K[u][i],o:shuf([0,1,2,3]),p:null}))};qzDraw()}
+function qzDraw(){const n=qz.l.length,q=qz.l[qz.k];Q.innerHTML=`<div class="bar"><span>Question ${qz.k+1} of ${n}${qz.id==='mix'?' · Unit '+num(q.u):''}</span><button class="say" data-a="say">Read aloud</button></div><div class="prog"><i style="width:${qz.k/n*100}%"></i></div><p class="q">${q.d[0]}</p>${q.o.map((o,j)=>opt(j,q.d[1][o])).join('')}<div id="q-fb"></div>`}
+const opt=(j,t)=>`<div class="opt"><button class="pick" data-p="${j}">(${j+1}) ${t}</button><button class="x" data-x="${j}" aria-label="Cross out choice ${j+1}">✕</button></div>`;
+const mark=(el,c,p)=>{el.querySelectorAll('.pick').forEach((b,x)=>{b.disabled=true;if(x===c){b.classList.add('r');b.prepend('✓ ')}else if(x===p)b.classList.add('w')});el.querySelectorAll('.x').forEach(b=>b.disabled=true)};
+function qzPick(j){const q=qz.l[qz.k];if(q.p!=null)return;q.p=j;const c=q.o.indexOf(0),ok=j===c;mark(Q,c,j);if(ok)qz.right++;else{qz.miss.push(q);(S.k[q.u]??={})[q.d[3]]=0;save();stats()}
+$('#q-fb').innerHTML=`<div class="fbk"><b>${ok?'Correct!':'Not quite.'}</b> ${q.d[2]}${ok?'':` <br>See guide page ${C[q.u][q.d[3]][2]}.`}</div><button class="go" data-a="next">${qz.k===qz.l.length-1?'See my score':'Next question →'}</button>`;$('#q-fb .go').focus()}
+function qzEnd(){const n=qz.l.length,p=Math.round(qz.right/n*100);S.q[qz.id]=Math.max(S.q[qz.id]||0,p);save();stats();const u=qz.id;
+Q.innerHTML=`<h2>${u==='mix'?'Mixed review':unit(u).n}</h2><div class="score">${p}%</div><p>${qz.right} of ${n} correct. ${p>=80?'Great work.':'Review the cards you missed, then try again.'}</p>${qz.miss.length?`<h3>Review these</h3><ul class="miss">${qz.miss.map(q=>{const c=C[q.u][q.d[3]];return`<li><b>${c[0]}</b><br>${c[1]} (Guide page ${c[2]})</li>`}).join('')}</ul>`:''}<div class="row">${qz.miss.length&&u!=='mix'?'<button data-a="cards">Study the cards I missed</button>':''}<button data-s="${u}">Try again</button>${u==='mix'?'<button data-a="home">Back</button>':`<a class="btn go" href="#${u}-models">Next step: models →</a>`}</div>`}
+Q.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.s)return qzStart(d.s);if(d.p)return qzPick(+d.p);if(d.x)return b.closest('.opt').classList.toggle('out');
+if(d.a==='next'){qz.k++;return qz.k<qz.l.length?qzDraw():qzEnd()}if(d.a==='say'){const q=qz.l[qz.k];return say(q.d[0]+' '+q.o.map((o,j)=>'Choice '+(j+1)+'. '+q.d[1][o]+'. ').join(''))}if(d.a==='home')return qzHome(S.u);
+if(d.a==='cards'){fc.pre=[...new Set(qz.miss.map(q=>q.d[3]))];location.hash=qz.id+'-cards'}});
+
+/* models */
+let mod={m:null,at:{},sel:null,tries:0,ord:[]};const W=$('#m-work');
+function mlist(){$('#mlist').innerHTML=ms(S.u).map(m=>`<button data-m="${m.id}" aria-pressed="${!!mod.m&&mod.m.id===m.id}">${S.m[m.id]?'✓ ':''}${m.title}</button>`).join('')}
+function openModel(id){const m=M.find(x=>x.id===id);mod={m,at:{},sel:null,tries:0,ord:shuf(m.chips.map((_,k)=>k))};
+const sc=m.vb?`<p class="slide cap">Slide sideways to see the whole model.</p><div class="diaw"><div class="dia"><svg viewBox="0 0 ${m.vb[0]} ${m.vb[1]}" role="img" aria-label="${m.title} diagram">${m.svg}</svg>${m.pins.map(([i,x,y,w])=>`<div class="slot pin" data-s="${i}" data-cap="1" tabindex="0" role="button" aria-label="Drop zone" style="left:${x/m.vb[0]*100}%;top:${y/m.vb[1]*100}%;width:${w/m.vb[0]*100}%"></div>`).join('')}</div></div>${m.cap?`<p class="cap">${m.cap}</p>`:''}`:m.html;
+W.innerHTML=`<h3>${m.title}</h3><p class="ask">${m.ask} <button class="say" data-a="say">Read aloud</button></p><div class="scene">${sc}</div><p class="bkl">Drag a piece onto the model. Or tap a piece, then tap where it goes. Some models have extra pieces.</p><div class="bank" tabindex="0" role="button" aria-label="Pieces"></div><div class="row"><button class="go" data-a="chk">Check my model</button><button data-a="hnt">Hint</button><button data-a="rst">Start over</button><button data-a="shw" id="shw" hidden>Show me the answer</button></div><div id="mfb" aria-live="polite" style="margin-top:14px"></div>`;chips();mlist()}
+function chips(){W.querySelectorAll('.slot').forEach(s=>s.innerHTML='');const b=W.querySelector('.bank');b.innerHTML='';mod.ord.forEach(k=>{const c=document.createElement('button');c.type='button';c.className='chip'+(mod.sel===k?' sel':'');c.dataset.c=k;c.textContent=mod.m.chips[k][0];const p=mod.at[k];(p!=null&&W.querySelector(`.slot[data-s="${p}"]`)||b).append(c)});W.classList.toggle('picking',mod.sel!=null)}
+function place(k,el){if(el.classList.contains('bank'))mod.at[k]=null;else{const s=el.dataset.s,cap=+el.dataset.cap,oc=Object.keys(mod.at).filter(x=>mod.at[x]===s&&+x!==k);if(oc.length>=cap){if(cap===1)mod.at[oc[0]]=mod.at[k]!=null?mod.at[k]:null;else return}mod.at[k]=s}mod.sel=null;mod.shown=0;$('#mfb').innerHTML='';chips()}
+function nextStep(){const l=ms(S.u),nx=l.find(m=>!S.m[m.id]);return nx?`<div class="row"><button class="go" data-o="${nx.id}">Next model: ${nx.title} →</button></div>`:`<div class="row"><a class="btn go" href="#${S.u}-regents">Next step: Regents practice →</a></div>`}
+function check(){const m=mod.m;let g=0,nd=0,ms0=0;const bad=[];m.chips.forEach((c,k)=>{const p=mod.at[k];if(c[1].length){nd++;if(p!=null&&c[1].includes(p))g++;else if(p!=null)bad.push(k);else ms0++}else if(p!=null)bad.push(k)});
+W.querySelectorAll('.slot .chip').forEach(el=>{const k=+el.dataset.c;el.classList.add(m.chips[k][1].includes(mod.at[k])?'good':'bad')});mod.tries++;const f=$('#mfb');
+if(g===nd&&!bad.length){if(mod.shown){f.innerHTML='<div class="fbk">That is the answer key. Press “Start over” and build it yourself to get credit.</div>';return}
+S.m[m.id]=1;save();stats();mlist();f.innerHTML=`<div class="win"><b>Model complete!</b> ${m.done}</div>${nextStep()}`;return}
+f.innerHTML=`<div class="lose"><b>${g} of ${nd} pieces are in the right place.</b>${ms0?` ${ms0} still to place.`:''}${bad.length?' Pieces with a dashed red border need another look:<ul>'+bad.slice(0,3).map(k=>`<li><b>${m.chips[k][0]}:</b> ${m.chips[k][2]}</li>`).join('')+'</ul>':''}</div>`;if(mod.tries>=2)$('#shw').hidden=false}
+function showAns(){const us=new Set();mod.m.chips.forEach((c,k)=>{if(!c[1].length){mod.at[k]=null;return}const s=c[1].find(x=>!us.has(x))||c[1][0];us.add(s);mod.at[k]=s});mod.sel=null;mod.shown=1;chips();W.querySelectorAll('.slot .chip').forEach(e=>e.classList.add('good'));$('#mfb').innerHTML='<div class="fbk"><b>Here is the finished model.</b> Study it. Then press “Start over” and build it yourself to get credit.</div>'}
+let drag=null,quiet=0;
+W.addEventListener('pointerdown',e=>{const c=e.target.closest('.chip');if(!c||e.button>0)return;drag={k:+c.dataset.c,x:e.clientX,y:e.clientY,el:c,g:null}});
+window.addEventListener('pointermove',e=>{if(!drag)return;if(!drag.g){if(Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<7)return;const g=drag.el.cloneNode(true);g.classList.add('ghost');g.classList.remove('sel','good','bad');document.body.append(g);drag.g=g;drag.el.classList.add('lift')}
+drag.g.style.left=e.clientX+'px';drag.g.style.top=e.clientY+'px';if(e.clientY<90)scrollBy(0,-14);else if(e.clientY>innerHeight-70)scrollBy(0,14);e.preventDefault()},{passive:false});
+const endDrag=e=>{if(!drag)return;const d=drag;drag=null;if(!d.g)return;d.g.remove();quiet=1;setTimeout(()=>quiet=0,0);const el=e.type==='pointerup'&&document.elementFromPoint(e.clientX,e.clientY),t=el&&el.closest('#m-work .slot, #m-work .bank');if(t)place(d.k,t);else chips()};
+window.addEventListener('pointerup',endDrag);window.addEventListener('pointercancel',endDrag);
+W.addEventListener('click',e=>{if(quiet){quiet=0;return}const t=e.target,b=t.closest('[data-a],[data-o]');
+if(b){const a=b.dataset.a;if(b.dataset.o)openModel(b.dataset.o);if(a==='chk')check();if(a==='hnt')$('#mfb').innerHTML=`<div class="fbk"><b>Hint:</b> ${mod.m.hint}</div>`;if(a==='rst')openModel(mod.m.id);if(a==='shw')showAns();if(a==='say')say(mod.m.ask);return}
+const c=t.closest('.chip');if(c){const k=+c.dataset.c,s=c.closest('.slot');if(mod.sel!=null&&mod.sel!==k&&s)return place(mod.sel,s);mod.sel=mod.sel===k?null:k;chips();const n=W.querySelector(`.chip[data-c="${k}"]`);if(n)n.focus();return}
+const z=t.closest('.slot,.bank');if(z&&mod.sel!=null)place(mod.sel,z)});
+W.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.slot,.bank')){e.preventDefault();e.target.click()}});
+$('#mlist').addEventListener('click',e=>{const b=e.target.closest('button');if(b)openModel(b.dataset.m)});
+
+/* regents practice */
+const rg={u:'',p:0,k:0};const RQ=$('#rq');
+const rset=(w,o)=>{const a=(S.r[rg.u]??={});a[w]=Object.assign(a[w]||{},o);save();stats()};
+function rgOpen(u){rg.u=u;rg.p=0;const l=R[u];const f=l.findIndex(p=>p.q.some(q=>!done(u,q)));rg.p=f<0?0:f;const k=l[rg.p].q.findIndex(q=>!done(u,q));rg.k=k<0?0:k;rgStim();rgDraw()}
+function rgStim(){const l=R[rg.u],p=l[rg.p];$('#rtabs').hidden=l.length<2;$('#rtabs').innerHTML=l.map((x,i)=>`<button data-l="${i}" aria-pressed="${i===rg.p}">${x.name||''}</button>`).join('');
+$('#stim').innerHTML=`<h2>${p.name||unit(rg.u).cs}</h2><div class="row say" style="margin:0 0 10px"><button data-a="read">Read aloud</button></div>${gl(p.read)}${gl(p.data)}`;$('#stim').scrollTop=0}
+function rgDraw(){const p=R[rg.u][rg.p],q=p.q[rg.k],a=ans(rg.u,q.w),n=p.q.length;
+let h=`<div class="nums" aria-label="Questions">${p.q.map((x,i)=>{const y=ans(rg.u,x.w);return`<button data-k="${i}" class="${y.fin?(y.pt?'y':'z'):''}"${i===rg.k?' aria-current="true"':''} aria-label="Question ${i+1}${y.fin?(y.pt?', point earned':', no point yet'):''}">${y.pt?'✓':i+1}</button>`}).join('')}</div><div class="bar"><span>Question ${rg.k+1} of ${n}${typeof q.w==='number'?' · Worksheet question '+q.w:''}</span><span class="opts"><button class="bk" data-a="bk">↑ Reading and data</button><button class="say" data-a="say">Read aloud</button></span></div><div class="q">${gl(q.q)}</div>`;
+if(q.t==='mc')h+=q.o.map((o,j)=>opt(j,o[0])).join('');
+if(q.t==='num')h+=`<div class="numr"><span>${q.pre}</span><input id="rn" inputmode="decimal" autocomplete="off" aria-label="Your answer"><span>${q.un}</span></div><div class="row"><button class="go" data-a="num">Check</button></div>`;
+if(q.t==='vn')h+=`<div class="vn"><button data-v="v" aria-pressed="${a.v==='v'}">Valid</button><button data-v="n" aria-pressed="${a.v==='n'}">Not valid</button></div>`;
+if(q.t==='cr'||q.t==='vn')h+=`<p class="stt"><b>Sentence starter:</b> ${q.st}</p><button data-a="st">Use the starter</button><textarea class="wr" id="rw" aria-label="Your answer" placeholder="Write your answer here"></textarea><div class="row"><button class="go" data-a="cr">Compare with a sample answer</button></div>`;
+h+='<div id="rfb"></div>';RQ.innerHTML=h;
+if(q.t==='mc'&&a.p!=null)mcShow(q,a.p);if(q.t==='num'){$('#rn').value=a.txt||'';if(a.fin)numShow(q,a.pt)}
+if($('#rw')){$('#rw').value=a.txt||'';if(a.open)crShow(q)}}
+function nav(){const p=R[rg.u],q=p[rg.p].q;if(rg.k<q.length-1)return'<button class="go" data-a="nx">Next question →</button>';if(rg.p<p.length-1)return`<button class="go" data-a="nl">Next: ${p[rg.p+1].name} →</button>`;const w=qs(rg.u).filter(x=>!ans(rg.u,x.w).pt);
+return`<div class="win" style="width:100%"><b>Unit ${num(rg.u)}: ${pts(rg.u)} of ${qs(rg.u).length} points.</b> ${w.length?'You can go back to any question with a dashed border and try it again.':'You earned every point!'}</div><button data-a="again">Try the missed questions again</button><a class="btn go" href="#units">Pick another unit</a>`}
+function mcShow(q,j){mark(RQ,q.a,j);const o=q.o[j],ok=j===q.a;$('#rfb').innerHTML=`<div class="fbk">${ok?'<b>Correct!</b> '+o[1].replace(/^Yes\. /,''):`${o[2]?`<span class="trap">${TR[o[2]]}</span><br>`:''}<b>Not quite.</b> ${o[1]}<br><br><b>Why (${q.a+1}) is right:</b> ${q.o[q.a][1].replace(/^Yes\. /,'')}`}</div><div class="row">${nav()}</div>`}
+function numShow(q,ok){$('#rn').disabled=true;RQ.querySelector('[data-a=num]').hidden=true;$('#rfb').innerHTML=`<div class="fbk"><b>${ok?'Correct!':'Not quite.'}</b> ${q.why}</div><div class="row">${nav()}</div>`}
+function crShow(q){const a=ans(rg.u,q.w),bad=q.t==='vn'&&!q.ok.includes(a.v);RQ.querySelector('[data-a=cr]').hidden=true;
+$('#rfb').innerHTML=`<div class="fbk">${bad?'<p style="margin-top:0"><b>Look again at the box you checked.</b> The data do not support it. Change your box and your evidence to earn the point.</p>':''}<b>Sample answer</b><p style="margin:4px 0 12px">${q.sam}</p><b>Score yourself.</b> Read your answer again. Check each thing you did. You can still fix your answer.<ul class="pts">${q.pts.map((p,i)=>`<li><label><input type="checkbox" id="pt${i}" data-i="${i}"${(a.c||[]).includes(i)?' checked':''}><span>${p}</span></label></li>`).join('')}</ul><b id="crs"></b></div><div class="row">${nav()}</div>`;crScore(q)}
+function crScore(q){const c=[...RQ.querySelectorAll('.pts input:checked')].map(x=>+x.dataset.i),a=ans(rg.u,q.w),pt=c.length===q.pts.length&&(q.t!=='vn'||q.ok.includes(a.v))?1:0;rset(q.w,{c,pt,fin:1});$('#crs').textContent=pt?'1 point. Nice work!':'0 points yet. You need every item to earn the point.';
+const b=RQ.querySelector(`.nums [data-k="${rg.k}"]`);b.className=pt?'y':'z';b.textContent=pt?'✓':rg.k+1}
+RQ.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.classList.contains('gl'))return;const d=b.dataset,p=R[rg.u][rg.p],q=p.q[rg.k];
+if(d.k){rg.k=+d.k;return rgDraw()}if(d.x)return b.closest('.opt').classList.toggle('out');
+if(d.p){if(ans(rg.u,q.w).p!=null)return;const j=+d.p;rset(q.w,{p:j,pt:j===q.a?1:0,fin:1});rgDraw();return}
+if(d.v){rset(q.w,{v:d.v});RQ.querySelectorAll('.vn button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(ans(rg.u,q.w).open)crShow(q);return}
+const a=d.a;
+if(a==='num'){const t=$('#rn').value.trim(),v=parseFloat(t.replace(/[,%]/g,''));if(isNaN(v)){$('#rfb').innerHTML='<div class="fbk">Type a number first.</div>';return}rset(q.w,{txt:t,pt:v>=q.lo-.001&&v<=q.hi+.001?1:0,fin:1});return rgDraw()}
+if(a==='st'){const w=$('#rw');w.value=(w.value?w.value+' ':'')+q.st.replace(/<[^>]+>/g,'');w.dispatchEvent(new Event('input',{bubbles:true}));return w.focus()}
+if(a==='cr'){const n=($('#rw').value.replace(q.st,'').match(/[\p{L}\d]+/gu)||[]).length;if(q.t==='vn'&&!ans(rg.u,q.w).v){$('#rfb').innerHTML='<div class="fbk">Check Valid or Not valid first.</div>';return}if(n<6){$('#rfb').innerHTML='<div class="fbk">Write at least one full sentence first. A rough try is fine. You can fix it after you see the sample.</div>';return}rset(q.w,{open:1});return crShow(q)}
+if(a==='nx'){rg.k++;rgDraw();return RQ.scrollIntoView({block:'start'})}if(a==='nl'){rg.p++;rg.k=0;rgStim();rgDraw();return scrollTo(0,0)}
+if(a==='again'){const o=S.r[rg.u];qs(rg.u).forEach(x=>{const y=o[x.w];if(y&&!y.pt){o[x.w]=y.txt&&x.t!=='num'?{txt:y.txt,v:y.v}:{}}});save();stats();return rgOpen(rg.u)}
+if(a==='bk')return $('#stim').scrollIntoView();
+if(a==='say')say(q.q+' '+(q.o?q.o.map((o,j)=>'Choice '+(j+1)+'. '+o[0]+' ').join(''):''))});
+RQ.addEventListener('input',e=>{const q=R[rg.u][rg.p].q[rg.k];if(e.target.id==='rw')rset(q.w,{txt:e.target.value})});
+RQ.addEventListener('change',e=>{if(e.target.closest('.pts'))crScore(R[rg.u][rg.p].q[rg.k])});
+RQ.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='rn')RQ.querySelector('[data-a=num]').click()});
+$('#rtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){rg.p=+b.dataset.l;rg.k=0;rgStim();rgDraw()}});
+$('#stim').addEventListener('click',e=>{if(e.target.dataset.a==='read')say(R[rg.u][rg.p].read)});
+document.addEventListener('click',e=>{const g=e.target.closest('.gl');if(g){const s=$('#gb span');s.innerHTML='<b></b> ';s.firstChild.textContent=g.dataset.g+':';s.append(G[g.dataset.g]||'');$('#gb').hidden=false}});
+$('#gb button').addEventListener('click',()=>$('#gb').hidden=true);
+
+/* progress */
+function drawProg(){$('#pg').innerHTML=`<table class="pgt stack"><thead><tr><th>Unit</th><th>Cards known</th><th>Self-check</th><th>Models</th><th>Regents</th><th>Next step</th></tr></thead><tbody>${U.map(u=>{const i=u.id,f=fin(i),n=f.indexOf(false),v=['cards','check','models','regents'];const c=[`<b>${num(i)}. ${u.n}</b>`,kn(i)+' of '+C[i].length,S.q[i]==null?'not tried':S.q[i]+'%',md(i)+' of '+ms(i).length,pts(i)+' of '+qs(i).length+' points',n<0?'<span class="tag k">Finished</span>':`<a href="#${i}-${v[n]}">${['Learn the cards','Score 80% on the self-check','Build the models','Answer the Regents questions'][n]}</a>`];return'<tr>'+c.map((x,j)=>`<td data-l="${['Unit','Cards known','Self-check','Models','Regents','Next step'][j]}">${x}</td>`).join('')+'</tr>'}).join('')}</tbody></table><p>Mixed review best: <b>${S.q.mix==null?'not tried':S.q.mix+'%'}</b></p>`}
+function report(){let t=`Biology Regents companion: ${S.name||'(no name entered)'}\n${new Date().toLocaleDateString()}\n\n`+U.map(u=>{const i=u.id;return`Unit ${num(i)}, ${u.n}: cards ${kn(i)}/${C[i].length}, self-check ${S.q[i]==null?'not tried':S.q[i]+'%'}, models ${md(i)}/${ms(i).length}, Regents ${pts(i)}/${qs(i).length} points (${an(i)} answered)`}).join('\n')+`\nMixed review: ${S.q.mix==null?'not tried':S.q.mix+'%'}\nWritten answers are scored by the student.`;
+if($('#incl').checked)t+='\n\nWritten answers\n'+U.flatMap(u=>qs(u.id).filter(q=>(q.t==='cr'||q.t==='vn')&&ans(u.id,q.w).txt).map(q=>{const a=ans(u.id,q.w);return`\n${typeof q.w==='number'?'Worksheet question '+q.w:'Unit '+num(u.id)+' question '+q.w.slice(1)} (${a.pt?1:0}/1):${a.v?(a.v==='v'?' [Valid]':' [Not valid]'):''} ${a.txt}`})).join('\n');return t}
+$('#copy').addEventListener('click',async()=>{const t=report(),r=$('#rep');try{await navigator.clipboard.writeText(t);$('#copied').textContent='Copied. Paste it into your class assignment or an email to your teacher.';r.hidden=true}catch(e){r.value=t;r.hidden=false;r.select();$('#copied').textContent='Select the text below and copy it.'}});
+let wt=0;$('#wipe').addEventListener('click',e=>{const b=e.currentTarget;if(Date.now()<wt){S=Object.assign(S,{k:{},q:{},m:{},r:{}});save();stats();drawProg();b.textContent='Erase my progress';wt=0;$('#copied').textContent='Progress erased.';return}wt=Date.now()+4000;b.textContent='Tap again to erase everything';setTimeout(()=>{if(Date.now()>=wt)b.textContent='Erase my progress'},4100)});
+
+/* routing: #units, #progress, #u4-models ... so a teacher can link straight to one step */
+const V=['units','cards','check','models','regents','progress'];
+$('#usel').innerHTML=U.map(u=>`<option value="${u.id}">${num(u.id)}. ${u.n}</option>`).join('');let view='units';
+$('#usel').addEventListener('change',e=>location.hash=e.target.value+'-'+view);
+function route(){const h=location.hash.slice(1),m=h.match(/^(u[1-9])(?:-(\w+))?$/);let v=m?(V.slice(1,5).includes(m[2])?m[2]:'cards'):V.includes(h)?h:'units';if(m){S.u=m[1];save()}view=v;const u=S.u,per=V.indexOf(v)>0&&v!=='progress';
+V.forEach(x=>$('#v-'+x).hidden=x!==v);$('#ub').hidden=!per;$('#gb').hidden=true;try{speechSynthesis.cancel()}catch(e){}
+document.querySelectorAll('nav a').forEach(a=>{const w=a.dataset.v;if(!['units','progress'].includes(w))a.href='#'+u+'-'+w;if(w===v){a.setAttribute('aria-current','page');a.parentElement.scrollLeft=a.offsetLeft-60}else a.removeAttribute('aria-current')});document.body.classList.toggle('in',per);
+if(per){$('#usel').value=u;$('#upg').textContent=(/[–,]/.test(unit(u).pg)?'Guide pages ':'Guide page ')+unit(u).pg+' · '+unit(u).s}
+if(v==='units'){drawUnits();countdown()}if(v==='progress')drawProg();
+if(v==='cards'){$('#fc-go').href='#'+u+'-check';if(fc.pre||fc.u!==u||!fc.ids.length){fc.u=u;const p=fc.pre;fc.pre=null;if(p){fc.only=false;$('#fc-only').checked=false}fcDeck(p)}else fcDraw()}
+if(v==='check'&&(!qz||(qz.id!==u&&qz.id!=='mix')||qz.k>=qz.l.length))qzHome(u);
+if(v==='models'){if(!mod.m||mod.m.u!==u)openModel((ms(u).find(x=>!S.m[x.id])||ms(u)[0]).id);else mlist()}
+if(v==='regents'&&rg.u!==u)rgOpen(u);scrollTo(0,0)}
+window.addEventListener('hashchange',route);stats();route();
+}
+</script>
+</body></html>
