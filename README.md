@@ -1,40 +1,25 @@
-# Biology Regents companion
+# Regents Prep
 
-Free practice for the NYS Life Science: Biology Regents exam. It has nine units. Each unit has flashcards, a self-check, models to build, and Regents-style questions based on real data.
+Free practice for the NYS Life Science: Biology Regents exam.
 
-The whole site is one file: `index.html`.
-
-## Change the countdown date
-
-1. Open `index.html` on GitHub and click the pencil (Edit this file).
-2. Press Ctrl+F (Command+F on a Mac) and search for `EXAM DATE`.
-3. Change the date and time in the line below it:
-
-   ```
-   const EXAM='2027-01-29T08:00:00-05:00';
-   ```
-
-   The order is year-month-day, then `T`, then the time on a 24-hour clock. End with `-05:00` for a January exam and `-04:00` for a June or August exam.
-4. Click **Commit changes**. The site updates in a few minutes.
-
-## Link to one step
-
-Add one of these to the end of the site's address:
-
-| Ending | Opens |
+| File | What it is |
 | --- | --- |
-| `#u4-cards` | Unit 4 flashcards |
-| `#u4-check` | Unit 4 self-check |
-| `#u4-models` | Unit 4 models |
-| `#u4-regents` | Unit 4 Regents practice |
-| `#progress` | My progress |
+| `index.html` | Home page: countdown, 9 review units (flashcards, self-check, models, Regents practice) |
+| `august-2026.html` | The August 2026 exam, all 48 questions in 11 clusters, with three pathways |
 
-Change `u4` to any unit from `u1` to `u9`.
+## Update the site
+Upload a file with the **same name** and commit. It replaces the old one. Wait a few minutes, then refresh with Command+Shift+R.
+If your computer saved the file as something like `index (1).html`, rename it to `index.html` first.
 
-## Student progress
+## Change the countdown
+In `index.html`, find `const EXAM=` and change the date and time.
 
-Progress saves only in each student's browser, on that device. The site does not collect or send any student information. Students can copy a progress report from **My progress**.
+## Links to one part
+- A unit step: `index.html#u4-models` (also `cards`, `check`, `regents`; units u1 to u9)
+- A cluster: `august-2026.html#c4`
+- A pathway: `august-2026.html#c4-own`, `#c4-relearn`, or `#c4-guided` (c1 to c11)
 
-## Credits
+## Good to know
+Progress saves in each student's browser on that device. It is not sent to anyone.
 
-Guide page numbers match the Biology Regents Review guide by Science with Ms. Zap. The guide itself is not included here. Data sources are listed at the bottom of the site. This site is not made by the NYS Education Department.
+The exam readings, figures and questions are from the New York State Education Department, Regents Examination in Life Science: Biology, August 19, 2026.

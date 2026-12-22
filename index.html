@@ -1,9 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Biology Regents companion</title>
-<meta name="description" content="Practice for the NYS Life Science: Biology Regents with flashcards, self-checks, models, and Regents-style questions built on real data.">
-<meta property="og:title" content="Biology Regents companion"><meta property="og:description" content="Practice for the NYS Life Science: Biology Regents with flashcards, self-checks, models, and Regents-style questions built on real data."><meta property="og:type" content="website">
-<meta name="theme-color" content="#0a4a52"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a4a52'/%3E%3Cpath d='M10 5c0 11 12 11 12 22M22 5c0 11-12 11-12 22' fill='none' stroke='%23ff8a5c' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M11 9h10M11 23h10' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<meta name="claude:search" content="A study tool for the NYS Life Science: Biology Regents with nine units. Each unit has flashcards, a self-check quiz, drag-and-drop models, and a Regents-style question cluster built on real data such as wolf and moose counts, elephant tusks and carbon flows. A countdown to the exam tops the first page. Students get feedback on every choice, sentence starters, read-aloud, and a progress report to copy. Like Quizlet plus a practice exam, in deep teal with coral accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
@@ -47,7 +45,7 @@ nav a[aria-current]{color:var(--ink);border-color:var(--hot)}
 <div class="stats"><div><b id="st-c">0</b><span>cards I know</span></div><div><b id="st-m">0</b><span>models built</span></div><div><b id="st-r">0</b><span>Regents points</span></div></div>
 <div class="who"><label for="nm">First name</label><input id="nm" autocomplete="off" placeholder="for your report"><button id="big" aria-pressed="false">A+ Bigger text</button></div>
 </div></header>
-<nav aria-label="Parts of the tool"><div class="wrap"><a data-v="units" href="#units">Units</a><a data-v="cards">Flashcards</a><a data-v="check">Self-check</a><a data-v="models">Models</a><a data-v="regents">Regents practice</a><a data-v="progress" href="#progress">My progress</a></div></nav>
+<nav aria-label="Parts of the tool"><div class="wrap"><a data-v="units" href="#units">Units</a><a data-v="cards">Flashcards</a><a data-v="check">Self-check</a><a data-v="models">Models</a><a data-v="regents">Regents practice</a><a data-v="progress" href="#progress">My progress</a><a href="august-2026.html">August 2026 exam</a></div></nav>
 <div class="ub" id="ub" hidden><div class="wrap"><label for="usel"><b>Unit</b></label><select id="usel"></select><span id="upg"></span></div></div>
 
 <style>
@@ -78,7 +76,13 @@ main{padding:24px 0 56px}
 <section class="view" id="v-units">
 <div class="cd" id="cd"><div class="wrap"><div><h2 id="cd-h">Countdown to the Biology Regents</h2><p id="cd-d"></p><p id="cd-tip"></p></div>
 <ul id="cd-n" role="timer" aria-label="Time left until the exam"><li><b id="cd-0">0</b><span>days</span></li><li><b id="cd-1">0</b><span>hours</span></li><li><b id="cd-2">0</b><span>minutes</span></li><li class="sec"><b id="cd-3">0</b><span>seconds</span></li></ul></div></div>
+<style>
+.exam{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 28px;align-items:center;background:var(--g);color:#fff;border-radius:16px;padding:20px 22px;margin-bottom:30px}
+.exam h2{margin:0 0 6px;font-size:1.6rem}.exam p{margin:0;color:#d7ecee;max-width:46rem}.exam a{background:var(--hot);border-color:var(--hot);color:#2b0f00;justify-content:center}
+@media(max-width:640px){.exam{grid-template-columns:minmax(0,1fr)}}
+</style>
 <div class="wrap">
+<section class="exam" aria-label="August 2026 exam"><div><h2>Practice with the August 2026 Regents</h2><p>Work through all 48 real questions, one cluster at a time. Answer on your own, relearn the material first, or get a guided walkthrough.</p></div><a class="btn" href="august-2026.html">Open the exam practice →</a></section>
 <div class="top"><div><h2>Pick a unit</h2><p>Do the four steps in order: learn the cards, check yourself, build the models, then answer Regents questions. Units 1 to 8 match your printed worksheet.</p></div><button id="srt" aria-pressed="false">Show most-tested units first</button></div>
 <div class="ul" id="ul"></div></div></section>
 
@@ -987,7 +991,7 @@ $('#usel').innerHTML=U.map(u=>`<option value="${u.id}">${num(u.id)}. ${u.n}</opt
 $('#usel').addEventListener('change',e=>location.hash=e.target.value+'-'+view);
 function route(){const h=location.hash.slice(1),m=h.match(/^(u[1-9])(?:-(\w+))?$/);let v=m?(V.slice(1,5).includes(m[2])?m[2]:'cards'):V.includes(h)?h:'units';if(m){S.u=m[1];save()}view=v;const u=S.u,per=V.indexOf(v)>0&&v!=='progress';
 V.forEach(x=>$('#v-'+x).hidden=x!==v);$('#ub').hidden=!per;$('#gb').hidden=true;try{speechSynthesis.cancel()}catch(e){}
-document.querySelectorAll('nav a').forEach(a=>{const w=a.dataset.v;if(!['units','progress'].includes(w))a.href='#'+u+'-'+w;if(w===v){a.setAttribute('aria-current','page');a.parentElement.scrollLeft=a.offsetLeft-60}else a.removeAttribute('aria-current')});document.body.classList.toggle('in',per);
+document.querySelectorAll('nav a[data-v]').forEach(a=>{const w=a.dataset.v;if(!['units','progress'].includes(w))a.href='#'+u+'-'+w;if(w===v){a.setAttribute('aria-current','page');a.parentElement.scrollLeft=a.offsetLeft-60}else a.removeAttribute('aria-current')});document.body.classList.toggle('in',per);
 if(per){$('#usel').value=u;$('#upg').textContent=(/[–,]/.test(unit(u).pg)?'Guide pages ':'Guide page ')+unit(u).pg+' · '+unit(u).s}
 if(v==='units'){drawUnits();countdown()}if(v==='progress')drawProg();
 if(v==='cards'){$('#fc-go').href='#'+u+'-check';if(fc.pre||fc.u!==u||!fc.ids.length){fc.u=u;const p=fc.pre;fc.pre=null;if(p){fc.only=false;$('#fc-only').checked=false}fcDeck(p)}else fcDraw()}
