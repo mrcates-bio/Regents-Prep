@@ -45,7 +45,7 @@ nav a[aria-current]{color:var(--ink);border-color:var(--hot)}
 <div class="stats"><div><b id="st-c">0</b><span>cards I know</span></div><div><b id="st-m">0</b><span>models built</span></div><div><b id="st-r">0</b><span>Regents points</span></div></div>
 <div class="who"><label for="nm">First name</label><input id="nm" autocomplete="off" placeholder="for your report"><button id="big" aria-pressed="false">A+ Bigger text</button></div>
 </div></header>
-<nav aria-label="Parts of the tool"><div class="wrap"><a data-v="units" href="#units">Units</a><a data-v="cards">Flashcards</a><a data-v="check">Self-check</a><a data-v="models">Models</a><a data-v="regents">Regents practice</a><a data-v="progress" href="#progress">My progress</a><a href="august-2026.html">August 2026 exam</a></div></nav>
+<nav aria-label="Parts of the tool"><div class="wrap"><a data-v="units" href="#units">Units</a><a data-v="cards">Flashcards</a><a data-v="check">Self-check</a><a data-v="models">Models</a><a data-v="regents">Regents practice</a><a data-v="progress" href="#progress">My progress</a><a href="reteach.html">Short lessons</a><a href="august-2026.html">August 2026 exam</a></div></nav>
 <div class="ub" id="ub" hidden><div class="wrap"><label for="usel"><b>Unit</b></label><select id="usel"></select><span id="upg"></span></div></div>
 
 <style>
@@ -77,12 +77,16 @@ main{padding:24px 0 56px}
 <div class="cd" id="cd"><div class="wrap"><div><h2 id="cd-h">Countdown to the Biology Regents</h2><p id="cd-d"></p><p id="cd-tip"></p></div>
 <ul id="cd-n" role="timer" aria-label="Time left until the exam"><li><b id="cd-0">0</b><span>days</span></li><li><b id="cd-1">0</b><span>hours</span></li><li><b id="cd-2">0</b><span>minutes</span></li><li class="sec"><b id="cd-3">0</b><span>seconds</span></li></ul></div></div>
 <style>
-.exam{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px 28px;align-items:center;background:var(--g);color:#fff;border-radius:16px;padding:20px 22px;margin-bottom:30px}
-.exam h2{margin:0 0 6px;font-size:1.6rem}.exam p{margin:0;color:#d7ecee;max-width:46rem}.exam a{background:var(--hot);border-color:var(--hot);color:#2b0f00;justify-content:center}
-@media(max-width:640px){.exam{grid-template-columns:minmax(0,1fr)}}
+.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:30px}
+.exam{display:flex;flex-direction:column;align-items:flex-start;gap:14px;background:var(--g);color:#fff;border-radius:16px;padding:20px 22px}
+.exam h2{margin:0 0 6px;font-size:1.5rem}.exam p{margin:0;color:#d7ecee}.exam a{background:var(--hot);border-color:var(--hot);color:#2b0f00;margin-top:auto}
+@media(max-width:640px){.more{grid-template-columns:minmax(0,1fr)}}
 </style>
 <div class="wrap">
+<div class="more">
+<section class="exam" aria-label="Short lessons"><div><h2>Relearn a topic</h2><p>15 short lessons on the most-tested topics. Read one big idea, tap through a model, then answer 3 questions with hints.</p></div><a class="btn" href="reteach.html">Open the short lessons →</a></section>
 <section class="exam" aria-label="August 2026 exam"><div><h2>Practice with the August 2026 Regents</h2><p>Work through all 48 real questions, one cluster at a time. Answer on your own, relearn the material first, or get a guided walkthrough.</p></div><a class="btn" href="august-2026.html">Open the exam practice →</a></section>
+</div>
 <div class="top"><div><h2>Pick a unit</h2><p>Do the four steps in order: learn the cards, check yourself, build the models, then answer Regents questions. Units 1 to 8 match your printed worksheet.</p></div><button id="srt" aria-pressed="false">Show most-tested units first</button></div>
 <div class="ul" id="ul"></div></div></section>
 

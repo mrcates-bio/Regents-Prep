@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biology Regents reteach</title>
+<meta name="claude:search" content="A study tool for the New York Life Science: Biology Regents exam. Students pick one of five topic tabs, open a short lesson, tap through a drawn model step by step, and answer three check questions with hints. Fifteen lessons cover the most-tested standards, with real data on sea otters, finches, elephants, reindeer and carbon dioxide. Also a biology review site, exam prep or interactive study guide.">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14181c);--ink:light-dark(#17202a,#eef2f5);--mut:light-dark(#4a5662,#b4bfc9);--panel:light-dark(#f3f4f6,#20262c);--line:light-dark(#c5ccd3,#46505a);--ok:light-dark(#0b6b3a,#7ee0a8);--okb:light-dark(#dff5e7,#123524);--no:light-dark(#8f3a00,#ffbe8f);--nob:light-dark(#fff0e2,#3c2614);--t:#0b6b57}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+html{font-size:17px}html.big{font-size:21px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(1.75rem,4.4vw,2.6rem);line-height:1.08;text-wrap:balance}h2{font-size:1.4rem;line-height:1.2}
+.w{max-width:1180px;margin:auto;padding-inline:max(16px,3vw)}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--bg);padding:.4rem .9rem;text-align:start}
+button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #ffb000;outline-offset:2px}
+.go{background:var(--t);color:#fff;border-color:var(--t);font-weight:700}
+.on-band{background:#fff;color:#17202a;border-color:#fff;font-weight:700}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{display:flex;gap:.6rem;align-items:center;justify-content:space-between;padding-block:.6rem}
+.top b{font-size:1.1rem;margin-right:auto}.top .hm{color:inherit;font-weight:700;display:inline-flex;align-items:center;min-height:44px;margin-right:.8rem}@media(max-width:600px){.top b{display:none}}.top button{white-space:nowrap}
+.tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.tabs button{border:0;border-radius:10px 10px 0 0;background:var(--panel);font-weight:700;text-align:center;padding:.4rem;line-height:1.2;font-size:.94rem}
+.tabs button[aria-selected=true]{background:var(--c);color:#fff}
+.tabs i{display:block;font-style:normal;font-weight:400;font-size:.8rem}
+@media(max-width:760px){.tabs{grid-template-columns:repeat(3,1fr)}.tabs button{border-radius:10px;font-size:.86rem}.tabs{padding-bottom:8px}}
+</style>
+<header class="w">
+  <div class="top"><a class="hm" href="index.html">← Regents Prep home</a><b>Biology Regents reteach</b><button id="big" aria-pressed="false">Bigger text</button></div>
+  <nav class="tabs" role="tablist" aria-label="Topics" id="tabs"></nav>
+</header>
+<style>
+.band{background:var(--t);color:#fff;padding-block:1.5rem 1.7rem}
+.band p{max-width:62ch}.band .idea{font-size:1.2rem;line-height:1.45;margin-top:.6rem}
+.pills{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:1.2rem}
+.pills button{background:transparent;color:#fff;border-color:#ffffff88;line-height:1.2;font-size:.95rem}
+.pills button[aria-current=true]{background:#fff;color:#17202a;border-color:#fff;font-weight:700}
+.small{font-size:.9rem}.band p.small{max-width:none;margin-bottom:.5rem}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}.hero svg{display:block;width:100%;border-radius:14px}
+.hero p{margin-block:.8rem}
+.map{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1rem;padding-block:1.4rem 2.5rem}
+.map h3{color:#fff;background:var(--t);border-radius:10px 10px 0 0;padding:.6rem .8rem;line-height:1.2}
+.map button{display:block;width:100%;border-radius:0;border-width:0 0 1px;background:var(--panel);padding:.6rem .8rem;line-height:1.25}
+.map button span{display:block;color:var(--mut);font-size:.84rem;margin-top:.2rem}
+.sec{padding-block:1.6rem}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}.how b{display:block;font-size:1.1rem}
+.two{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:2rem;align-items:start}
+.model svg{display:block;width:100%;border-radius:14px;border:1px solid var(--line)}
+.model svg text{font-family:"Atkinson Hyperlegible",Verdana,sans-serif;font-weight:700}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:.8rem 0}
+.steps button{flex:1 1 auto;text-align:center;font-size:.94rem;line-height:1.15}
+.steps button[aria-current=true]{background:var(--t);border-color:var(--t);color:#fff;font-weight:700}
+.say{background:var(--panel);border-radius:12px;padding:.9rem 1rem;font-size:1.08rem;min-height:7.6rem;margin-block:.8rem}
+.nav{display:flex;gap:8px;flex-wrap:wrap}
+.side dl{margin:.5rem 0 1.4rem}.side dt{font-weight:700}.side dd{margin:0 0 .6rem;color:var(--mut)}
+.tip{background:var(--panel);border-radius:12px;padding:1rem;margin-top:.5rem}.tip p+p{margin-top:.6rem}
+.src{color:var(--mut);font-size:.84rem;margin-top:.7rem}.src a{color:inherit}
+.check{background:var(--panel)}
+.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,430px),1fr));gap:1.6rem 2rem;margin-top:1rem}
+.q>p{font-weight:700;margin-bottom:.6rem}.q button.ch{display:block;width:100%;margin-bottom:8px;font-weight:400;line-height:1.35}
+.ch.ok{background:var(--okb);border-color:var(--ok)}.ch.no{background:var(--nob);border-color:var(--no);text-decoration:line-through}
+.fb{margin-bottom:8px;border-radius:10px;padding:.7rem .9rem}.fb.ok{background:var(--okb);color:var(--ok)}.fb.no{background:var(--nob);color:var(--no)}
+.wr{grid-column:1/-1}.wr p.n{font-weight:400;margin-bottom:.6rem}
+textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:10px;padding:.7rem;min-height:6.5rem;resize:vertical}
+details{margin-top:.6rem}summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;text-decoration:underline}
+.done{margin-top:1.4rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+@media(max-width:800px){.two,.hero{grid-template-columns:minmax(0,1fr);gap:1.2rem}.how{grid-template-columns:minmax(0,1fr);gap:.6rem}.hero svg{max-height:230px}.pills button{font-size:.84rem;padding:.35rem .5rem}}@media(max-width:480px){.pills{gap:5px}.pills button{font-size:13px;padding:.35rem .3rem}}
+</style>
+<main id="main"></main>
+<script>
+{
+/* ---------- drawing helpers (every model is drawn on a 400 x 280 sheet) ---------- */
+const K='#17202a',W='#ffffff',G='#8b96a0';
+const T=(x,y,s,o={})=>`<text x="${x}" y="${y}" font-size="${o.z||15}" fill="${o.f||K}" text-anchor="${o.a||'middle'}"${o.h?` stroke="${o.h===1?W:o.h}" stroke-width="5" paint-order="stroke" stroke-linejoin="round"`:''}>${s}</text>`;
+const R=(x,y,w,h,f,o={})=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.r??8}" fill="${f}"${o.s?` stroke="${o.s}" stroke-width="${o.w||2}"`:''}${o.o!=null?` opacity="${o.o}"`:''}/>`;
+const C=(x,y,r,f,o={})=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"${o.s?` stroke="${o.s}" stroke-width="${o.w||2}"`:''}/>`;
+const E=(x,y,a,b,f,o='')=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" ${o}/>`;
+const P=(d,f='none',s='none',w=3,o='')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`;
+const A=(x1,y1,x2,y2,c=K,w=5)=>{const a=Math.atan2(y2-y1,x2-x1),h=w*2.4,bx=x2-h*Math.cos(a),by=y2-h*Math.sin(a),n=h*.62;
+ return P(`M${x1} ${y1}L${bx} ${by}`,'none',c,w)+`<polygon fill="${c}" points="${x2},${y2} ${bx-n*Math.sin(a)},${by+n*Math.cos(a)} ${bx+n*Math.sin(a)},${by-n*Math.cos(a)}"/>`};
+const at=(x,y,s,k=1)=>`<g transform="translate(${x} ${y}) scale(${k})">${s}</g>`;
+const dim=(on,s)=>`<g opacity="${on?1:.18}">${s}</g>`;
+const sheet=(b,label,bg='#fbfcfd')=>`<svg viewBox="0 0 400 280" role="img" aria-label="${label}"><rect width="400" height="280" fill="${bg}"/>${b}</svg>`;
+const deer=(f='#9a6236')=>E(0,0,20,10,f)+P('M-13 5v20M-7 7v18M8 7v18M14 5v20','none',f,4)+P('M14 -4L24 -20','none',f,8)+E(28,-23,9,5.5,f)+P('M23 -27l-5 -14M20 -34l-7 -3M26 -28l3 -14M28 -35l7 -4','none','#5d3a1c',2.4)+C(30,-24,1.3,K);
+const tree=(k=1)=>`<g transform="scale(${k})"><rect x="-5" y="-30" width="10" height="32" fill="#7a5230"/><circle cx="0" cy="-52" r="27" fill="#2f8a4c"/><circle cx="-17" cy="-40" r="17" fill="#277641"/><circle cx="17" cy="-41" r="17" fill="#3c9d5b"/></g>`;
+const bird=(b,f='#4b4038')=>E(0,0,19,13,f)+P('M-16 -2L-34 -7L-18 6Z',f)+C(16,-12,10,f)+P(`M24 ${-12-b}Q${32+b} -13 ${30+b*1.1} -8L24 ${-12+b*.7}Z`,'#d59a3a')+C(18,-14,1.8,W)+P('M-3 12v10M5 12v10','none','#6b4d2a',2.5);
+const eleph=(tusk,f='#7d8890')=>E(0,0,25,17,f)+R(-21,6,9,23,f,{r:3})+R(-8,8,8,21,'#6b757c',{r:3})+R(9,6,9,23,f,{r:3})+C(25,-9,13,f)+P('M35 -8Q43 6 37 20','none',f,6)+E(18,-9,8,12,'#69737a')+C(30,-12,1.6,K)+(tusk?P('M33 0Q42 6 49 0','none','#fff6d8',4)+P('M33 2.5Q42 9 50 1','none','#8a7440',1):'');
+const otter=()=>E(0,0,26,9,'#6d4a2f','transform="rotate(-10)"')+C(25,-8,8.5,'#7f5a3b')+C(28,-10,1.5,K)+E(32,-6,3,2,K)+P('M-24 5Q-36 10 -42 5','none','#6d4a2f',6)+P('M4 7l3 9M-10 9l-3 8','none','#5a3c25',5);
+const urchin=(r=8)=>{let s='';for(let i=0;i<12;i++){const a=i*Math.PI/6;s+=`M0 0L${(r*1.75*Math.cos(a)).toFixed(1)} ${(r*1.75*Math.sin(a)).toFixed(1)}`}return P(s,'none','#5b2a6e',1.6)+C(0,0,r,'#7d3a96')};
+const fish=(f='#f08a3c')=>E(0,0,12,6,f)+P('M-10 0L-20 -7V7Z',f)+C(6,-1,1.4,K);
+const kelp=(h)=>{let s=P(`M0 0C-10 ${-h*.3} 10 ${-h*.65} 0 ${-h}`,'none','#3d7a2c',4);for(let y=14;y<h;y+=17)s+=E((y/17|0)%2?10:-10,-y,10,4,'#5a9a3c',`transform="rotate(${(y/17|0)%2?-22:22} 0 ${-y})"`);return s};
+const chrom=(c,k=1,m='')=>`<g transform="scale(${k})">${P('M-5 -20C-2 -6 -2 6 -5 20M5 -20C2 -6 2 6 5 20','none',c,7)}${m}</g>`;
+const cell=(x,y,r,o={})=>C(x,y,r,o.f||'#f3e3fb',{s:'#6b3fa0',w:2.5})+C(x,y,r*.42,'#b48ad8');
+
+/* ---------- scenes ---------- */
+const sea=(o)=>`<defs><linearGradient id="${o.id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd6e8"/><stop offset="1" stop-color="#1d6f96"/></linearGradient></defs><rect width="400" height="280" fill="url(#${o.id})"/>`+P('M0 252Q100 236 200 250T400 246V280H0Z','#c9b083')+
+ o.kelp.map(([x,h])=>at(x,254,kelp(h))).join('')+o.urch.map(([x,y])=>at(x,y,urchin(7))).join('')+(o.fish||[]).map(([x,y])=>at(x,y,fish())).join('')+(o.ott||[]).map(([x,y])=>at(x,y,otter())).join('')+(o.txt||'');
+const full=[[35,175],[80,205],[122,185],[285,200],[330,180],[370,210]];
+const hero=()=>`<svg viewBox="0 0 400 280" role="img" aria-label="A kelp forest with sea otters, fish and sea urchins">${sea({id:'gh',kelp:full,urch:[[175,250],[232,254]],fish:[[215,190],[165,150],[250,225]],ott:[[190,85],[240,140]]})}</svg>`;
+
+const carbon=(s)=>{const on=i=>s===i,c='#b4400a',ar=(i,x1,y1,x2,y2)=>A(x1,y1,x2,y2,on(i)?c:'#9fb0bb',on(i)?8:4);
+ return R(0,0,400,280,'#dcf0fb',{r:0})+R(0,205,400,75,'#a8794d',{r:0})+R(0,198,300,12,'#5fa653',{r:0})+P('M290 198H400V280H318Q300 240 290 198Z','#3f93c4')+
+ R(92,12,216,34,W,{r:17})+T(200,35,'CO₂ in the air (atmosphere)',{z:15})+at(52,202,tree(1.05))+at(140,174,deer())+
+ R(212,150,46,50,'#6c7680',{r:2})+R(218,120,11,32,'#525b64',{r:0})+R(238,130,11,22,'#525b64',{r:0})+
+ E(236,250,34,13,'#23272b')+T(236,255,'fossil fuel',{f:W,z:13})+E(100,238,32,9,'#6e4a2a')+T(100,262,'dead matter',{f:W,z:14})+T(357,250,'ocean',{f:W})+
+ ar(0,52,52,52,112)+ar(1,150,136,150,56)+ar(2,100,228,100,56)+ar(3,224,114,224,56)+(ar(4,338,56,338,192)+ar(4,366,192,366,56))+
+ [['Photosynthesis',72,88,'start'],['Respiration',163,100,'start'],['Decomposition',112,84,'start'],['Burning (combustion)',212,88,'end'],['CO₂ goes both ways',328,118,'end']].map((l,i)=>on(i)?T(l[1],l[2],l[0],{a:l[3],h:1,f:'#8c2f05',z:16}):'').join('')};
+const co2=()=>{const d=[[1960,317],[1980,339],[2000,370],[2020,414],[2025,427]];const X=y=>56+(y-1960)*4.85,Y=v=>236-(v-300)*1.4;
+ return T(12,24,'CO₂ in the air at Mauna Loa, Hawaii (parts per million)',{a:'start',z:14})+[300,350,400].map(v=>P(`M50 ${Y(v)}H392`,'none','#d5dbe0',1)+T(44,Y(v)+5,v,{a:'end',z:13,f:'#4a5662'})).join('')+P('M'+d.map(p=>X(p[0])+' '+Y(p[1])).join('L'),'none','#b4400a',4)+
+ d.map((p,i)=>C(X(p[0]),Y(p[1]),6,'#b4400a')+T(X(p[0])-(i>2?10:0),Y(p[1])-(i>2?4:14),p[1],{a:i>2?'end':'middle'})+(i<4?T(X(p[0]),260,p[0],{z:14}):'')).join('')+T(396,260,'2025',{a:'end',z:14})};
+
+const LV=['DNA','RNA','Amino acid','Red blood cell'];
+const gene=s=>[0,1,2,3].map(i=>{const x=12+i*97,m=x+42;return dim(i<=s,T(m,28,LV[i],{z:i===3?13:14})+[0,1].map(r=>{const y=62+r*112,bad=r===1,f=bad?'#fde3e1':'#e4edf6',b=bad?'#b3261e':'#2a5b8c';
+  const body=i<3?T(m,y+45,[['CTC','CAC'],['GAG','GUG'],['Glu','Val']][i][r],{z:24,f:b}):bad?P(`M${m-26} ${y+54}Q${m} ${y+4} ${m+26} ${y+54}Q${m} ${y+30} ${m-26} ${y+54}Z`,'#c93a32','#8c1a14',2):C(m,y+36,24,'#d9483f',{s:'#8c1a14'})+C(m,y+36,10,'#bb332b');
+  return R(x,y,84,74,f,{s:i===s?b:'none',w:3})+body+(i<3?A(x+85,y+37,x+97,y+37,G,3):'')}).join(''))}).join('')+T(12,54,'Typical gene',{a:'start',z:14,f:'#2a5b8c'})+T(12,166,'Gene with one changed letter',{a:'start',z:14,f:'#b3261e'});
+
+const sugar=s=>{const pts=[[60,140],[140,60],[215,140],[290,192],[365,140]];const [x,y]=pts[s];
+ return R(48,112,344,56,'#d4efdc',{r:0})+T(296,130,'healthy range',{a:'middle',z:14,f:'#0b6b3a'})+T(8,58,'High',{a:'start',z:14})+T(8,226,'Low',{a:'start',z:14})+P('M48 40V236H392','none',G,2)+T(220,262,'Time',{z:14})+T(210,24,'Glucose (sugar) in the blood',{z:15})+
+ P('M60 140C85 140 105 60 140 60S185 140 215 140S265 192 290 192S330 140 365 140','none','#b3261e',5)+C(x,y,12,'#ffb000',{s:K,w:3})+
+ [['',0,0],['After a meal',206,62],['Insulin is released',274,92],['Hours with no food',290,222],['Glucagon is released',318,100]][s].reduce((a,v,i,l)=>i?a:v?T(l[1],l[2],v,{h:1,z:15}):'','')};
+
+const sys=s=>{const box=(x,y,w,n,d,c)=>R(x,y,w,56,c)+T(x+w/2,y+24,n,{f:W,z:15})+T(x+w/2,y+44,d,{f:W,z:13});
+ return box(14,18,164,'Respiratory','lungs','#2a6f97')+box(222,18,164,'Digestive','small intestine','#8a5a12')+box(98,112,204,'Circulatory','heart and blood','#b3261e')+box(98,212,204,'Muscle cells','cellular respiration','#6b3fa0')+
+ dim(s===0,A(80,78,130,109,'#2a6f97',6)+T(94,102,'O₂',{a:'end',h:1,z:16}))+dim(s===1,A(310,78,268,109,'#8a5a12',6)+T(306,102,'glucose',{a:'start',h:1,z:16}))+
+ dim(s===2,A(240,170,240,209,K,6)+T(252,196,'O₂ + glucose',{a:'start',h:1,z:16}))+dim(s===3,A(150,209,150,171,K,6)+T(138,196,'CO₂ (waste)',{a:'end',h:1,z:16})+A(116,109,66,78,K,6))};
+
+const swap=s=>{const lab=(i,x,y,t,o={})=>s===i?T(x,y,t,{h:1,z:16,...o}):'';const a=(i,...p)=>A(...p,s===i?'#b4400a':'#c9d0d6',s===i?7:4);
+ return E(92,140,76,48,'#57a94a')+[-34,0,34].map(d=>E(92+d,140,13,26,'#2f7a2c')).join('')+T(92,208,'Chloroplast',{z:15})+E(308,140,76,44,'#e88a4e')+P('M246 140q10 -34 20 0t20 0t20 0t20 0t20 0t20 0','none','#a84a14',5)+T(286,204,'Mitochondria',{z:15})+(s===2?E(308,140,80,48,'none','stroke="#b4400a" stroke-width="4"'):'')+(s===0?A(28,226,36,188,'#b4400a',7):'')+
+ C(28,30,20,'#ffc629')+a(0,44,46,66,90)+a(1,150,104,250,104)+a(2,150,104,250,104).replace(/^.*$/s,s===2?'$&':'')+a(3,250,172,150,172)+a(3,348,182,362,226)+
+ lab(0,66,40,'light energy',{a:'start'})+lab(0,92,240,'also goes in: CO₂ + water')+lab(1,200,88,'glucose + O₂ come out')+lab(2,200,88,'glucose + O₂ go in')+lab(3,196,236,'CO₂ + water go back')+lab(3,362,250,'ATP',{f:'#a84a14',z:20})};
+
+const pyr=s=>{const L=[['Grass','10,000','#5fa653'],['Rabbits','1,000','#d8a12c'],['Snakes','100','#d9743a'],['Hawks','10','#b3442e']];
+ return L.map((l,i)=>{const y=196-i*50,w=230-i*54,x=150-w/2;return dim(i<=s||s===4,P(`M${x} ${y+46}L${x+w} ${y+46}L${x+w-26} ${y}L${x+26} ${y}Z`,l[2])+T(150,y+(i===3?38:29),i===3?'':l[0],{f:i===1?K:W,z:15})+(i===3?T(150,y+35,l[0],{z:14,h:1}):'')+T(394,y+29,l[1]+' kcal',{a:'end',z:16}))+(i&&i<=s&&s<4?T(286,y+54,'10% moves up',{z:13,f:'#8c2f05',h:1}):'')}).join('')+(s===4?[0,1,2].map(i=>A(150+(230-i*54)/2-10,210-i*50,150+(230-i*54)/2+22,196-i*50,'#c8371e',5)).join('')+T(200,20,'About 90% leaves each level as heat and waste',{z:15,f:'#8c2f05'}):T(200,20,'Energy at each level',{z:15}))};
+
+const otters=s=>sea([{id:'g0',kelp:full,urch:[[175,250],[232,254]],fish:[[215,190],[165,150],[250,225]],ott:[[190,75],[240,130]]},{id:'g1',kelp:full,urch:[[175,250],[232,254],[205,247]],fish:[[215,190],[165,150]]},{id:'g2',kelp:[[35,90],[80,120],[330,95],[370,115]],urch:[[20,250],[50,244],[90,250],[125,246],[160,252],[195,245],[230,252],[265,247],[300,252],[340,246],[378,250]],fish:[[215,170]]},{id:'g3',kelp:[[35,45]],urch:[[20,250],[50,244],[90,250],[125,246],[160,252],[195,245],[230,252],[265,247],[300,252],[340,246],[378,250],[110,266],[210,266],[285,266]]}][s])+
+ [T(200,28,'Many otters, few urchins, thick kelp',{h:1}),T(200,28,'Otters: down 76% in one bay in 4 years',{h:1}),T(200,28,'Urchins: no predator, so they increase',{h:1}),T(200,28,'Kelp: about 12 times less dense',{h:1})+T(200,140,'Fish lose food and shelter',{h:1})][s];
+
+const road=s=>{const f=R(0,0,400,280,'#9ccf8d',{r:0})+[[30,90],[80,70],[350,90],[300,68],[190,64]].map(p=>at(p[0],p[1]+8,tree(.7))).join('')+R(0,132,400,66,'#4d555c',{r:0})+P('M10 165H390','none','#ffd23f',4,'stroke-dasharray="22 18"')+[[40,274],[350,274]].map(p=>at(p[0],p[1],tree(.7))).join('');
+ const car=(x,c)=>R(x,172,46,18,c,{r:5})+R(x+10,162,24,13,c,{r:4})+C(x+11,191,5,K)+C(x+36,191,5,K);
+ if(s===0)return f+car(60,'#c8371e')+car(290,'#2a6f97')+at(200,150,deer(),1.1)+T(200,24,'The road splits the habitat in two',{h:1});
+ if(s===1)return f+car(40,'#c8371e')+car(320,'#2a6f97')+P('M0 127H140M250 127H400M0 203H140M250 203H400','none',W,4,'stroke-dasharray="3 7"')+P('M140 118H250V212H140Z','#7cbc6b','#5d8f50',4)+at(190,165,deer(),1.1)+T(200,24,'Wildlife bridge + fences',{h:1})+T(195,232,'bridge',{h:1})+T(70,226,'fence',{h:1});
+ if(s===2)return T(14,30,'Wildlife hit by vehicles, Banff National Park',{a:'start'})+T(14,74,'Before fences and crossings',{a:'start',z:14})+R(14,84,360,44,'#8b96a0',{r:4})+T(26,112,'100%',{a:'start',f:W,z:18})+T(14,166,'After',{a:'start',z:14})+R(14,176,72,44,'#0b6b57',{r:4})+T(98,204,'less than 20%',{a:'start',z:18})+T(14,254,'Collisions dropped by more than 80%.',{a:'start',z:16,f:'#0b6b57'});
+ return [['Criteria','What must it do?','Fewer animals hit. Habitat connected.','#0b6b57'],['Constraint','What limits us?','Money, land, and time to build.','#2a6f97'],['Trade-off','What do we give up to get it?','High cost now, safer road for years.','#b4400a']].map((r,i)=>{const y=12+i*88;return R(12,y,376,80,W,{s:r[3],w:3})+R(12,y,112,80,r[3],{r:8})+T(68,y+46,r[0],{f:W,z:17})+T(134,y+32,r[1],{a:'start',z:15})+T(134,y+58,r[2],{a:'start',z:14,f:'#3b4650'})}).join('')};
+
+const herd=s=>{const d=[[1944,29],[1957,1350],[1963,6000],[1966,42]],X=y=>62+(y-1944)*14.4,Y=v=>232-v*.031;
+ return T(12,24,'Reindeer on St. Matthew Island, Alaska',{a:'start'})+[0,2000,4000,6000].map(v=>P(`M58 ${Y(v)}H392`,'none','#d5dbe0',1)+T(52,Y(v)+5,v.toLocaleString('en-US'),{a:'end',z:13,f:'#4a5662'})).join('')+(s?P('M'+d.slice(0,s+1).map(p=>X(p[0])+' '+Y(p[1])).join('L'),'none','#0b6b57',5):'')+
+ d.slice(0,s+1).map((p,i)=>C(X(p[0]),Y(p[1]),7,i===s?'#c8371e':'#0b6b57')+(i===s?T(X(p[0])+(i===0?16:i===3?-20:-12),Y(p[1])-(i===3?8:12),p[1].toLocaleString('en-US'),{a:i?'end':'start',z:18,h:1}):'')).join('')+d.map(p=>T(X(p[0]),256,p[0],{z:14})).join('')+(s===0?at(210,150,deer('#8a7a66'),2.2):s===1?at(140,120,deer('#8a7a66'),1.5):'')};
+
+const grow=s=>s===0?cell(200,130,62)+T(200,226,'1 fertilized egg cell',{z:17})+T(200,250,'46 chromosomes in a human',{z:15,f:'#4a5662'}):
+ s===1?cell(82,130,48)+A(144,130,184,130,'#6b3fa0',6)+cell(238,130,42)+cell(326,130,42)+T(282,206,'2 identical cells',{z:17})+T(82,206,'1 cell',{z:17})+T(282,232,'46 chromosomes in each',{z:15,f:'#4a5662'})+T(164,108,'mitosis',{z:15}):
+ s===2?[[160,90],[200,78],[240,90],[148,128],[188,122],[228,126],[262,122],[162,166],[202,164],[242,162]].map(p=>cell(p[0],p[1],24)).join('')+T(200,222,'A ball of many cells',{z:17})+T(200,248,'All have the same DNA',{z:15,f:'#4a5662'}):
+ T(200,26,'Same DNA. Different genes turned ON.',{z:16})+
+ (P('M50 100L30 78M50 100L28 112M50 100L42 70M66 104H112M112 104l12 -12M112 104l14 8','none','#6b3fa0',5)+C(54,102,18,'#d9c2ee',{s:'#6b3fa0'})+C(54,102,7,'#6b3fa0')+E(200,102,48,15,'#f1a4a0','stroke="#b3261e" stroke-width="3"')+P('M170 92v20M186 89v26M202 88v28M218 89v26','none','#b3261e',2)+E(232,102,6,5,'#6b3fa0')+[0,1,2,3].map(i=>R(292+i%2*44,76+(i>>1)*28,42,26,'#f7d9b8',{s:'#a8672a',r:3})+C(313+i%2*44,89+(i>>1)*28,5,'#6b3fa0')).join(''))+
+ [['Nerve cell',70,0],['Muscle cell',200,1],['Skin cell',334,2]].map(([n,x,k])=>T(x,152,n,{z:15})+[0,1,2].map(g=>R(x-48,166+g*32,96,27,g===k?'#6b3fa0':'#e6e8eb',{r:6})+T(x,185+g*32,['nerve','muscle','skin'][g]+(g===k?' ON':' off'),{z:14,f:g===k?W:'#55606a'})).join('')).join('');
+
+const helix=(x0,x1,y,c1='#6b3fa0',c2='#b48ad8')=>{let a='',b='',r='';for(let x=x0;x<=x1;x+=4){const v=Math.sin((x-x0)/14)*18;a+=(a?'L':'M')+x+' '+(y+v);b+=(b?'L':'M')+x+' '+(y-v);if((x-x0)%12===0)r+=`M${x} ${y+v}V${y-v}`}return P(r,'none','#cfd5da',3)+P(a,'none',c1,5)+P(b,'none',c2,5)};
+const epi=s=>s===0?at(80,125,chrom('#6b3fa0',2.4))+A(122,125,160,125,G,5)+helix(172,388,125)+R(232,92,90,66,'none',{s:'#ffb000',w:4})+T(80,205,'Chromosome',{z:16})+T(277,82,'gene',{z:17})+T(277,205,'DNA is coiled inside it',{z:16}):
+ helix(20,380,150)+R(130,116,150,68,'none',{s:'#ffb000',w:4})+T(205,206,'gene',{z:17})+
+ (s===1?E(120,150,28,22,'#0b6b57')+T(120,155,'reader',{f:W,z:13})+A(205,112,205,72,'#0b6b57',6)+C(180,46,11,'#e07b39')+C(200,42,11,'#e07b39')+C(220,48,11,'#e07b39')+C(240,42,11,'#e07b39')+T(260,50,'protein is made',{a:'start',z:16})+T(200,250,'Gene ON',{z:22,f:'#0b6b57'}):
+ [145,170,195,220,245,268].map(x=>P(`M${x} 132V112`,'none','#c8371e',3)+C(x,106,9,'#c8371e')).join('')+T(205,84,'methyl tags',{z:16,f:'#a02a15'})+(s===3?E(58,150,28,22,'#0b6b57')+T(58,155,'reader',{f:W,z:13})+P('M96 128L116 172M116 128L96 172','none','#c8371e',6)+T(205,46,'no protein',{z:16})+T(200,250,'Gene OFF',{z:22,f:'#a02a15'}):T(200,250,'The DNA letters did not change',{z:17})));
+
+const vary=s=>{const b='#2a6f97',r='#c8371e',mix='M-5 0C-2.6 6 -2.6 8 -5 20',c=(x,y,q,k=.8)=>at(x,y,q,k),X=(m,p)=>P('M0 -20V20','none',m,8)+(p?P('M0 2V20','none',p,8):'');
+ if(s===0)return C(62,140,44,'#f3e3fb',{s:'#6b3fa0',w:3})+c(48,140,X(b),1.1)+c(76,140,X(r),1.1)+A(116,140,166,140,'#6b3fa0',6)+[[215,80,X(b)],[215,196,X(b,r)],[320,80,X(r,b)],[320,196,X(r)]].map(q=>C(q[0],q[1],35,'#f3e3fb',{s:'#6b3fa0',w:3})+c(q[0],q[1],q[2],.95)).join('')+T(62,210,'body cell pair',{z:14})+T(268,22,'4 egg or sperm cells, all different',{z:15})+T(268,262,'half the chromosomes in each',{z:15,f:'#4a5662'});
+ if(s===1)return C(70,130,42,'#fbe3ea',{s:'#6b3fa0',w:3})+c(70,130,X(r,b),1.1)+T(70,196,'egg: 23',{z:16})+T(136,138,'+',{z:28})+E(190,130,24,17,'#dfeaf5','stroke="#2a6f97" stroke-width="3"')+P('M213 130q10 -9 18 0t18 0','none','#2a6f97',3)+c(188,130,X('#0b6b57','#d8a12c'),.6)+T(196,196,'sperm: 23',{z:16})+A(254,130,284,130,'#6b3fa0',5)+C(336,130,46,'#f3e3fb',{s:'#6b3fa0',w:3})+c(322,130,X(r,b),1.1)+c(350,130,X('#0b6b57','#d8a12c'),1.1)+T(336,200,'baby: 46',{z:16})+T(200,250,'A new mix of genes from two parents',{z:16});
+ const egg=s===2,bolt=(x,y)=>P(`M${x} ${y}l14 -20h-10l8 -20l-20 24h10z`,'#ffb000','#8a5a00',1.5);
+ return C(80,130,46,egg?'#fbe3ea':'#f7d9b8',{s:'#6b3fa0',w:3})+c(80,130,X(r)+R(-6,-6,12,9,'#ffd23f',{r:1,s:K}),1.3)+bolt(104,80)+T(80,204,egg?'Change in an egg cell':'Change in a skin cell',{z:15})+A(142,130,218,130,egg?'#6b3fa0':'#c5ccd3',7)+(egg?'':P('M162 108L198 152M198 108L162 152','none',r,7))+C(300,86,24,'#f0c8a0')+R(272,114,56,62,'#4c7fb0',{r:18})+(egg?R(294,136,12,9,'#ffd23f',{r:1,s:K}):'')+T(300,204,'child',{z:15})+T(200,250,egg?'Can be passed on to children':'Stays in this person’s body',{z:18,f:egg?'#0b6b57':'#a02a15'})};
+
+const finch=s=>{const row=(a,y)=>a.map((b,i)=>b?at(48+i*62,y,bird(b),1):'').join('');
+ return R(0,0,400,280,s===1?'#f8ecd0':'#eef5fb',{r:0})+
+ (s===0?row([4,9,6,11,5,8],90)+row([6,4,10,5,7,4],170)+T(200,28,'Beaks are different sizes',{z:17})+T(200,240,'Beak size is passed from parent to chick',{z:15}):
+ s===1?row([4,9,6,11,5,8],90)+[40,120,205,290,362].map(x=>P(`M${x-10} 196l5 -13l5 -9l5 9l5 13z`,'#7a5230',K,1.5)).join('')+T(200,28,'1977: almost no rain',{z:17})+T(200,142,'Small, soft seeds run out',{z:15})+T(200,228,'Mostly large, hard seeds are left',{z:15}):
+ s===2?row([0,9,0,11,0,8],90)+T(200,28,'Deeper beaks can crack hard seeds',{z:17})+T(200,152,'Many birds died.',{z:16})+T(200,178,'Survivors had chicks and passed on',{z:16})+T(200,200,'the genes for deeper beaks.',{z:16}):
+ (()=>{const X=v=>40+(v-9)*320;return T(200,28,'Average beak depth in the population',{z:16})+P('M40 190H360','none',K,3)+[9,9.5,10].map(v=>P(`M${X(v)} 184v12`,'none',K,3)+T(X(v),216,v.toFixed(1)+' mm',{z:14})).join('')+at(X(9.2)-8,112,bird(5),1.2)+at(X(9.7)-8,112,bird(11),1.2)+A(X(9.2),146,X(9.2),184,'#8b96a0',5)+A(X(9.7),146,X(9.7),184,'#1f56a8',5)+T(X(9.2),72,'1976: 9.2',{z:16})+T(X(9.7),72,'1978: 9.7',{z:16,f:'#1f56a8'})+T(200,254,'1978 = chicks of the survivors',{z:15})})())};
+
+const kin=s=>{if(s===0)return T(12,26,'Hemoglobin protein: how many of its 146',{a:'start',z:15})+T(12,45,'amino acids are different from a human’s?',{a:'start',z:15})+[['Rhesus monkey',8],['Mouse',27],['Chicken',45],['Frog',67]].map(([n,v],i)=>{const y=66+i*52;return T(122,y+26,n,{a:'end',z:15})+R(130,y+4,v*3.3,32,'#1f56a8',{r:4})+T(138+v*3.3,y+27,v,{a:'start',z:18})}).join('');
+ if(s===1){const B='#d9743a',Y='#e2b93b',Gn='#0b6b57',b=(x1,y1,x2,y2,c,w)=>P(`M${x1} ${y1}L${x2} ${y2}`,'none',c,w);
+  return [['Human arm',66,b(66,48,66,108,B,12)+b(60,122,60,176,Y,8)+b(73,122,73,176,'#c79a1c',6)+[0,1,2,3,4].map(i=>b(64+i*1.5,190,46+i*10,214+(i===0||i===4?-8:0),Gn,5)).join('')],['Whale flipper',196,b(196,48,196,72,B,24)+b(184,92,180,122,Y,16)+b(207,92,209,122,'#c79a1c',13)+[0,1,2,3].map(i=>b(181+i*10,142,166+i*18,[196,220,216,186][i],Gn,8)).join('')],['Bat wing',330,b(296,52,312,86,B,8)+b(318,96,344,66,Y,6)+b(322,102,349,72,'#c79a1c',3)+[[362,84],[388,130],[368,190],[334,212]].map(p=>b(352,70,p[0],p[1],Gn,3.5)).join('')]].map(q=>q[2]+T(q[1],250,q[0],{z:15})).join('')+T(200,24,'Same colors = same bones, different jobs',{z:16})}
+ if(s===2)return [['#e9d9b4','Newest layer'],['#d3b98a','Middle layer'],['#b0895a','Oldest layer']].map((l,i)=>R(0,40+i*80,400,80,l[0],{r:0})+T(12,64+i*80,l[1],{a:'start',z:15})).join('')+T(200,26,'Lower rock layers are older',{z:16})+[0,1,2].map(i=>{const k=[1.35,1.05,.78][i],y=90+i*80;return at(268,y,P('M-46 0Q0 -20 46 0M-46 0L-66 -8','none','#fffdf4',6)+[-26,-10,8,24].map(x=>P(`M${x} -8q5 12 -2 20`,'none','#fffdf4',3)).join('')+E(56,-1,13,8,'#fffdf4')+P('M-34 0l-6 24M32 0l6 24','none','#fffdf4',5),k)}).join('');
+ return T(200,24,'A family tree built from the evidence',{z:16})+P('M26 248L340 60','none',K,5)+[['Frog',92,208,150],['Chicken',160,168,215],['Mouse',228,127,272],['Monkey',290,90,322]].map(([n,x,y,e])=>P(`M${x} ${y}L${e} ${y+36}`,'none',K,5)+T(e+6,y+47,n,{a:'start',z:15})+C(x,y,7,'#c8371e')).join('')+T(350,56,'Human',{z:16})+T(20,60,'Red dot =',{a:'start',z:15,f:'#a02a15'})+T(20,80,'shared ancestor',{a:'start',z:15,f:'#a02a15'})};
+
+const tusk=s=>{const herdE=n=>[0,1,2,3,4,5,6,7,8,9].map(i=>at(40+i%5*76,96+(i/5|0)*76,eleph(i>=n),.86)).join('');
+ return R(0,0,400,280,'#f5ecd8',{r:0})+(s===0?T(200,30,'Before: 18.5% of females had no tusks',{z:16})+herdE(2)+T(200,248,'About 2 out of every 10',{z:16}):
+ s===1?T(200,30,'1977–1992: hunters took ivory tusks',{z:16})+R(40,76,320,40,'#8b96a0',{r:4})+T(52,102,'1972: 2,542 elephants',{a:'start',f:W,z:16})+R(40,146,31,40,'#c8371e',{r:4})+T(82,172,'2000: 242 elephants',{a:'start',z:16})+T(200,232,'Elephants with tusks were killed more often',{z:15}):
+ s===2?T(200,30,'After: 50.9% of females had no tusks',{z:16})+herdE(5)+T(200,248,'About 5 out of every 10',{z:16}):
+ [['Some increase','Members with a helpful','trait survive and reproduce.','#0b6b57'],['New species','Groups are separated and','change in different ways.','#1f56a8'],['Extinction','No helpful trait in time,','so the species dies out.','#a02a15']].map((r,i)=>{const y=40+i*78;return R(12,y,376,70,W,{s:r[3],w:3})+R(12,y,132,70,r[3])+T(78,y+41,r[0],{f:W,z:16})+T(156,y+30,r[1],{a:'start',z:15})+T(156,y+51,r[2],{a:'start',z:15})}).join('')+T(200,26,'When the environment changes…',{z:16}))};
+
+/* ---------- lessons. In every question the first choice is the correct one; the page moves it. ---------- */
+const TOP=[
+{id:'structure',tab:'Structure & Function',name:'Structure and Function',c:'#a8231c',L:[
+ {t:'DNA codes for proteins',s:'LS1-1',n:12,i:'The order of letters in DNA tells a cell how to build a protein. If the letters change, the protein can change, and so can the trait.',
+  m:gene,b:['DNA','RNA','Amino acid','Cell'],
+  y:['A gene is a set of DNA letters. In sickle cell disease, one letter of one gene is different: CTC became CAC.','The cell copies the DNA into RNA. C pairs with G, G pairs with C, T pairs with A, and A pairs with U. Different DNA makes different RNA.','Every 3 RNA letters stand for 1 amino acid. GAG means Glu. GUG means Val. Now the protein chain has a different piece in it.','The changed protein (hemoglobin) sticks together and bends the cell. A new shape means the cell does its job differently: it can block small blood vessels.'],
+  v:[['Gene','A part of DNA that codes for a protein'],['Protein','A folded chain of amino acids that does a job'],['Mutation','A change in the DNA letters']],
+  e:'A codon chart with a DNA sequence. Turn DNA into RNA first. Then use the chart.',x:'Proteins do not make DNA. The order is always DNA → RNA → protein → trait.',
+  q:[['A gene has a mutation. Which list shows the order of what happens next?',['DNA changes → RNA changes → protein may change','Protein changes → RNA changes → DNA may change','RNA changes → DNA changes → protein may change','Trait changes → protein changes → DNA may change'],'Start with the molecule that holds the instructions.','DNA holds the code. RNA copies it, and the protein is built from the RNA.'],
+     ['Two cells have different DNA letters, but both codes stand for the same amino acids. What will happen?',['Both cells make the same protein, so it works the same','Both cells make different proteins, so neither one works','One cell makes a protein and the other makes only RNA','One cell will lose the gene because the letters changed'],'What decides a protein’s shape: the DNA letters or the amino acids?','Same amino acids means the same protein shape and the same function.']],
+  w:['How did changing one DNA letter change the shape of a red blood cell?','When the DNA changed, …','When the DNA changed, the RNA also changed. This put a different amino acid (Val, not Glu) in the hemoglobin protein. The protein’s shape changed, and the changed protein bent the red blood cell.','DNA, amino acid or protein, and cell shape']},
+ {t:'Feedback keeps us in balance',s:'LS1-3',n:9,i:'Your body works to keep conditions steady. When something moves too high or too low, the body responds to bring it back.',
+  m:sugar,b:['Balanced','Too high','Insulin','Too low','Glucagon'],
+  y:['The green band is the healthy range. Staying in this range is called homeostasis.','You eat. Sugar (glucose) enters the blood, and the level goes above the range. Sensors in the pancreas detect the change.','The pancreas releases insulin. Insulin signals cells to take in glucose. The level goes back down.','After many hours with no food, the level drops below the range.','The pancreas releases glucagon. Glucagon signals the liver to release stored glucose. The level goes back up.'],
+  v:[['Homeostasis','Keeping conditions inside the body steady'],['Feedback','A response to a change'],['Negative feedback','The response reverses the change']],
+  e:'A graph or table where one group stays steady and the other does not. The steady group shows feedback working.',x:'“Negative” feedback does not mean bad. It means the change gets reversed.',
+  src:'The curve is a simplified example, not one person’s data.',
+  q:[['A runner’s body gets hot, so she sweats. The sweat cools her down. Why is this negative feedback?',['The response reverses the change in temperature','The response makes the temperature rise faster','The response is harmful to the runner’s body','The response keeps going until she overheats'],'Did her body push the temperature further up, or bring it back?','Temperature went up, and sweating brought it back down. The change was reversed.'],
+     ['A person’s pancreas cannot make insulin. What will most likely happen after a meal?',['Blood glucose rises and stays high','Blood glucose falls and stays low','Blood glucose does not change at all','Blood glucose turns into insulin'],'Go to step 3 in the model. What is insulin’s job?','Without insulin, cells do not get the signal to take in glucose, so it stays in the blood.']],
+  w:['Use the model to explain how the body lowers blood glucose after a meal.','After a meal, blood glucose … Then the pancreas …','After a meal, blood glucose goes above the healthy range. Then the pancreas releases insulin. Insulin signals cells to take in glucose, so the level goes back down into the range.','what changed, what responded, and how it returned to the range']},
+ {t:'Body systems work together',s:'LS1-2',n:8,i:'No system works alone. Systems trade materials so that every cell gets what it needs and gets rid of waste.',
+  m:sys,b:['Oxygen in','Food in','Delivered','Waste out'],
+  y:['Your lungs (respiratory system) move oxygen into the blood.','Your small intestine (digestive system) moves glucose from food into the blood.','Your heart and blood (circulatory system) carry oxygen and glucose to muscle cells. The cells use them to make ATP energy.','Muscle cells make carbon dioxide as waste. Blood carries it back to the lungs, and you breathe it out.'],
+  v:[['System','A group of organs that work together'],['Interact','To affect or work with each other'],['ATP','The energy cells can use']],
+  e:'A diagram of an animal or plant you may not know. Read the labels, then name two systems and what passes between them.',x:'Wrong choices often give a system the wrong job. Check each half of the sentence.',
+  q:[['You start to run, and your heart beats faster. How does this help your muscle cells?',['Blood brings them oxygen and glucose more quickly','Blood brings them carbon dioxide to use as energy','The heart makes extra oxygen for them to use','The heart digests more food for them to use'],'What does blood carry TO the muscles in step 3?','Faster blood flow delivers more oxygen and glucose, so cells can make more ATP.'],
+     ['Which statement shows two systems interacting correctly?',['Lungs take in oxygen, and blood carries it to cells','Lungs digest food, and blood carries it to cells','The stomach takes in oxygen, and nerves carry it','The heart makes glucose, and the lungs release it'],'Check both parts of each choice. Is each organ doing its real job?','Respiratory (lungs) and circulatory (blood) systems work together to deliver oxygen.']],
+  w:['Pick two systems in the model. Explain how they work together to help a muscle cell.','The ___ system and the ___ system work together by …','The digestive system and the circulatory system work together by getting glucose to muscle cells. The small intestine moves glucose into the blood, and the blood carries it to the cells for cellular respiration.','two systems, the job of each, and what the cell gets']}]},
+{id:'energy',tab:'Matter & Energy',name:'Matter and Energy in Organisms and Ecosystems',c:'#8f4a00',L:[
+ {t:'The carbon cycle',s:'LS2-5',n:14,i:'Carbon atoms are never used up. They move between the air, living things, the ground, and the ocean.',
+  m:s=>s<5?carbon(s):co2(),b:['Photosynthesis','Respiration','Decomposition','Burning','Ocean','Real data'],
+  y:['Plants take CO₂ OUT of the air to make sugar. Carbon moves from the atmosphere to the biosphere (living things).','Animals and plants break down sugar for energy. This puts CO₂ back INTO the air. Carbon moves from the biosphere to the atmosphere.','Bacteria and fungi break down dead matter. This releases CO₂ into the air.','Burning coal, oil, and gas releases carbon that was stored underground for millions of years. Carbon moves from the geosphere to the atmosphere.','CO₂ moves both ways between the air and the ocean. The ocean is part of the hydrosphere.','CO₂ in the air rose from 317 ppm in 1960 to 427 ppm in 2025. Burning fossil fuels adds CO₂ faster than plants and the ocean can take it in.'],
+  v:[['Atmosphere','The air around Earth'],['Biosphere','All living things'],['Geosphere','Rocks, soil, and fossil fuels'],['Hydrosphere','Water, such as oceans and rivers']],
+  e:'“Moves carbon from ___ to ___.” Follow the arrow from its tail to its point.',x:'Only one process here takes CO₂ out of the air and into living things: photosynthesis.',
+  src:'Data: <a href="https://gml.noaa.gov/ccgg/trends/">NOAA Global Monitoring Laboratory, yearly averages</a>. The graph starts at 300 ppm.',
+  q:[['Which process moves carbon from the atmosphere to the biosphere?',['Photosynthesis in plants','Cellular respiration in deer','Decomposition by fungi','Combustion of gasoline'],'Look for the arrow that points DOWN to a living thing.','Plants pull CO₂ from the air and build it into sugar.'],
+     ['A large forest is cut down and burned. What happens to CO₂ in the air?',['It increases: burning adds CO₂ and fewer trees remove it','It decreases: burning adds O₂ and fewer trees remove it','It decreases: burning turns the CO₂ into energy','It stays the same: trees do not use any CO₂'],'Two things change here. What does burning release? What do trees take in?','Burning adds CO₂, and there is less photosynthesis to take it back out.']],
+  w:['Use two numbers from the graph (Real data) to describe the change in CO₂ in the air. Then give one cause.','From 1960 to 2025, CO₂ in the air … One cause is …','From 1960 to 2025, CO₂ in the air rose from 317 ppm to 427 ppm. That is an increase of 110 ppm. One cause is burning fossil fuels, which moves carbon from the geosphere to the atmosphere.','two numbers, the units (ppm), and a cause']},
+ {t:'Photosynthesis and respiration',s:'LS1-5, LS1-7, LS2-3',n:12,i:'Photosynthesis stores energy in sugar. Cellular respiration releases that energy so cells can use it. What one makes, the other uses.',
+  m:swap,b:['Light goes in','Sugar comes out','Cells use sugar','ATP comes out'],
+  y:['Chloroplasts in plant cells take in light energy, carbon dioxide, and water.','They make glucose (sugar) and oxygen. The light energy is now stored in the glucose.','Mitochondria take in glucose and oxygen. This happens in plant cells AND animal cells.','Cellular respiration releases energy as ATP. Carbon dioxide and water come out, and plants can use them again.'],
+  v:[['Glucose','A sugar that stores energy'],['Input','What goes in'],['Output','What comes out']],
+  e:'A model with letters A, B, C, D, E for you to name. Find the light first. Light means photosynthesis.',x:'Plants do both. They do photosynthesis AND cellular respiration.',
+  q:[['Which are the inputs (what goes in) of cellular respiration?',['Glucose and oxygen','Carbon dioxide and water','Light energy and glucose','Oxygen and carbon dioxide'],'Look at the arrows that go INTO the mitochondria in step 3.','Cells use glucose and oxygen. Carbon dioxide and water come out, and ATP is made.'],
+     ['Plant A gets normal air. Plant B gets air with much less CO₂. Both get the same light. Why does Plant B grow less?',['It has less carbon to build into sugar','It has less light energy to take in','It has too much oxygen to survive','It can no longer do any respiration'],'What does a plant use CO₂ to make?','CO₂ is an input of photosynthesis. Less CO₂ means less glucose for growth.']],
+  w:['Explain how photosynthesis and cellular respiration depend on each other.','Photosynthesis makes ___, which respiration uses. Respiration makes ___, which …','Photosynthesis makes glucose and oxygen, which respiration uses. Respiration makes carbon dioxide and water, which photosynthesis uses again.','what each one makes and what each one uses']},
+ {t:'Energy in a food chain',s:'LS2-4',n:3,i:'Only about 10% of the energy moves up to the next level of a food chain. The rest leaves, mostly as heat.',
+  m:pyr,b:['Producers','Level 2','Level 3','Level 4','Where does it go?'],
+  y:['Producers, such as grass, capture energy from the sun. They have the most energy.','Rabbits eat the grass. Only about 10% of the energy moves up: 10,000 × 0.10 = 1,000 kcal.','Snakes eat the rabbits. Again, about 10% moves up: 1,000 × 0.10 = 100 kcal.','Hawks get only about 10 kcal. That is why there are fewer hawks than rabbits.','Organisms use energy to move, grow, and stay alive, and give off heat. Energy flows ONE way. Matter, such as carbon, gets recycled by decomposers.'],
+  v:[['Producer','Makes its own food, like a plant'],['Consumer','Eats other organisms'],['Decomposer','Breaks down dead matter, like fungi']],
+  e:'A pyramid with numbers. To go up one level, divide by 10 (move the decimal one place left).',x:'Energy flows. Matter cycles. Energy is NOT recycled.',
+  src:'The kcal numbers are a simple example that uses the 10% rule.',
+  q:[['Plants in a field hold 50,000 kcal of energy. About how much reaches the animals that eat the plants?',['5,000 kcal','50,000 kcal','500 kcal','45,000 kcal'],'Going up ONE level: divide by 10.','50,000 × 0.10 = 5,000 kcal.'],
+     ['Why are there usually fewer top predators than plants in an ecosystem?',['Less energy is available at the top level','More energy is available at the top level','Top predators recycle their own energy','Plants get their energy from the predators'],'Compare the bottom number with the top number.','Energy is lost at each level, so the top can support only a few animals.']],
+  w:['What happens to energy as it moves up a food chain? Use numbers from the model.','As energy moves up, … For example, …','As energy moves up, less of it is available. For example, grass has 10,000 kcal, but rabbits get only 1,000 kcal. The other 90% is mostly used for life processes and given off as heat.','a pattern and two numbers']}]},
+{id:'ecosystems',tab:'Ecosystems',name:'Interdependent Relationships in Ecosystems',c:'#0b6b57',L:[
+ {t:'One change affects the whole ecosystem',s:'LS2-6',n:16,i:'Living things in an ecosystem are connected. A small change may be fixed. A big change can turn it into a different kind of ecosystem.',
+  m:otters,b:['Balanced','Otters gone','Urchins up','Kelp gone'],
+  y:['Sea otters eat sea urchins. Sea urchins eat kelp. Kelp gives food and shelter to many fish.','Near Adak Island, Alaska, otters dropped 76% in one bay from 1993 to 1997. Scientists concluded that killer whales were eating them. In a nearby lagoon the whales could not enter, otter numbers stayed steady.','With fewer otters to eat them, the number of sea urchins increased.','The urchins ate the kelp. Kelp became about 12 times less dense. The animals that needed kelp were affected too.'],
+  v:[['Stable','Stays about the same over time'],['Biodiversity','The variety of living things in an area'],['Invasive species','A species from another place that causes harm']],
+  e:'A food web where one species changes. Follow the arrows one step at a time and write “up” or “down” next to each name.',x:'Losing a predator does not help everything. Its prey may increase and eat too much.',
+  src:'Data: <a href="https://news.ucsc.edu/?p=61427">Estes and others, 1998 (UC Santa Cruz)</a>.',
+  q:[['Otters are brought back to a bay full of urchins. What will most likely happen?',['Urchins decrease, so kelp increases','Urchins increase, so kelp increases','Urchins decrease, so kelp decreases','Urchins increase, so kelp decreases'],'Go one step at a time. What do otters eat? What does THAT animal eat?','More otters eat more urchins. Fewer urchins eat less kelp, so kelp grows back.'],
+     ['Which evidence best supports the claim that killer whales caused the otters to decline?',['Otters stayed steady in the lagoon that whales could not enter','Otters declined in the bay where whales could not enter','Kelp became less dense after the urchins increased','Urchins are the main food that sea otters eat'],'Look for a comparison: a place WITH whales and a place WITHOUT whales.','The two places differed in one key way: whales. Otters declined only where whales could reach them.']],
+  w:['Explain how losing sea otters caused the kelp to decrease. Use one number.','When sea otters decreased, … This caused …','When sea otters decreased by 76% in one bay, fewer urchins were eaten. This caused urchins to increase. The urchins ate more kelp, so the kelp became about 12 times less dense.','otters, urchins, kelp, and one number']},
+ {t:'Solving human impacts',s:'LS2-7 and engineering',n:22,i:'People change ecosystems. The exam asks you to judge a solution: does it work, what limits it, and what are the trade-offs?',
+  m:road,b:['Problem','Solution','Evidence','Judge it'],
+  y:['A busy highway runs through Banff National Park in Canada. It splits the habitat, and many animals are hit by cars.','The park built fences along the road, plus 44 wildlife bridges and tunnels. Animals can cross without touching the road.','After the fences and crossings were built, collisions between vehicles and wildlife dropped by more than 80%.','To judge any solution, ask three questions. What must it do? What limits us? What do we give up to get it?'],
+  v:[['Criteria','What a good solution must do'],['Constraint','A limit, such as money or time'],['Trade-off','Giving up one good thing to get another']],
+  e:'“Evaluate the solution.” Say if it works, say why, and name one trade-off.',x:'Your solution must fix the problem AND protect biodiversity. Killing one species is usually not the best answer.',
+  src:'Data: <a href="https://parks.canada.ca/pn-np/ab/banff/nature/conservation/transport/tch-rtc/passages-crossings">Parks Canada</a>.',
+  q:[['A town wants a wildlife bridge but has only $1 million. The $1 million is an example of a',['constraint','criterion','trade-off','habitat'],'Is money something the bridge must DO, or something that LIMITS the project?','A constraint is a limit, such as money, time, or space.'],
+     ['A lake has an invasive plant. Which solution best protects biodiversity?',['Pull out the invasive plant by hand every year','Drain the lake so the plant cannot survive','Add a new plant from another country to the lake','Use a chemical that kills every plant in the lake'],'Which choice stops the invasive plant WITHOUT harming the other living things?','Pulling only the invasive plant gives native plants more room. The trade-off is time and work.']],
+  w:['Is the Banff solution a good one? Use evidence and name one trade-off.','Yes, it is a good solution because … One trade-off is …','Yes, it is a good solution because collisions with wildlife dropped by more than 80%, and animals can still move between habitats. One trade-off is that bridges and fences cost a lot of money to build.','a claim, one number, and a trade-off']},
+ {t:'Carrying capacity',s:'LS2-1',n:7,i:'An ecosystem can support only so many organisms. Food, water, space, predators, and disease set the limit.',
+  m:herd,b:['1944','1957','1963','1966'],
+  y:['The Coast Guard put 29 reindeer on an island. There was plenty of food (lichens) and there were no predators.','By 1957 there were 1,350 reindeer. They had enough food, so the population grew fast.','By 1963 there were 6,000. The reindeer had eaten most of the lichens. The herd was larger than the island could support.','By 1966 only 42 were left. There was little food, and one winter was very harsh.'],
+  v:[['Population','All of one species in an area'],['Carrying capacity','The largest population an area can support over time'],['Limiting factor','Something that stops a population from growing'],['Biotic / abiotic','Living / nonliving']],
+  e:'A graph that rises, then levels off or crashes. The level part is the carrying capacity.',x:'Carrying capacity can change. If habitat is lost, it goes down.',
+  src:'Data: Klein, 1968, reported in <a href="https://septentrio.uit.no/index.php/rangifer/article/download/1783/1663/6699">Rangifer</a>. Lines connect the four counts; the herd was not counted every year.',
+  q:[['Why did the reindeer population grow so fast from 1944 to 1963?',['There was plenty of food and there were no predators','There was little food and there were many predators','The reindeer were already at their carrying capacity','The reindeer competed for food with other herds'],'Go to step 1. What did the island have, and what was missing?','With few limiting factors, a population can grow quickly.'],
+     ['A forest is cut in half to build houses. What will most likely happen to the carrying capacity for owls there?',['It goes down because there is less food and space','It goes up because there is less food and space','It goes up because the owls will have more prey','It stays the same because owls can fly away'],'Do owls have more or fewer resources now?','Fewer trees means less nesting space and less prey, so fewer owls can live there.']],
+  w:['What evidence shows that the reindeer went over the island’s carrying capacity? Use two numbers.','The reindeer population … This shows …','The reindeer population reached 6,000 in 1963 and then fell to 42 by 1966. This shows that the island did not have enough food to support 6,000 reindeer.','two numbers with years, and a reason']}]},
+{id:'inheritance',tab:'Inheritance',name:'Inheritance and Variation of Traits',c:'#6b3fa0',L:[
+ {t:'From one cell to a whole body',s:'LS1-4',n:11,i:'You began as one cell. Mitosis made more cells. Differentiation gave the cells different jobs.',
+  m:grow,b:['One cell','Mitosis','Many cells','Differentiation'],
+  y:['A fertilized egg is one cell. It has all the DNA needed to build the whole body.','The cell copies its DNA and divides. This is mitosis. The two new cells have the same DNA as the first one.','Mitosis happens again and again. Now there are many cells with the same DNA.','Now cells become different. Each kind of cell turns on different genes, so it makes different proteins and does a different job.'],
+  v:[['Mitosis','One cell divides into two identical cells'],['Differentiation','Cells become different types'],['Chromosome','A coiled piece of DNA']],
+  e:'A diagram of an egg growing into an animal. More cells? Mitosis. New kinds of cells? Differentiation.',x:'Nerve cells and skin cells have the SAME DNA. They use different genes.',
+  q:[['A body cell with 44 chromosomes divides by mitosis. How many chromosomes are in each new cell?',['44','22','88','11'],'Mitosis makes identical copies. Does the number change?','The DNA is copied first, so each new cell gets a full set of 44.'],
+     ['Why can a muscle cell and a nerve cell from the same person do different jobs?',['They have the same DNA but use different genes','They have different DNA but use the same genes','They have different DNA from different parents','They have the same DNA and use the same genes'],'Look at the ON and off labels in step 4.','Different genes are on, so the cells make different proteins.']],
+  w:['Explain how one fertilized egg becomes a body with many kinds of cells.','First, mitosis … Then, differentiation …','First, mitosis makes many cells with the same DNA. Then, differentiation makes the cells become different types because different genes are turned on in each type.','mitosis, differentiation, and genes']},
+ {t:'Genes can be turned on or off',s:'LS3-1',n:10,i:'Every trait depends on which genes are used. Chemical tags on DNA can turn a gene off without changing its letters.',
+  m:epi,b:['Where is it?','Gene ON','Tags added','Gene OFF'],
+  y:['Chromosomes are made of DNA. A gene is one part of that DNA.','When a gene is ON, the cell can read it and make its protein.','Small chemical tags, called methyl groups, can attach to the DNA. The order of the letters stays the same.','The tags block the cell from reading the gene. No protein is made, so the trait can change. The environment, such as food or stress, can affect these tags.'],
+  v:[['Gene expression','Using a gene to make its protein'],['Methylation','Adding methyl tags to DNA'],['Epigenetics','Changes in gene use, not in the DNA letters']],
+  e:'“Which question could be asked to clarify the role of DNA…?” Pick a question that connects DNA or genes to the trait in the reading.',x:'A methyl tag is NOT a mutation. A mutation changes the letters. A tag changes only if the gene is read.',
+  q:[['Queen bees and worker bees can have the same DNA. As larvae, they eat different foods and grow into different bodies. What best explains this?',['Food affects which genes are turned on or off','Food changes the order of all the DNA letters','Queens and workers have different genes','Worker bees lose the genes they do not need'],'The DNA is the same. So what must be different?','Diet affects the tags on DNA, so different genes are used.'],
+     ['A scientist studies why some mice are brown and some are yellow. Which question would help clarify the role of DNA?',['Are the fur color genes expressed differently in the two groups?','Do brown mice or yellow mice eat more food each day?','How many brown mice and yellow mice live in the area?','Which predators in the area hunt the yellow mice?'],'Look for the question that connects a GENE to the TRAIT.','It asks how genes (DNA) lead to the trait (fur color).']],
+  w:['How can a gene be “off” even when its DNA letters have not changed?','Methyl tags … Because of this, …','Methyl tags attach to the DNA and block the cell from reading the gene. Because of this, the protein is not made, even though the DNA letters are the same.','tags, reading the gene, and the protein']},
+ {t:'Where differences come from',s:'LS3-2',n:9,i:'Children are not copies of their parents. Meiosis, fertilization, and mutations in egg or sperm cells create new combinations.',
+  m:vary,b:['Meiosis','Fertilization','Mutation: egg','Mutation: skin'],
+  y:['Meiosis makes egg and sperm cells. Matching chromosomes swap pieces (crossing over), so each egg or sperm is different. Each one gets HALF the chromosomes.','An egg (23) and a sperm (23) join to make a cell with 46. The baby has a new mix of genes.','If a mutation happens in an egg or sperm cell, a child can inherit it.','If a mutation happens in a skin cell, children do NOT inherit it. For example, ultraviolet (UV) light from the sun can damage skin cell DNA, but a child does not get that change.'],
+  v:[['Meiosis','Cell division that makes egg and sperm cells'],['Fertilization','Egg and sperm join'],['Inheritable','Can be passed from parent to child'],['Variation','Differences between individuals']],
+  e:'“Inheritable genetic variation.” Look for meiosis, fertilization, or a mutation in an egg or sperm.',x:'Mitosis does NOT make inheritable variation. It makes identical cells.',
+  q:[['Which mutation could be passed on to a child?',['A mutation in a sperm cell','A mutation in a lung cell','A mutation in a skin cell','A mutation in a muscle cell'],'Which cell goes on to become part of the child?','Only egg and sperm cells pass DNA to children.'],
+     ['Two brothers have the same parents but look different. What best explains this?',['Meiosis put different gene combinations in each egg and sperm','Mitosis put different gene combinations in each skin cell','Each brother received all of the genes from both parents','Each brother received genes from only one of the parents'],'Which process makes egg and sperm cells that are all different?','Each egg and sperm is unique, so each child gets a different mix.']],
+  w:['Why can a mutation in an egg cell be inherited, but a mutation in a skin cell cannot?','An egg cell … but a skin cell …','An egg cell joins with a sperm to make a child, so its mutation can be passed on. But a skin cell does not become part of a child, so its mutation stays in that person’s body.','egg cell, skin cell, and passing on DNA']}]},
+{id:'evolution',tab:'Evolution',name:'Natural Selection and Evolution',c:'#1f56a8',L:[
+ {t:'Natural selection',s:'LS4-4',n:14,i:'Members of a population are different. Those with helpful traits survive and reproduce more, so those traits become more common.',
+  m:finch,b:['Variation','Pressure','Survival','Result'],
+  y:['On Daphne Major, a Galápagos island, medium ground finches have different beak sizes. Beak size is inherited.','In 1977 there was a drought. Small, soft seeds ran out. Most seeds left were large and hard.','Birds with deeper beaks could crack hard seeds, so more of them survived. They passed on genes for deeper beaks.','The average beak depth went from 9.2 mm to 9.7 mm in the next generation. The population changed. No single bird changed its own beak.'],
+  v:[['Trait','A feature, like beak size'],['Adaptation','An inherited trait that helps survival'],['Population','All of one species in an area']],
+  e:'“Explain how natural selection…” Use 4 parts: variation → pressure → survive and reproduce → trait becomes more common.',x:'Animals do not change because they “want to” or “need to.” The trait was already there.',
+  src:'Data: Grant and others, 2003, reported by <a href="https://www.open.edu/openlearn/science-maths-technology/migration/content-section-3.4">The Open University</a>. The number line starts at 9.0 mm.',
+  q:[['Why did the average beak get deeper after the drought?',['Birds with deeper beaks survived and had more chicks','Birds grew deeper beaks because they needed them','The hard seeds caused deeper-beak mutations','Birds with smaller beaks learned to eat hard seeds'],'Did single birds change, or did some birds survive more than others?','Survivors passed on their genes, so deeper beaks became more common.'],
+     ['After many wet years, small, soft seeds become common and hard seeds become rare. What will most likely happen?',['Smaller beaks will become more common over generations','Every bird’s beak will shrink during the first year','Deeper beaks will become more common over generations','Beak size will no longer be passed on to the chicks'],'The food changed. Which birds have the advantage NOW?','The helpful trait depends on the environment. Small seeds favor smaller beaks.']],
+  w:['Use the finch data to explain natural selection.','Finches had different … During the drought, … As a result, …','Finches had different beak sizes. During the drought, birds with deeper beaks could eat the hard seeds, so they survived and reproduced more. As a result, the average beak depth went from 9.2 mm to 9.7 mm.','variation, survive and reproduce, and the two numbers']},
+ {t:'Evidence of common ancestors',s:'LS4-1',n:13,i:'Different species can share an ancestor. We can see the evidence in DNA and proteins, bones, and fossils.',
+  m:kin,b:['Proteins','Bones','Fossils','Family tree'],
+  y:['Hemoglobin is a blood protein. A monkey’s has 8 amino acids that differ from a human’s. A frog’s has 67. Fewer differences means more closely related.','A human arm, a whale flipper, and a bat wing have the same kinds of bones. They got this pattern from a shared ancestor.','Fossils show how body forms changed over time. Usually, the deeper the layer, the older the fossil.','Put the evidence together to make a tree. Monkeys and humans share the most recent ancestor. Frogs branched off much earlier.'],
+  v:[['Common ancestor','A past species that two or more species came from'],['Evidence','Facts or data that support a claim'],['Species','A group that can reproduce together']],
+  e:'A table of DNA or amino acid sequences. Count the differences. The fewest differences = most closely related.',x:'Looking alike is not enough. DNA is stronger evidence than body shape.',
+  src:'Data: textbook table, <a href="https://dpi.wi.gov/sites/default/files/imce/science/pdf/Evolution-Practice-Test-McDougalLittel.pdf">Wisconsin Department of Public Instruction</a>. The fossils drawn are made up.',
+  q:[['Compared with species X, species P has 3 DNA differences, Q has 12, and R has 30. Which is most closely related to X?',['Species P','Species Q','Species R','All three are equally related'],'Fewer differences means more closely related.','Species P has the fewest differences, so it shares the most recent ancestor with X.'],
+     ['Which would be the strongest evidence that two squirrel populations share a common ancestor?',['Their DNA sequences are very similar','They both eat seeds from pine trees','They are both about the same size','They both live at the same elevation'],'Which one is passed down from ancestors?','DNA is inherited, so similar DNA shows a shared ancestor.']],
+  w:['Which is more closely related to humans: a mouse or a chicken? Use the data.','A ___ is more closely related to humans because …','A mouse is more closely related to humans because its hemoglobin has only 27 amino acid differences from a human’s. A chicken’s has 45 differences.','a choice, two numbers, and “fewer differences”']},
+ {t:'When the environment changes',s:'LS4-5',n:10,i:'When an environment changes, some species increase, some split into new species, and some go extinct.',
+  m:tusk,b:['Before','Change','After','3 outcomes'],
+  y:['In Gorongosa National Park, Mozambique, some female elephants are born without tusks. Before a civil war, 18.5% had no tusks.','During the war (1977–1992), elephants were killed for their ivory tusks. The population fell by about 90%.','Females with no tusks were more likely to survive and have daughters with no tusks. After the war, 50.9% of females had no tusks.','The elephants show the first outcome: a trait that helped became more common. The other two outcomes also happen in nature.'],
+  v:[['Extinct','No members of the species are left'],['Isolated','Kept apart, such as by a river or canyon'],['Genetic diversity','Many different genes in a population']],
+  e:'A small or isolated group. Low genetic diversity = higher risk of extinction.',x:'Two groups kept apart do not become new species right away. It takes many generations.',
+  src:'Data: <a href="https://pringle.princeton.edu/wp-content/uploads/sites/798/2021/11/2021_Campbell-Staton-et-al.-Science.pdf">Campbell-Staton and others, 2021</a>.',
+  q:[['Which data best show that being tuskless helped female elephants survive during the war?',['Tuskless females went from 18.5% to 50.9%','The population went from 2,542 to 242','The war lasted from 1977 to 1992','Elephants were hunted for food and ivory'],'Look for data that compares elephants WITH and WITHOUT the trait.','The percent without tusks rose, so they survived more often than elephants with tusks.'],
+     ['A small population has very little genetic diversity. A new disease arrives. Why is the population at risk?',['There may be no members with a trait that resists the disease','Every member will quickly mutate in order to resist the disease','The members will become a new species when the disease arrives','The disease will add more genetic diversity to the population'],'If everyone is almost the same, what happens when one gets sick?','With little variation, it is less likely that any member already has a helpful trait.']],
+  w:['Explain why more female elephants had no tusks after the war. Use data.','Before the war, … During the war, … As a result, …','Before the war, 18.5% of females had no tusks. During the war, elephants with tusks were killed for ivory, so tuskless females survived and reproduced more. As a result, 50.9% of females had no tusks after the war.','before and after numbers, survival, and reproduction']}]}
+];
+
+/* ---------- page ---------- */
+const $=i=>document.getElementById(i),KEY='regents-reteach-1',EXAM=new Date(2027,0,29);
+let S={a:{},w:{},big:false},cur={t:-1,l:0},step=0;
+const load=()=>{try{const d=JSON.parse(localStorage.getItem(KEY));if(d)S={...S,...d}}catch(e){}};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const id=(t,l)=>TOP[t].id+'-'+(l+1);
+const right=(k,q)=>(S.a[k+q]||[]).includes(0);
+const done=k=>right(k,'a')&&right(k,'b');
+const all=TOP.flatMap((T_,t)=>T_.L.map((L,l)=>({t,l,k:id(t,l),L})));
+const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const voice='speechSynthesis' in window;
+const ear=(k)=>voice?`<button data-say="${k}">Listen</button>`:'';
+const plain=s=>s.replace(/<[^>]+>/g,'').replace(/→/g,', then ').replace(/CO₂/g,'C O 2').replace(/O₂/g,'O 2').replace(/_+/g,'blank');
+const speak=s=>{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(plain(s));u.lang='en-US';u.rate=.92;speechSynthesis.speak(u)};
+
+function tabs(){$('tabs').innerHTML=[{tab:'Start here',c:'#17465e'},...TOP].map((x,i)=>{const n=i?x.L.filter((_,l)=>done(id(i-1,l))).length:0;
+ return `<button role="tab" id="tab${i}" aria-controls="main" aria-selected="${cur.t===i-1}" style="--c:${x.c}" data-go="${i?id(i-1,0):'start'}">${x.tab.replace('&','&amp;')}<i>${i?n+' of 3 done':'My plan'}</i></button>`}).join('')}
+
+function home(){const now=new Date(),d=Math.round((EXAM-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5),left=all.filter(x=>!done(x.k)),n=left.length,next=left[0];
+ const pace=n&&d>0?(d>=n?`Do 1 lesson every ${Math.floor(d/n)===1?'day':Math.floor(d/n)+' days'} and you will finish in time.`:`Do ${Math.ceil(n/d)} lessons a day to finish in time.`):n?'':'You finished every lesson. Go back to any lesson to review.';
+ $('main').innerHTML=`<section class="band" style="--t:#17465e"><div class="w hero"><div><h1>15 short lessons for the Biology Regents</h1><p>The exam is <b>Friday, January 29, 2027</b>${d>0?`. That is <b>${d} day${d===1?'':'s'}</b> away`:''}. ${pace}</p><p>You have finished <b>${15-n} of 15</b>.</p><button class="on-band" data-go="${(next||all[0]).k}">${n===15?'Start the first lesson':n?'Go to my next lesson':'Review from the start'}</button></div>${hero()}</div></section>
+ <div class="w"><section class="sec how"><div><b>Read</b>One big idea in simple words.</div><div><b>Try the model</b>Tap each step and watch what changes.</div><div><b>Check</b>Answer 3 questions. You get a hint if you miss one.</div></section>
+ <h2>All lessons</h2><p class="small">“Questions” tells you how many times the topic came up on the last 5 Regents exams. Short on time? Do the lessons with the biggest numbers first.</p>
+ <div class="map">${TOP.map((x,t)=>`<div style="--t:${x.c}"><h3>${x.tab.replace('&','&amp;')}</h3>${x.L.map((L,l)=>`<button data-go="${id(t,l)}">${L.t}<span>${done(id(t,l))?'✓ Done · ':''}${L.n} questions</span></button>`).join('')}</div>`).join('')}</div></div>`}
+
+function model(){const L=TOP[cur.t].L[cur.l],n=L.b.length;
+ $('fig').innerHTML=sheet(L.m(step),esc(L.t+', step '+(step+1)+': '+L.y[step]));
+ $('steps').innerHTML=L.b.map((b,i)=>`<button data-step="${i}" aria-current="${i===step}">${i+1}. ${b}</button>`).join('');
+ $('say').textContent=L.y[step];$('prev').disabled=!step;$('prev').style.opacity=step?1:.4;$('next').textContent=step<n-1?'Next step':'See it again'}
+
+const order=(t,l,q)=>{const o=[1,2,3];o.splice((t*2+l*3+q*2+(q&l))%4,0,0);return o};
+function ques(q){const L=TOP[cur.t].L[cur.l],k=id(cur.t,cur.l)+'ab'[q],Q=L.q[q],tried=S.a[k]||[],ok=tried.includes(0),last=tried[tried.length-1];
+ return `<p>${q+1}. ${Q[0]}</p>${order(cur.t,cur.l,q).map(c=>`<button class="ch ${tried.includes(c)?c?'no':'ok':''}" data-q="${q}" data-c="${c}" ${ok||tried.includes(c)?'disabled':''}>${tried.includes(c)?c?'✗ ':'✓ ':''}${Q[1][c]}</button>`).join('')}<div role="status">${ok?`<p class="fb ok"><b>Correct.</b> ${Q[3]}</p>`:last?`<p class="fb no"><b>Not yet. Hint:</b> ${Q[2]} Try again.</p>`:''}</div>${ear('q'+q)}`}
+function foot(){const k=id(cur.t,cur.l),i=all.findIndex(x=>x.k===k),nx=all[i+1];
+ $('foot').innerHTML=`${done(k)?'<b>Lesson done.</b>':'<span>Get questions 1 and 2 right to finish this lesson.</span>'}<button class="${done(k)?'go':''}" data-go="${nx?nx.k:'start'}">${nx?'Next lesson: '+nx.L.t:'Back to my plan'}</button>`}
+
+function lesson(){const x=TOP[cur.t],L=x.L[cur.l],k=id(cur.t,cur.l);step=0;
+ $('main').innerHTML=`<div style="--t:${x.c}"><section class="band"><div class="w"><nav class="pills" aria-label="Lessons in this topic">${x.L.map((m,l)=>`<button data-go="${id(cur.t,l)}" aria-current="${l===cur.l}">${done(id(cur.t,l))?'✓ ':''}${m.t}</button>`).join('')}</nav>
+ <p class="small">${x.name} · ${L.s} · ${L.n} questions on the last 5 exams</p><h1>${L.t}</h1><p class="idea">${L.i}</p></div></section>
+ <section class="w sec two"><div class="model"><h2>Try the model</h2><div class="steps" id="steps" style="margin-top:.8rem"></div><div id="fig"></div><p class="say" id="say" aria-live="polite"></p><div class="nav"><button id="prev">Back</button><button class="go" id="next">Next step</button>${ear('model')}</div>${L.src?`<p class="src">${L.src}</p>`:''}</div>
+ <aside class="side"><h2>Words to know</h2><dl>${L.v.map(v=>`<dt>${v[0]}</dt><dd>${v[1]}</dd>`).join('')}</dl><h2>On the exam</h2><div class="tip"><p><b>Look for:</b> ${L.e}</p><p><b>Watch out:</b> ${L.x}</p></div></aside></section>
+ <section class="check"><div class="w sec"><h2>Check for understanding</h2><div class="qs"><div class="q" id="q0">${ques(0)}</div><div class="q" id="q1">${ques(1)}</div>
+ <div class="q wr"><p><label for="wr">3. ${L.w[0]}</label></p><p class="n">Sentence starter: <i>${L.w[1]}</i></p><textarea id="wr">${esc(S.w[k]||'')}</textarea><details><summary>Compare with a sample answer</summary><p class="n">${L.w[2]}</p><p class="n"><b>Check yours. Did you include:</b> ${L.w[3]}?</p></details></div></div>
+ <div class="done" id="foot"></div></div></section></div>`;model();foot()}
+
+function route(){const h=location.hash.slice(1),i=all.find(x=>x.k===h);cur=i?{t:i.t,l:i.l}:{t:-1,l:0};if(voice)speechSynthesis.cancel();tabs();i?lesson():home()}
+addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset,L=cur.t>=0&&TOP[cur.t].L[cur.l];
+ if(d.go){if(location.hash.slice(1)===d.go){route();scrollTo(0,0)}else location.hash=d.go}
+ else if(d.step){step=+d.step;model();$('steps').children[step].focus({preventScroll:true})}
+ else if(b.id==='next'){step=(step+1)%L.b.length;model()}
+ else if(b.id==='prev'){if(step)step--;model()}
+ else if(d.c){const k=id(cur.t,cur.l)+'ab'[d.q];(S.a[k]=S.a[k]||[]).push(+d.c);save();$('q'+d.q).innerHTML=ques(+d.q);foot();tabs();document.querySelectorAll('.pills button').forEach((p,l)=>p.textContent=(done(id(cur.t,l))?'✓ ':'')+TOP[cur.t].L[l].t)}
+ else if(d.say){if(speechSynthesis.speaking){speechSynthesis.cancel();return}if(d.say==='model')speak(L.y[step]);else{const q=+d.say[1];speak(L.q[q][0]+' Choices: '+order(cur.t,cur.l,q).map((c,i)=>(i+1)+'. '+L.q[q][1][c]).join('. '))}}
+ else if(b.id==='big'){S.big=!S.big;save();big()}});
+document.addEventListener('input',e=>{if(e.target.id==='wr'){S.w[id(cur.t,cur.l)]=e.target.value;save()}});
+const big=()=>{document.documentElement.classList.toggle('big',S.big);$('big').setAttribute('aria-pressed',S.big);$('big').textContent=S.big?'Smaller text':'Bigger text'};
+const start=d=>{load();if(d&&d.S)S=d.S;big();route()};
+const hot=window.claude&&window.claude.hot;
+if(hot&&hot.snapshot)hot.snapshot(()=>({S}));
+hot&&hot.ready?hot.ready(start):start(hot&&hot.data);
+}
+</script>
+</body>
+</html>
